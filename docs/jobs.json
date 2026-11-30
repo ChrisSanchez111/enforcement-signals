@@ -1,14 +1,15 @@
 {
   "generated": "2026-11-30",
-  "note": "Public job-board APIs (Greenhouse, Lever, Ashby). Boards are matched by name, so check the company before acting. Companies on other systems (Workday, iCIMS, own sites) aren't covered.",
+  "note": "Public job-board APIs (Greenhouse, Lever, Ashby, SmartRecruiters, Workable; Workday when pinned). 'match: guessed' boards were found by company name; 'suspect_match' ones may be the wrong company. iCIMS and companies' own career sites aren't covered.",
   "companies": [
     {
       "company": "Crypto.com",
       "ats": "lever",
       "board": "https://api.lever.co/v0/postings/crypto",
-      "open_roles": 94,
-      "fincrime_roles": 11,
-      "remediation_roles": 7,
+      "match": "guessed",
+      "open_roles": 96,
+      "fincrime_roles": 10,
+      "remediation_roles": 6,
       "level": "remediation",
       "jobs": [
         {
@@ -100,6 +101,7 @@
       "company": "Affirm",
       "ats": "greenhouse",
       "board": "https://boards-api.greenhouse.io/v1/boards/affirm/jobs",
+      "match": "guessed",
       "open_roles": 218,
       "fincrime_roles": 10,
       "remediation_roles": 2,
@@ -178,13 +180,370 @@
       "via": "Evolve Bank & Trust (West Memphis, AR)"
     },
     {
+      "company": "Mercury",
+      "ats": "greenhouse",
+      "board": "https://boards-api.greenhouse.io/v1/boards/mercury/jobs",
+      "match": "guessed",
+      "open_roles": 67,
+      "fincrime_roles": 4,
+      "remediation_roles": 2,
+      "level": "remediation",
+      "jobs": [
+        {
+          "title": "Senior Risk Investigator - Fraud Incident Management & Partner Response",
+          "url": "https://job-boards.greenhouse.io/mercury/jobs/6251682004",
+          "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within United States",
+          "signals": [
+            "remediation",
+            "sponsor/partner bank",
+            "regulator-facing"
+          ]
+        },
+        {
+          "title": "Senior Manager - Compliance Governance",
+          "url": "https://job-boards.greenhouse.io/mercury/jobs/6218803004",
+          "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within United States",
+          "signals": [
+            "remediation",
+            "regulator-facing"
+          ]
+        },
+        {
+          "title": "Senior Product Manager - Fraud",
+          "url": "https://job-boards.greenhouse.io/mercury/jobs/6236462004",
+          "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+          "signals": []
+        },
+        {
+          "title": "Third Party Risk Manager",
+          "url": "https://job-boards.greenhouse.io/mercury/jobs/6251680004",
+          "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+          "signals": []
+        }
+      ],
+      "source": "watch"
+    },
+    {
+      "company": "Piermont Bank",
+      "ats": "greenhouse",
+      "board": "https://boards-api.greenhouse.io/v1/boards/piermontbank/jobs",
+      "match": "guessed",
+      "open_roles": 16,
+      "fincrime_roles": 2,
+      "remediation_roles": 2,
+      "level": "remediation",
+      "jobs": [
+        {
+          "title": "Senior BSA Manager ",
+          "url": "https://job-boards.greenhouse.io/piermontbank/jobs/4903428007",
+          "location": "New York, NY",
+          "signals": [
+            "remediation",
+            "regulatory findings",
+            "regulator-facing"
+          ]
+        },
+        {
+          "title": "Compliance Senior Associate ",
+          "url": "https://job-boards.greenhouse.io/piermontbank/jobs/5282068007",
+          "location": "New York, NY",
+          "signals": [
+            "remediation",
+            "regulator-facing"
+          ]
+        }
+      ],
+      "source": "tracker"
+    },
+    {
+      "company": "Wise",
+      "ats": "smartrecruiters",
+      "board": "https://api.smartrecruiters.com/v1/companies/Wise/postings",
+      "match": "pinned",
+      "open_roles": 100,
+      "fincrime_roles": 24,
+      "remediation_roles": 1,
+      "level": "remediation",
+      "jobs": [
+        {
+          "title": "Product Compliance Lead - Remediation",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000164029939",
+          "location": "London, gb",
+          "signals": [
+            "consent order",
+            "remediation",
+            "lookback",
+            "regulator-facing"
+          ]
+        },
+        {
+          "title": "Product Compliance Manager - APAC Wise Platform",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000162654724",
+          "location": "Singapore, sg",
+          "signals": [
+            "remediation"
+          ]
+        },
+        {
+          "title": "Senior Product Compliance Manager - AI",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000163557562",
+          "location": "London, gb",
+          "signals": [
+            "remediation"
+          ]
+        },
+        {
+          "title": "Senior Product Compliance Manager - India",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000163826780",
+          "location": "Singapore, sg",
+          "signals": [
+            "remediation"
+          ]
+        },
+        {
+          "title": "Senior Product Compliance Manager - India",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000163577810",
+          "location": "Hyderabad, in",
+          "signals": [
+            "remediation"
+          ]
+        },
+        {
+          "title": "AML Senior Product Compliance & Risk Manager - APAC ",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000162654669",
+          "location": "Singapore, sg",
+          "signals": []
+        },
+        {
+          "title": "Compliance Manager - FinCrime Operations",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000164028818",
+          "location": "Tallinn, ee",
+          "signals": []
+        },
+        {
+          "title": "Compliance Senior Specialist - FinCrime Operations (Spanish Speaking)",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000164044668",
+          "location": "Tallinn, ee",
+          "signals": []
+        },
+        {
+          "title": "FinCrime Operations Team Lead (SAR Reporting)",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000164284849",
+          "location": "Hyderabad, in",
+          "signals": []
+        },
+        {
+          "title": "FinCrime Operations Team Lead - AML Investigations",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000164215028",
+          "location": "Kuala Lumpur, my",
+          "signals": []
+        }
+      ],
+      "source": "tracker",
+      "via": "Community Federal Savings Bank (Woodhaven, NY)"
+    },
+    {
+      "company": "Kraken",
+      "ats": "ashby",
+      "board": "https://api.ashbyhq.com/posting-api/job-board/kraken.com",
+      "match": "pinned",
+      "open_roles": 93,
+      "fincrime_roles": 9,
+      "remediation_roles": 0,
+      "level": "build-out",
+      "jobs": [
+        {
+          "title": "Principal Compliance Associate - Market Surveillance",
+          "url": "https://jobs.ashbyhq.com/kraken.com/7f964c54-9883-4eff-975d-c4a3fa4478eb",
+          "location": "United Kingdom",
+          "signals": [
+            "remediation"
+          ]
+        },
+        {
+          "title": "Product Manager II - Financial Crime Operations",
+          "url": "https://jobs.ashbyhq.com/kraken.com/305c4f5f-265b-490e-80b4-010987d47151",
+          "location": "United States",
+          "signals": []
+        },
+        {
+          "title": "Product Manager II - Financial Crime Operations ",
+          "url": "https://jobs.ashbyhq.com/kraken.com/2de58995-21d7-4281-820d-90e75388baf4",
+          "location": "United Kingdom",
+          "signals": []
+        },
+        {
+          "title": "Senior Compliance Associate - Automation & Systems",
+          "url": "https://jobs.ashbyhq.com/kraken.com/03a4c085-94a0-475d-9051-b4d83b0335ef",
+          "location": "United States",
+          "signals": []
+        },
+        {
+          "title": "Senior Compliance Associate - Automation & Systems",
+          "url": "https://jobs.ashbyhq.com/kraken.com/9da43df9-f1f9-420f-ac96-3b8b70e63b1e",
+          "location": "United Kingdom",
+          "signals": []
+        },
+        {
+          "title": "Sr. Compliance Associate - Market Surveillance",
+          "url": "https://jobs.ashbyhq.com/kraken.com/2c02fbc3-5c48-4896-8f2c-a22a70e71c5d",
+          "location": "United Kingdom",
+          "signals": []
+        },
+        {
+          "title": "Sr. Compliance Associate Lead - Market Surveillance",
+          "url": "https://jobs.ashbyhq.com/kraken.com/d8012425-f007-43db-b48d-3b456812f940",
+          "location": "United Kingdom",
+          "signals": []
+        },
+        {
+          "title": "Sr. Data Analyst, Compliance",
+          "url": "https://jobs.ashbyhq.com/kraken.com/1a0fa3ea-dc76-4fb9-94d0-8d1a1d96de4f",
+          "location": "United States",
+          "signals": []
+        },
+        {
+          "title": "Sr. Data Analyst, Compliance",
+          "url": "https://jobs.ashbyhq.com/kraken.com/b4137bcd-3a22-42aa-b22b-456f1ed9be93",
+          "location": "Canada",
+          "signals": []
+        }
+      ],
+      "source": "watch"
+    },
+    {
+      "company": "Ramp",
+      "ats": "ashby",
+      "board": "https://api.ashbyhq.com/posting-api/job-board/ramp",
+      "match": "pinned",
+      "open_roles": 183,
+      "fincrime_roles": 9,
+      "remediation_roles": 0,
+      "level": "build-out",
+      "jobs": [
+        {
+          "title": "Compliance Strategist",
+          "url": "https://jobs.ashbyhq.com/ramp/8be15a12-b918-4653-a631-834db164a146",
+          "location": "London, UK",
+          "signals": [
+            "remediation"
+          ]
+        },
+        {
+          "title": "Chief Compliance Officer, Ramp Advisory LLC",
+          "url": "https://jobs.ashbyhq.com/ramp/abd1360f-bd9d-4649-ac02-9af2a437ff98",
+          "location": "New York, NY (HQ)",
+          "signals": []
+        },
+        {
+          "title": "Compliance Innovation Senior Strategist",
+          "url": "https://jobs.ashbyhq.com/ramp/fc753f8d-7f2f-4b12-9db2-a5694ce4e74c",
+          "location": "New York, NY (HQ)",
+          "signals": []
+        },
+        {
+          "title": "Fraud Operations Specialist",
+          "url": "https://jobs.ashbyhq.com/ramp/b6132946-62e7-4ed4-9b93-f7cbe0e2c1fe",
+          "location": "New York, NY (HQ)",
+          "signals": []
+        },
+        {
+          "title": "KYB Operations Lead, UK",
+          "url": "https://jobs.ashbyhq.com/ramp/1e3b5c1e-28aa-4a8b-9af6-785df4aacd5f",
+          "location": "London, UK",
+          "signals": []
+        },
+        {
+          "title": "KYB/AML Analyst, Sweden",
+          "url": "https://jobs.ashbyhq.com/ramp/50770187-f226-468a-823e-fe193287c59f",
+          "location": "Remote (Sweden)",
+          "signals": []
+        },
+        {
+          "title": "Manager, Fraud Operations",
+          "url": "https://jobs.ashbyhq.com/ramp/ad8bb2ef-9c8a-4379-829a-47143257a23b",
+          "location": "New York, NY (HQ)",
+          "signals": []
+        },
+        {
+          "title": "Money Laundering Reporting Officer, Canada",
+          "url": "https://jobs.ashbyhq.com/ramp/6b8f241c-a5e4-407a-baab-37aa7cb84d77",
+          "location": "Remote (Canada)",
+          "signals": []
+        },
+        {
+          "title": "Software Engineer, Backend, Fraud & Identity",
+          "url": "https://jobs.ashbyhq.com/ramp/8fa367de-71ba-409e-befd-175a163acb1b",
+          "location": "New York, NY (HQ)",
+          "signals": []
+        }
+      ],
+      "source": "watch"
+    },
+    {
+      "company": "Plaid",
+      "ats": "ashby",
+      "board": "https://api.ashbyhq.com/posting-api/job-board/plaid",
+      "match": "guessed",
+      "open_roles": 144,
+      "fincrime_roles": 7,
+      "remediation_roles": 0,
+      "level": "build-out",
+      "jobs": [
+        {
+          "title": "Data Science Manager - Fraud",
+          "url": "https://jobs.ashbyhq.com/plaid/55eacfa6-71e0-42ac-8788-04dc1e5fd694",
+          "location": "New York City Office",
+          "signals": []
+        },
+        {
+          "title": "Fraud Intelligence Analyst",
+          "url": "https://jobs.ashbyhq.com/plaid/2602117d-bfcc-407a-ae28-ea3a7c7aa216",
+          "location": "New York City Office",
+          "signals": []
+        },
+        {
+          "title": "GTM Compliance Analyst",
+          "url": "https://jobs.ashbyhq.com/plaid/d2c9d8b1-0428-4fdf-8b00-fd3ea28271b3",
+          "location": "New York City Office",
+          "signals": []
+        },
+        {
+          "title": "Senior Machine Learning Engineer - Fraud",
+          "url": "https://jobs.ashbyhq.com/plaid/e9a9aeab-be90-43f3-b898-63a846cb5777",
+          "location": "New York City Office",
+          "signals": []
+        },
+        {
+          "title": "Staff Data Scientist - Fraud",
+          "url": "https://jobs.ashbyhq.com/plaid/361c4725-ab72-4895-a3aa-9b642f4927a9",
+          "location": "New York City Office",
+          "signals": []
+        },
+        {
+          "title": "Staff Machine Learning Engineer (Research Scientist) - Fraud",
+          "url": "https://jobs.ashbyhq.com/plaid/5e56c0a6-3caa-4255-8c63-95c29cbc2a32",
+          "location": "New York City Office",
+          "signals": []
+        },
+        {
+          "title": "Staff Machine Learning Engineer - Fraud",
+          "url": "https://jobs.ashbyhq.com/plaid/85cd5d07-9920-45fa-931a-daf8c3558e5b",
+          "location": "San Francisco HQ",
+          "signals": []
+        }
+      ],
+      "source": "watch"
+    },
+    {
       "company": "Polymarket",
       "ats": "ashby",
       "board": "https://api.ashbyhq.com/posting-api/job-board/polymarket",
+      "match": "pinned",
       "open_roles": 33,
       "fincrime_roles": 5,
-      "remediation_roles": 2,
-      "level": "remediation",
+      "remediation_roles": 0,
+      "level": "build-out",
       "jobs": [
         {
           "title": "Head of Fraud",
@@ -224,93 +583,14 @@
       "source": "watch"
     },
     {
-      "company": "Mercury",
-      "ats": "greenhouse",
-      "board": "https://boards-api.greenhouse.io/v1/boards/mercury/jobs",
-      "open_roles": 67,
-      "fincrime_roles": 5,
-      "remediation_roles": 2,
-      "level": "remediation",
-      "jobs": [
-        {
-          "title": "Senior Risk Investigator - Fraud Incident Management & Partner Response",
-          "url": "https://job-boards.greenhouse.io/mercury/jobs/6251682004",
-          "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within United States",
-          "signals": [
-            "remediation",
-            "sponsor/partner bank",
-            "regulator-facing"
-          ]
-        },
-        {
-          "title": "Senior Manager - Compliance Governance",
-          "url": "https://job-boards.greenhouse.io/mercury/jobs/6218803004",
-          "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within United States",
-          "signals": [
-            "remediation",
-            "regulator-facing"
-          ]
-        },
-        {
-          "title": "Senior Product Manager - Fraud",
-          "url": "https://job-boards.greenhouse.io/mercury/jobs/6236462004",
-          "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
-          "signals": []
-        },
-        {
-          "title": "Senior Recruiter - Compliance",
-          "url": "https://job-boards.greenhouse.io/mercury/jobs/6238063004",
-          "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
-          "signals": []
-        },
-        {
-          "title": "Third Party Risk Manager",
-          "url": "https://job-boards.greenhouse.io/mercury/jobs/6251680004",
-          "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
-          "signals": []
-        }
-      ],
-      "source": "watch"
-    },
-    {
-      "company": "Piermont Bank",
-      "ats": "greenhouse",
-      "board": "https://boards-api.greenhouse.io/v1/boards/piermontbank/jobs",
-      "open_roles": 16,
-      "fincrime_roles": 2,
-      "remediation_roles": 2,
-      "level": "remediation",
-      "jobs": [
-        {
-          "title": "Senior BSA Manager ",
-          "url": "https://job-boards.greenhouse.io/piermontbank/jobs/4903428007",
-          "location": "New York, NY",
-          "signals": [
-            "remediation",
-            "regulatory findings",
-            "regulator-facing"
-          ]
-        },
-        {
-          "title": "Compliance Senior Associate ",
-          "url": "https://job-boards.greenhouse.io/piermontbank/jobs/5282068007",
-          "location": "New York, NY",
-          "signals": [
-            "remediation",
-            "regulator-facing"
-          ]
-        }
-      ],
-      "source": "tracker"
-    },
-    {
       "company": "Column",
       "ats": "ashby",
       "board": "https://api.ashbyhq.com/posting-api/job-board/column",
+      "match": "guessed",
       "open_roles": 23,
       "fincrime_roles": 2,
-      "remediation_roles": 2,
-      "level": "remediation",
+      "remediation_roles": 0,
+      "level": "hiring",
       "jobs": [
         {
           "title": "Compliance Analyst",
@@ -332,75 +612,31 @@
       "source": "watch"
     },
     {
-      "company": "Plaid",
-      "ats": "ashby",
-      "board": "https://api.ashbyhq.com/posting-api/job-board/plaid",
-      "open_roles": 144,
-      "fincrime_roles": 11,
-      "remediation_roles": 1,
-      "level": "remediation",
+      "company": "Cross River",
+      "ats": "greenhouse",
+      "board": "https://boards-api.greenhouse.io/v1/boards/crossriverbank/jobs",
+      "match": "pinned",
+      "open_roles": 33,
+      "fincrime_roles": 2,
+      "remediation_roles": 0,
+      "level": "hiring",
       "jobs": [
         {
-          "title": "Security Compliance Lead",
-          "url": "https://jobs.ashbyhq.com/plaid/4a4fd836-ac5c-4570-8cb2-b50c2e55ede4",
-          "location": "Remote United States",
+          "title": "VP, Fraud Prevention & Monitoring",
+          "url": "https://www.crossriver.com/greenhouse?gh_jid=7997142003",
+          "location": "Fort Lee, New Jersey, United States",
           "signals": [
-            "remediation"
+            "sponsor/partner bank",
+            "regulator-facing"
           ]
         },
         {
-          "title": "Account Executive - Fraud",
-          "url": "https://jobs.ashbyhq.com/plaid/3a0611c3-7b8e-4962-bb48-dcd7ba04f352",
-          "location": "San Francisco HQ",
-          "signals": []
-        },
-        {
-          "title": "Account Executive - Fraud",
-          "url": "https://jobs.ashbyhq.com/plaid/d2f89c8e-551d-402b-9e81-c42577292d63",
-          "location": "Raleigh Office",
-          "signals": []
-        },
-        {
-          "title": "Data Science Manager - Fraud",
-          "url": "https://jobs.ashbyhq.com/plaid/55eacfa6-71e0-42ac-8788-04dc1e5fd694",
-          "location": "New York City Office",
-          "signals": []
-        },
-        {
-          "title": "Fraud Intelligence Analyst",
-          "url": "https://jobs.ashbyhq.com/plaid/2602117d-bfcc-407a-ae28-ea3a7c7aa216",
-          "location": "New York City Office",
-          "signals": []
-        },
-        {
-          "title": "Fraud Product Marketing Lead",
-          "url": "https://jobs.ashbyhq.com/plaid/4ade9d79-433a-4098-ab23-88ace9dfb668",
-          "location": "San Francisco HQ",
-          "signals": []
-        },
-        {
-          "title": "GTM Compliance Analyst",
-          "url": "https://jobs.ashbyhq.com/plaid/d2c9d8b1-0428-4fdf-8b00-fd3ea28271b3",
-          "location": "New York City Office",
-          "signals": []
-        },
-        {
-          "title": "Senior Machine Learning Engineer - Fraud",
-          "url": "https://jobs.ashbyhq.com/plaid/e9a9aeab-be90-43f3-b898-63a846cb5777",
-          "location": "New York City Office",
-          "signals": []
-        },
-        {
-          "title": "Staff Data Scientist - Fraud",
-          "url": "https://jobs.ashbyhq.com/plaid/361c4725-ab72-4895-a3aa-9b642f4927a9",
-          "location": "New York City Office",
-          "signals": []
-        },
-        {
-          "title": "Staff Machine Learning Engineer (Research Scientist) - Fraud",
-          "url": "https://jobs.ashbyhq.com/plaid/5e56c0a6-3caa-4255-8c63-95c29cbc2a32",
-          "location": "New York City Office",
-          "signals": []
+          "title": "Associate General Counsel, Regulatory Compliance",
+          "url": "https://www.crossriver.com/greenhouse?gh_jid=7905365003",
+          "location": "Fort Lee, New Jersey, United States",
+          "signals": [
+            "regulator-facing"
+          ]
         }
       ],
       "source": "watch"
@@ -409,10 +645,11 @@
       "company": "Branch",
       "ats": "greenhouse",
       "board": "https://boards-api.greenhouse.io/v1/boards/branch/jobs",
+      "match": "guessed",
       "open_roles": 8,
       "fincrime_roles": 1,
-      "remediation_roles": 1,
-      "level": "remediation",
+      "remediation_roles": 0,
+      "level": "hiring",
       "jobs": [
         {
           "title": "Compliance Analyst",
@@ -430,10 +667,11 @@
       "company": "Step",
       "ats": "greenhouse",
       "board": "https://boards-api.greenhouse.io/v1/boards/step/jobs",
+      "match": "guessed",
       "open_roles": 14,
       "fincrime_roles": 1,
-      "remediation_roles": 1,
-      "level": "remediation",
+      "remediation_roles": 0,
+      "level": "hiring",
       "jobs": [
         {
           "title": "Head of Compliance",
@@ -452,10 +690,11 @@
       "company": "Lead Bank",
       "ats": "ashby",
       "board": "https://api.ashbyhq.com/posting-api/job-board/leadbank",
+      "match": "guessed",
       "open_roles": 12,
       "fincrime_roles": 1,
-      "remediation_roles": 1,
-      "level": "remediation",
+      "remediation_roles": 0,
+      "level": "hiring",
       "jobs": [
         {
           "title": "Financial Crimes Quality Control Analyst II",
@@ -472,6 +711,7 @@
       "company": "Earnin",
       "ats": "greenhouse",
       "board": "https://boards-api.greenhouse.io/v1/boards/earnin/jobs",
+      "match": "guessed",
       "open_roles": 25,
       "fincrime_roles": 0,
       "remediation_roles": 0,
@@ -481,37 +721,29 @@
       "via": "Evolve Bank & Trust (West Memphis, AR)"
     },
     {
-      "company": "Wise",
-      "ats": "greenhouse",
-      "board": "https://boards-api.greenhouse.io/v1/boards/wise/jobs",
-      "open_roles": 18,
-      "fincrime_roles": 0,
-      "remediation_roles": 0,
-      "level": "none",
-      "jobs": [],
-      "source": "tracker",
-      "via": "Community Federal Savings Bank (Woodhaven, NY)"
-    },
-    {
       "company": "Evolve Bank & Trust",
       "ats": "ashby",
       "board": "https://api.ashbyhq.com/posting-api/job-board/evolve",
+      "match": "guessed",
       "open_roles": 4,
       "fincrime_roles": 0,
       "remediation_roles": 0,
       "level": "none",
       "jobs": [],
+      "suspect_match": true,
       "source": "tracker"
     },
     {
       "company": "Circle",
       "ats": "ashby",
       "board": "https://api.ashbyhq.com/posting-api/job-board/circle",
+      "match": "guessed",
       "open_roles": 4,
       "fincrime_roles": 0,
       "remediation_roles": 0,
       "level": "none",
       "jobs": [],
+      "suspect_match": true,
       "source": "tracker",
       "via": "United Texas Bank, N.A. (Dallas, TX)"
     },
@@ -519,6 +751,7 @@
       "company": "Stellar Development Foundation",
       "ats": "ashby",
       "board": "https://api.ashbyhq.com/posting-api/job-board/stellar",
+      "match": "guessed",
       "open_roles": 18,
       "fincrime_roles": 0,
       "remediation_roles": 0,
@@ -528,59 +761,54 @@
       "via": "United Texas Bank, N.A. (Dallas, TX)"
     },
     {
-      "company": "Ramp",
-      "ats": "greenhouse",
-      "board": "https://boards-api.greenhouse.io/v1/boards/ramp/jobs",
-      "open_roles": 1,
-      "fincrime_roles": 0,
-      "remediation_roles": 0,
-      "level": "none",
-      "jobs": [],
-      "source": "watch"
-    },
-    {
       "company": "Unit",
       "ats": "ashby",
       "board": "https://api.ashbyhq.com/posting-api/job-board/unit",
+      "match": "guessed",
       "open_roles": 1,
       "fincrime_roles": 0,
       "remediation_roles": 0,
       "level": "none",
       "jobs": [],
+      "suspect_match": true,
       "source": "watch"
     },
     {
       "company": "Synctera",
       "ats": "ashby",
       "board": "https://api.ashbyhq.com/posting-api/job-board/synctera",
+      "match": "guessed",
       "open_roles": 1,
       "fincrime_roles": 0,
       "remediation_roles": 0,
       "level": "none",
       "jobs": [],
+      "suspect_match": true,
       "source": "watch"
     },
     {
       "company": "Treasury Prime",
       "ats": "greenhouse",
       "board": "https://boards-api.greenhouse.io/v1/boards/treasuryprime/jobs",
+      "match": "guessed",
       "open_roles": 3,
       "fincrime_roles": 0,
       "remediation_roles": 0,
       "level": "none",
       "jobs": [],
+      "suspect_match": true,
       "source": "watch"
     }
   ],
   "no_board_found": [
     "Cash App",
     "Community Federal Savings Bank",
-    "Cross River",
-    "Kraken",
-    "Marqeta",
     "Melio",
     "Sutton Bank",
     "Thredd",
     "United Texas Bank"
+  ],
+  "pinned_board_failed": [
+    "Marqeta"
   ]
 }

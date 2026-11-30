@@ -9,9 +9,24 @@
     "slug": "branch",
     "checked": "2026-11-30"
   },
+  "cash app": {
+    "ats": null,
+    "slug": null,
+    "checked": "2026-11-30"
+  },
+  "circle": {
+    "ats": "ashby",
+    "slug": "circle",
+    "checked": "2026-11-30"
+  },
   "column": {
     "ats": "ashby",
     "slug": "column",
+    "checked": "2026-11-30"
+  },
+  "community federal savings bank": {
+    "ats": null,
+    "slug": null,
     "checked": "2026-11-30"
   },
   "crypto.com": {
@@ -24,9 +39,19 @@
     "slug": "earnin",
     "checked": "2026-11-30"
   },
+  "evolve bank & trust": {
+    "ats": "ashby",
+    "slug": "evolve",
+    "checked": "2026-11-30"
+  },
   "lead bank": {
     "ats": "ashby",
     "slug": "leadbank",
+    "checked": "2026-11-30"
+  },
+  "melio": {
+    "ats": null,
+    "slug": null,
     "checked": "2026-11-30"
   },
   "mercury": {
@@ -57,6 +82,36 @@
   "step": {
     "ats": "greenhouse",
     "slug": "step",
+    "checked": "2026-11-30"
+  },
+  "sutton bank": {
+    "ats": null,
+    "slug": null,
+    "checked": "2026-11-30"
+  },
+  "synctera": {
+    "ats": "ashby",
+    "slug": "synctera",
+    "checked": "2026-11-30"
+  },
+  "thredd": {
+    "ats": null,
+    "slug": null,
+    "checked": "2026-11-30"
+  },
+  "treasury prime": {
+    "ats": "greenhouse",
+    "slug": "treasuryprime",
+    "checked": "2026-11-30"
+  },
+  "unit": {
+    "ats": "ashby",
+    "slug": "unit",
+    "checked": "2026-11-30"
+  },
+  "united texas bank": {
+    "ats": null,
+    "slug": null,
     "checked": "2026-11-30"
   }
 }
