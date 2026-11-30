@@ -1,45 +1,95 @@
 {
-  "note": "Extra companies to scan for remediation hiring, beyond the tracker's best-fit targets. Optional 'board' pins the ATS and slug when the name guess fails.",
-  "companies": [
+ "note": "Extra companies to scan, beyond the tracker's best-fit targets. 'board' pins the job board (one board, or a list of candidates tried in order) and also applies to tracker targets with the same name. Pinned boards are never replaced by a guess; if none answers, the company is listed under pinned_board_failed. Workday needs {ats, host, tenant, site}. 'checked' says when and how the pin was confirmed.",
+ "companies": [
+  {
+   "name": "Polymarket",
+   "board": {
+    "ats": "ashby",
+    "slug": "polymarket"
+   }
+  },
+  {
+   "name": "Kraken",
+   "board": [
     {
-      "name": "Polymarket",
-      "board": {
-        "ats": "ashby",
-        "slug": "polymarket"
-      }
+     "ats": "ashby",
+     "slug": "kraken.com"
     },
     {
-      "name": "Kraken"
-    },
-    {
-      "name": "Mercury"
-    },
-    {
-      "name": "Ramp"
-    },
-    {
-      "name": "Plaid"
-    },
-    {
-      "name": "Marqeta"
-    },
-    {
-      "name": "Unit"
-    },
-    {
-      "name": "Synctera"
-    },
-    {
-      "name": "Treasury Prime"
-    },
-    {
-      "name": "Column"
-    },
-    {
-      "name": "Lead Bank"
-    },
-    {
-      "name": "Cross River"
+     "ats": "lever",
+     "slug": "kraken"
     }
-  ]
+   ],
+   "checked": "2026-11-30: unconfirmed. Careful: 'Kraken' is also an Octopus Energy company."
+  },
+  {
+   "name": "Mercury"
+  },
+  {
+   "name": "Ramp",
+   "board": {
+    "ats": "ashby",
+    "slug": "ramp"
+   },
+   "checked": "2026-11-30: job aggregators show Ramp roles opening on Ashby; the old Greenhouse 'ramp' match had 1 role."
+  },
+  {
+   "name": "Plaid"
+  },
+  {
+   "name": "Marqeta",
+   "board": {
+    "ats": "greenhouse",
+    "slug": "marqeta"
+   },
+   "checked": "2026-11-30: live postings at job-boards.greenhouse.io/marqeta."
+  },
+  {
+   "name": "Unit"
+  },
+  {
+   "name": "Synctera"
+  },
+  {
+   "name": "Treasury Prime"
+  },
+  {
+   "name": "Column"
+  },
+  {
+   "name": "Lead Bank"
+  },
+  {
+   "name": "Cross River",
+   "board": [
+    {
+     "ats": "greenhouse",
+     "slug": "crossriver"
+    },
+    {
+     "ats": "greenhouse",
+     "slug": "crossriverbank"
+    }
+   ],
+   "checked": "2026-11-30: Cross River lists roles via Greenhouse; board slug not yet confirmed."
+  },
+  {
+   "name": "Wise",
+   "board": [
+    {
+     "ats": "smartrecruiters",
+     "slug": "Wise"
+    },
+    {
+     "ats": "smartrecruiters",
+     "slug": "WISE"
+    },
+    {
+     "ats": "smartrecruiters",
+     "slug": "Wise1"
+    }
+   ],
+   "checked": "2026-11-30: Wise's recruiting-tech job posts name SmartRecruiters as its ATS; company ID not yet confirmed (first run will tell)."
+  }
+ ]
 }

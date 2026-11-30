@@ -118,7 +118,8 @@
         "note": "Listed as an Evolve partner by a third-party directory; confirm before outreach.",
         "source": "https://banq.ai/provider/evolve-bank-and-trust"
       }
-    ]
+    ],
+    "status_checked": "2026-11-30: no termination found in Federal Reserve releases; independent trackers also list it as open as of late Sept 2026. Treat as open, but say 'no published termination' rather than 'active'."
   },
   {
     "institution": "Sutton Bank (Attica, OH)",
@@ -203,5 +204,20 @@
     ],
     "penalty_usd": 1200000000,
     "url": "https://www.fincen.gov/system/files/2026-10/BoA-Consent-Order-Execution-Final.pdf"
+  },
+  {
+    "institution": "Quaint Oak Bank (Southampton, PA)",
+    "regulator": "FDIC",
+    "action": "Consent order",
+    "date": "2025-05-15",
+    "terminated": "2026-03-30",
+    "segment": "Community bank",
+    "summary": "FDIC and Pennsylvania consent orders over the BSA/AML program and third-party risk; both terminated March 30, 2026 (8-K filed April 2026). Not a live enforcement signal: the bank finished remediation in about ten months. Matt Shovein's move there is still a champion signal on its own.",
+    "themes": [
+      "BSA/AML",
+      "Third-party / fintech"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1391933/000092708926000047/qnto20260402_8k.htm",
+    "status_checked": "2026-11-30"
   }
 ]

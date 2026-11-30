@@ -417,7 +417,7 @@ def main() -> int:
     cutoff = today - timedelta(days=LOOKBACK_DAYS)
     fed = [i for i in fed if date.fromisoformat(i["date"]) >= cutoff]
     statuses["Fed order tagging"] = tag_fed(fed)
-    live = lambda i: i.get("active_order") or date.fromisoformat(i["date"]) >= cutoff
+    live = lambda i: not i.get("terminated") and (i.get("active_order") or date.fromisoformat(i["date"]) >= cutoff)
     manual = [i for i in manual if live(i)]
     partners = fan_out(manual)
     statuses["Partners of banks under order"] = f"{len(partners)} fintech/crypto targets"

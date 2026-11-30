@@ -1,0 +1,78 @@
+{
+  "note": "Sardine product pages for the weekly email's 'Study this' pick. Read from this file so the Monday run never depends on fetching sardine.ai. Proof points are Sardine's own marketing claims, copied from each page on the date shown; re-check pages monthly. 'signals' lists the signal types each product answers.",
+  "checked": "2026-11-30",
+  "products": [
+    {
+      "product": "Sponsor Bank OS (Risk management for sponsor banks)",
+      "url": "https://www.sardine.ai/risk-management-for-sponsor-banks",
+      "problem": "Sponsor banks overseeing many fintech programs rely on manual checks, scattered alerts and rules that drift, which leaves them exposed across programs.",
+      "proof_point": "Cites 4,800+ pre-engineered risk features for spotting cross-program risk.",
+      "signals": ["sponsor bank consent order", "third-party / fintech risk", "BaaS", "partner bank oversight"],
+      "discovery_question": "How do you see risk across all your fintech programs today: one view, or each program's own reports?"
+    },
+    {
+      "product": "AML Transaction Monitoring",
+      "url": "https://www.sardine.ai/transaction-monitoring",
+      "problem": "Compliance teams lose time to false positives and investigations split across disconnected systems, while laundering methods keep changing.",
+      "proof_point": "70% faster case disposition with the Transaction Monitoring Agent (vendor claim; method not stated).",
+      "signals": ["BSA/AML", "SAR backlog", "transaction monitoring findings", "lookback"],
+      "discovery_question": "How much of your SAR prep and alert review is still manual?"
+    },
+    {
+      "product": "Agentic AML Ops",
+      "url": "https://www.sardine.ai/agentic-ai-for-aml",
+      "problem": "AML teams are buried in repetitive reviews and alert queues, with uneven decisions between analysts.",
+      "proof_point": "A customer quote says Sardine's AI agents automate nearly 90% of its fraud and compliance checks.",
+      "signals": ["BSA/AML", "remediation hiring", "alert backlog", "AI in compliance"],
+      "discovery_question": "If you're hiring to clear a backlog, what happens to headcount once the lookback is done?"
+    },
+    {
+      "product": "Sanctions Screening",
+      "url": "https://www.sardine.ai/sanctions-screening",
+      "problem": "Sanctions screening produces so many false-positive alerts that reviewers burn out.",
+      "proof_point": "Claims sanctions alerts resolved up to 95% faster.",
+      "signals": ["sanctions / OFAC", "crypto", "cross-border payments"],
+      "discovery_question": "What share of your sanctions alerts turn out to be false positives?"
+    },
+    {
+      "product": "Global KYC (onboarding)",
+      "url": "https://www.sardine.ai/kyc-onboarding",
+      "problem": "Onboarding can let synthetic identities and deepfakes through, or add friction for real customers.",
+      "proof_point": "98% of KYC alerts auto-resolved with the DocKYC Agent.",
+      "signals": ["KYC / CDD findings", "synthetic identity", "AI-generated documents", "deepfakes"],
+      "discovery_question": "Are AI-generated ID documents getting past your current checks?"
+    },
+    {
+      "product": "Global KYB",
+      "url": "https://www.sardine.ai/kyb",
+      "problem": "Business onboarding is slow and manual and misses hidden ownership and changing risk after approval.",
+      "proof_point": "Cites 580M+ global business profiles.",
+      "signals": ["KYB", "beneficial ownership", "merchant / business accounts", "payment processors"],
+      "discovery_question": "How do you re-check a business's ownership after you've onboarded it?"
+    },
+    {
+      "product": "Account Takeover Protection",
+      "url": "https://www.sardine.ai/account-takeover-protection",
+      "problem": "Attackers take over accounts through phishing, credential stuffing and remote-access scams and move money before defenses react.",
+      "proof_point": "Cites $15.6B+ in U.S. losses tied to account takeover.",
+      "signals": ["account takeover", "impersonation scams", "bank fraud alerts", "phishing"],
+      "discovery_question": "How do you tell a real customer from someone on a remote-access call with them?"
+    },
+    {
+      "product": "Device & Behavior Intelligence",
+      "url": "https://www.sardine.ai/device-and-behavior",
+      "problem": "Fraudsters hide behind new devices, odd behavior and obfuscation tools.",
+      "proof_point": "Prezzee case study: 70% higher approval rate.",
+      "signals": ["bots", "deepfakes", "scams", "behavioral signals", "AI-driven fraud"],
+      "discovery_question": "What do you see about a user's device and behavior before you approve them?"
+    },
+    {
+      "product": "Bank Transactions (ACH, wires, instant payments)",
+      "url": "https://www.sardine.ai/bank-transactions",
+      "problem": "Banks struggle to stop fraudulent outgoing ACH, wire, Zelle and instant payments before the money leaves.",
+      "proof_point": "$800K in fraud losses prevented for a Tier-1 bank.",
+      "signals": ["ACH / wire fraud", "instant payments", "APP scams", "community and regional banks"],
+      "discovery_question": "How do you decide to hold an outgoing payment today, before it settles?"
+    }
+  ]
+}
