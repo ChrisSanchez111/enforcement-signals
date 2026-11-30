@@ -10,17 +10,11 @@
   },
   {
    "name": "Kraken",
-   "board": [
-    {
-     "ats": "ashby",
-     "slug": "kraken.com"
-    },
-    {
-     "ats": "lever",
-     "slug": "kraken"
-    }
-   ],
-   "checked": "2026-11-30: unconfirmed. Careful: 'Kraken' is also an Octopus Energy company."
+   "board": {
+    "ats": "ashby",
+    "slug": "kraken.com"
+   },
+   "checked": "2026-11-30: confirmed by scan on 2026-11-30 (Ashby 'kraken.com', the crypto exchange)."
   },
   {
    "name": "Mercury"
@@ -38,11 +32,17 @@
   },
   {
    "name": "Marqeta",
-   "board": {
-    "ats": "greenhouse",
-    "slug": "marqeta"
-   },
-   "checked": "2026-11-30: live postings at job-boards.greenhouse.io/marqeta."
+   "board": [
+    {
+     "ats": "greenhouse",
+     "slug": "marqeta"
+    },
+    {
+     "ats": "greenhouse",
+     "slug": "mqreferrals"
+    }
+   ],
+   "checked": "2026-11-30: live postings on Greenhouse boards 'marqeta' and 'mqreferrals'; first scan timed out, so the timeout was raised."
   },
   {
    "name": "Unit"
@@ -75,21 +75,11 @@
   },
   {
    "name": "Wise",
-   "board": [
-    {
-     "ats": "smartrecruiters",
-     "slug": "Wise"
-    },
-    {
-     "ats": "smartrecruiters",
-     "slug": "WISE"
-    },
-    {
-     "ats": "smartrecruiters",
-     "slug": "Wise1"
-    }
-   ],
-   "checked": "2026-11-30: Wise's recruiting-tech job posts name SmartRecruiters as its ATS; company ID not yet confirmed (first run will tell)."
+   "board": {
+    "ats": "smartrecruiters",
+    "slug": "Wise"
+   },
+   "checked": "2026-11-30: confirmed by scan on 2026-11-30 (SmartRecruiters 'Wise')."
   }
  ]
 }

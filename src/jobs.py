@@ -47,7 +47,7 @@ USER_AGENT = "enforcement-signals (independent research project; github.com/Chri
 RECHECK_DAYS = 30  # retry companies with no board found after this many days
 
 SUSPECT_MAX = 5  # a guessed board with fewer open roles than this may be the wrong company
-DETAIL_MAX = 25  # most job pages fetched per board when the list has no descriptions
+DETAIL_MAX = 60  # most job pages fetched per board when the list has no descriptions
 
 BOARDS = {
     "greenhouse": "https://boards-api.greenhouse.io/v1/boards/{slug}/jobs?content=true",
@@ -123,7 +123,7 @@ def fetch_json(url: str, body: dict | None = None):
         headers["Content-Type"] = "application/json"
     req = urllib.request.Request(url, data=data, headers=headers)
     try:
-        with urllib.request.urlopen(req, timeout=20) as r:
+        with urllib.request.urlopen(req, timeout=45) as r:
             return json.loads(r.read().decode("utf-8", "replace"))
     except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError, ValueError):
         return None
@@ -233,14 +233,22 @@ def fetch_board(board: dict) -> list[dict]:
                 j["text"] = detail_text("workday", fetch_json(WORKDAY_JOB.format(path=j["path"], **base)))
                 fetched += 1
         return jobs
-    jobs = parse_board(ats, fetch_json(BOARDS[ats].format(slug=board["slug"])))
     if ats == "smartrecruiters":
+        jobs, offset = [], 0
+        while offset < 1000:  # the API returns at most 100 per page
+            page = fetch_json(BOARDS[ats].format(slug=board["slug"]) + f"&offset={offset}")
+            got = parse_board(ats, page)
+            jobs += got
+            if len(got) < 100:
+                break
+            offset += 100
         fetched = 0
         for j in jobs:
             if fetched < DETAIL_MAX and j.get("detail") and ROLE_RE.search(j["title"]):
                 j["text"] = detail_text("smartrecruiters", fetch_json(j["detail"]))
                 fetched += 1
-    return jobs
+        return jobs
+    return parse_board(ats, fetch_json(BOARDS[ats].format(slug=board["slug"])))
 
 
 def board_url(board: dict) -> str:
