@@ -2,12 +2,12 @@
   "affirm": {
     "ats": "greenhouse",
     "slug": "affirm",
-    "checked": "2026-11-23"
+    "checked": "2026-11-30"
   },
   "branch": {
     "ats": "greenhouse",
     "slug": "branch",
-    "checked": "2026-11-23"
+    "checked": "2026-11-30"
   },
   "cash app": {
     "ats": null,
@@ -17,12 +17,12 @@
   "circle": {
     "ats": "ashby",
     "slug": "circle",
-    "checked": "2026-11-23"
+    "checked": "2026-11-30"
   },
   "column": {
     "ats": "ashby",
     "slug": "column",
-    "checked": "2026-11-23"
+    "checked": "2026-11-30"
   },
   "community federal savings bank": {
     "ats": null,
@@ -37,17 +37,17 @@
   "crypto.com": {
     "ats": "lever",
     "slug": "crypto",
-    "checked": "2026-11-23"
+    "checked": "2026-11-30"
   },
   "earnin": {
     "ats": "greenhouse",
     "slug": "earnin",
-    "checked": "2026-11-23"
+    "checked": "2026-11-30"
   },
   "evolve bank & trust": {
     "ats": "ashby",
     "slug": "evolve",
-    "checked": "2026-11-23"
+    "checked": "2026-11-30"
   },
   "kraken": {
     "ats": null,
@@ -57,7 +57,7 @@
   "lead bank": {
     "ats": "ashby",
     "slug": "leadbank",
-    "checked": "2026-11-23"
+    "checked": "2026-11-30"
   },
   "marqeta": {
     "ats": null,
@@ -72,37 +72,37 @@
   "mercury": {
     "ats": "greenhouse",
     "slug": "mercury",
-    "checked": "2026-11-23"
+    "checked": "2026-11-30"
   },
   "piermont bank": {
     "ats": "greenhouse",
     "slug": "piermontbank",
-    "checked": "2026-11-23"
+    "checked": "2026-11-30"
   },
   "plaid": {
     "ats": "ashby",
     "slug": "plaid",
-    "checked": "2026-11-23"
+    "checked": "2026-11-30"
   },
   "polymarket": {
     "ats": "ashby",
     "slug": "polymarket",
-    "checked": "2026-11-23"
+    "checked": "2026-11-30"
   },
   "ramp": {
     "ats": "greenhouse",
     "slug": "ramp",
-    "checked": "2026-11-23"
+    "checked": "2026-11-30"
   },
   "stellar development foundation": {
     "ats": "ashby",
     "slug": "stellar",
-    "checked": "2026-11-23"
+    "checked": "2026-11-30"
   },
   "step": {
     "ats": "greenhouse",
     "slug": "step",
-    "checked": "2026-11-23"
+    "checked": "2026-11-30"
   },
   "sutton bank": {
     "ats": null,
@@ -112,7 +112,7 @@
   "synctera": {
     "ats": "ashby",
     "slug": "synctera",
-    "checked": "2026-11-23"
+    "checked": "2026-11-30"
   },
   "thredd": {
     "ats": null,
@@ -122,12 +122,12 @@
   "treasury prime": {
     "ats": "greenhouse",
     "slug": "treasuryprime",
-    "checked": "2026-11-23"
+    "checked": "2026-11-30"
   },
   "unit": {
     "ats": "ashby",
     "slug": "unit",
-    "checked": "2026-11-23"
+    "checked": "2026-11-30"
   },
   "united texas bank": {
     "ats": null,
@@ -137,6 +137,6 @@
   "wise": {
     "ats": "greenhouse",
     "slug": "wise",
-    "checked": "2026-11-23"
+    "checked": "2026-11-30"
   }
 }

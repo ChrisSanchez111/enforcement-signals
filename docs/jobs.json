@@ -1,14 +1,14 @@
 {
-  "generated": "2026-11-23",
+  "generated": "2026-11-30",
   "note": "Public job-board APIs (Greenhouse, Lever, Ashby). Boards are matched by name, so check the company before acting. Companies on other systems (Workday, iCIMS, own sites) aren't covered.",
   "companies": [
     {
       "company": "Crypto.com",
       "ats": "lever",
       "board": "https://api.lever.co/v0/postings/crypto",
-      "open_roles": 91,
-      "fincrime_roles": 8,
-      "remediation_roles": 5,
+      "open_roles": 94,
+      "fincrime_roles": 11,
+      "remediation_roles": 7,
       "level": "remediation",
       "jobs": [
         {
@@ -28,6 +28,24 @@
           "signals": [
             "remediation",
             "regulator-facing"
+          ]
+        },
+        {
+          "title": "Senior Compliance Analyst, Canada",
+          "url": "https://jobs.lever.co/crypto/2da41337-1968-407e-8837-d703bca8d212",
+          "location": "Canada",
+          "signals": [
+            "remediation",
+            "regulator-facing"
+          ]
+        },
+        {
+          "title": "Senior Manager, Global Compliance Strategy and Policies (Bulgaria)",
+          "url": "https://jobs.lever.co/crypto/b9bb3aa3-7465-4081-80b9-3ef07160af2d",
+          "location": "Sofia",
+          "signals": [
+            "remediation",
+            "enforcement action"
           ]
         },
         {
@@ -83,8 +101,8 @@
       "ats": "greenhouse",
       "board": "https://boards-api.greenhouse.io/v1/boards/affirm/jobs",
       "open_roles": 218,
-      "fincrime_roles": 11,
-      "remediation_roles": 3,
+      "fincrime_roles": 10,
+      "remediation_roles": 2,
       "level": "remediation",
       "jobs": [
         {
@@ -105,15 +123,6 @@
             "remediation",
             "regulatory findings",
             "regulator-facing"
-          ]
-        },
-        {
-          "title": "Compliance Lead, Testing ",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/7994549003",
-          "location": "Remote US",
-          "signals": [
-            "remediation",
-            "regulatory findings"
           ]
         },
         {
@@ -148,14 +157,20 @@
         },
         {
           "title": "Senior Software Engineer, Backend (Trust & Safety)",
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/8197334003",
+          "location": "Remote US",
+          "signals": []
+        },
+        {
+          "title": "Senior Software Engineer, Backend (Trust & Safety)",
           "url": "https://job-boards.greenhouse.io/affirm/jobs/8197336003",
           "location": "Remote Canada",
           "signals": []
         },
         {
-          "title": "Senior Software Engineer, Backend (Trust & Safety)",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/8197334003",
-          "location": "Remote US",
+          "title": "Software Engineer I, Fullstack (Disputes Platform)",
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/8196691003",
+          "location": "Remote Canada",
           "signals": []
         }
       ],
@@ -212,7 +227,7 @@
       "company": "Mercury",
       "ats": "greenhouse",
       "board": "https://boards-api.greenhouse.io/v1/boards/mercury/jobs",
-      "open_roles": 69,
+      "open_roles": 67,
       "fincrime_roles": 5,
       "remediation_roles": 2,
       "level": "remediation",
@@ -292,7 +307,7 @@
       "company": "Column",
       "ats": "ashby",
       "board": "https://api.ashbyhq.com/posting-api/job-board/column",
-      "open_roles": 24,
+      "open_roles": 23,
       "fincrime_roles": 2,
       "remediation_roles": 2,
       "level": "remediation",
@@ -320,8 +335,8 @@
       "company": "Plaid",
       "ats": "ashby",
       "board": "https://api.ashbyhq.com/posting-api/job-board/plaid",
-      "open_roles": 145,
-      "fincrime_roles": 12,
+      "open_roles": 144,
+      "fincrime_roles": 11,
       "remediation_roles": 1,
       "level": "remediation",
       "jobs": [
@@ -364,12 +379,6 @@
           "signals": []
         },
         {
-          "title": "Fraud Strategist",
-          "url": "https://jobs.ashbyhq.com/plaid/6dbf0f7f-ef35-4037-9418-6b2460f41345",
-          "location": "San Francisco HQ",
-          "signals": []
-        },
-        {
           "title": "GTM Compliance Analyst",
           "url": "https://jobs.ashbyhq.com/plaid/d2c9d8b1-0428-4fdf-8b00-fd3ea28271b3",
           "location": "New York City Office",
@@ -384,6 +393,12 @@
         {
           "title": "Staff Data Scientist - Fraud",
           "url": "https://jobs.ashbyhq.com/plaid/361c4725-ab72-4895-a3aa-9b642f4927a9",
+          "location": "New York City Office",
+          "signals": []
+        },
+        {
+          "title": "Staff Machine Learning Engineer (Research Scientist) - Fraud",
+          "url": "https://jobs.ashbyhq.com/plaid/5e56c0a6-3caa-4255-8c63-95c29cbc2a32",
           "location": "New York City Office",
           "signals": []
         }
@@ -437,7 +452,7 @@
       "company": "Lead Bank",
       "ats": "ashby",
       "board": "https://api.ashbyhq.com/posting-api/job-board/leadbank",
-      "open_roles": 14,
+      "open_roles": 12,
       "fincrime_roles": 1,
       "remediation_roles": 1,
       "level": "remediation",
@@ -457,7 +472,7 @@
       "company": "Earnin",
       "ats": "greenhouse",
       "board": "https://boards-api.greenhouse.io/v1/boards/earnin/jobs",
-      "open_roles": 26,
+      "open_roles": 25,
       "fincrime_roles": 0,
       "remediation_roles": 0,
       "level": "none",
@@ -492,7 +507,7 @@
       "company": "Circle",
       "ats": "ashby",
       "board": "https://api.ashbyhq.com/posting-api/job-board/circle",
-      "open_roles": 5,
+      "open_roles": 4,
       "fincrime_roles": 0,
       "remediation_roles": 0,
       "level": "none",
@@ -504,7 +519,7 @@
       "company": "Stellar Development Foundation",
       "ats": "ashby",
       "board": "https://api.ashbyhq.com/posting-api/job-board/stellar",
-      "open_roles": 20,
+      "open_roles": 18,
       "fincrime_roles": 0,
       "remediation_roles": 0,
       "level": "none",
