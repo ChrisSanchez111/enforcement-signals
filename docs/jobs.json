@@ -7,8 +7,8 @@
       "ats": "lever",
       "board": "https://api.lever.co/v0/postings/crypto",
       "match": "guessed",
-      "open_roles": 96,
-      "fincrime_roles": 10,
+      "open_roles": 97,
+      "fincrime_roles": 11,
       "remediation_roles": 6,
       "level": "remediation",
       "jobs": [
@@ -68,6 +68,14 @@
           ]
         },
         {
+          "title": "Director, Sanctions",
+          "url": "https://jobs.lever.co/crypto/bbe4458c-9b35-459a-ba77-a691a482afff",
+          "location": "New York",
+          "signals": [
+            "remediation"
+          ]
+        },
+        {
           "title": "Senior Financial Crime Manager, UK",
           "url": "https://jobs.lever.co/crypto/fefd423f-f72e-47ff-907e-a28228e3f38e",
           "location": "London",
@@ -86,12 +94,6 @@
           "url": "https://jobs.lever.co/crypto/8d9fe58f-152a-438a-b238-78b032888f79",
           "location": "Saint Julian's, Malta",
           "signals": []
-        },
-        {
-          "title": "VP, Global Compliance Strategy and Policies",
-          "url": "https://jobs.lever.co/crypto/cda4a1a9-bdf7-4fdb-aab1-24660be66edd",
-          "location": "London",
-          "signals": []
         }
       ],
       "source": "tracker",
@@ -102,8 +104,8 @@
       "ats": "smartrecruiters",
       "board": "https://api.smartrecruiters.com/v1/companies/Wise/postings",
       "match": "pinned",
-      "open_roles": 415,
-      "fincrime_roles": 86,
+      "open_roles": 408,
+      "fincrime_roles": 88,
       "remediation_roles": 2,
       "level": "remediation",
       "jobs": [
@@ -125,6 +127,14 @@
           "signals": [
             "remediation",
             "regulatory findings"
+          ]
+        },
+        {
+          "title": "Compliance Lead - Canada",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000164348550",
+          "location": "Ottawa, ca",
+          "signals": [
+            "remediation"
           ]
         },
         {
@@ -182,14 +192,6 @@
           "signals": [
             "remediation"
           ]
-        },
-        {
-          "title": "Senior Product Compliance Manager - AI",
-          "url": "https://jobs.smartrecruiters.com/Wise/744000163557562",
-          "location": "London, gb",
-          "signals": [
-            "remediation"
-          ]
         }
       ],
       "source": "tracker",
@@ -200,15 +202,15 @@
       "ats": "greenhouse",
       "board": "https://boards-api.greenhouse.io/v1/boards/affirm/jobs",
       "match": "guessed",
-      "open_roles": 218,
+      "open_roles": 217,
       "fincrime_roles": 10,
       "remediation_roles": 2,
       "level": "remediation",
       "jobs": [
         {
           "title": "Compliance Manager, Card",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/7979495003",
-          "location": "Remote US",
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/7979497003",
+          "location": "Remote Canada",
           "signals": [
             "remediation",
             "regulatory findings",
@@ -217,8 +219,8 @@
         },
         {
           "title": "Compliance Manager, Card",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/7979497003",
-          "location": "Remote Canada",
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/7979495003",
+          "location": "Remote US",
           "signals": [
             "remediation",
             "regulatory findings",
@@ -358,7 +360,7 @@
       "ats": "ashby",
       "board": "https://api.ashbyhq.com/posting-api/job-board/kraken.com",
       "match": "pinned",
-      "open_roles": 93,
+      "open_roles": 91,
       "fincrime_roles": 9,
       "remediation_roles": 0,
       "level": "build-out",
@@ -427,7 +429,7 @@
       "ats": "ashby",
       "board": "https://api.ashbyhq.com/posting-api/job-board/ramp",
       "match": "pinned",
-      "open_roles": 183,
+      "open_roles": 182,
       "fincrime_roles": 9,
       "remediation_roles": 0,
       "level": "build-out",
@@ -496,7 +498,7 @@
       "ats": "ashby",
       "board": "https://api.ashbyhq.com/posting-api/job-board/plaid",
       "match": "guessed",
-      "open_roles": 144,
+      "open_roles": 143,
       "fincrime_roles": 7,
       "remediation_roles": 0,
       "level": "build-out",
@@ -551,22 +553,14 @@
       "ats": "ashby",
       "board": "https://api.ashbyhq.com/posting-api/job-board/polymarket",
       "match": "pinned",
-      "open_roles": 33,
-      "fincrime_roles": 5,
+      "open_roles": 32,
+      "fincrime_roles": 4,
       "remediation_roles": 0,
       "level": "build-out",
       "jobs": [
         {
           "title": "Head of Fraud",
           "url": "https://jobs.ashbyhq.com/polymarket/b7c17b49-aef7-4d30-a441-ddd143a88f35",
-          "location": "New York",
-          "signals": [
-            "regulator-facing"
-          ]
-        },
-        {
-          "title": "Sanctions Compliance Officer ",
-          "url": "https://jobs.ashbyhq.com/polymarket/a72b3123-7a08-4cc4-a00b-18c61a42d5c1",
           "location": "New York",
           "signals": [
             "regulator-facing"
@@ -723,7 +717,7 @@
       "ats": "greenhouse",
       "board": "https://boards-api.greenhouse.io/v1/boards/earnin/jobs",
       "match": "guessed",
-      "open_roles": 25,
+      "open_roles": 26,
       "fincrime_roles": 0,
       "remediation_roles": 0,
       "level": "none",
