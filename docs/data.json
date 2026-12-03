@@ -1,14 +1,46 @@
 {
-  "generated": "2026-11-30",
-  "month": "2026-11",
+  "generated": "2026-12-03",
+  "month": "2026-12",
   "sources": {
     "Federal Reserve CSV": "ok (https://www.federalreserve.gov/supervisionreg/files/enforcementactions.csv), 334 open institution actions",
-    "OCC monthly releases": "unavailable this run; using 23 cached monthly releases",
-    "Curated (OCC, FDIC, FinCEN, other)": "10 actions",
+    "OCC monthly releases": "ok, 23 monthly enforcement releases known (0 new pages checked, 0 errors), 16 bank actions",
+    "FDIC monthly lists": "ok (browser), 12 monthly lists known (0 new, 0 pages checked), 23 bank orders, 31 terminations",
+    "FDIC order tagging": "read 23 new orders, 0 unreadable, 23 cached",
+    "FinCEN enforcement actions": "ok via browser, 56 bank and money-services actions",
+    "Curated (sponsor-bank partners, older orders)": "10 actions",
     "Fed order tagging": "read 0 new orders, 2 unreadable, 3 cached",
+    "Orders lifted (FDIC terminations)": "4 removed",
     "Partners of banks under order": "12 fintech/crypto targets"
   },
   "actions": [
+    {
+      "institution": "Regent Bank (Tulsa, OK)",
+      "regulator": "FDIC",
+      "action": "Consent order",
+      "date": "2026-10-27",
+      "summary": "Tagged automatically from the FDIC order text.",
+      "docket": "FDIC-26-0072b",
+      "url": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001dbJUgYAM?operationContext=S1",
+      "source": "FDIC orders site (automated)",
+      "themes": [
+        "BSA/AML",
+        "Third-party / fintech"
+      ],
+      "segment": "Sponsor bank",
+      "customer": false,
+      "icp": true,
+      "solutions": [
+        "Sanctions Screening",
+        "Sponsor Banking",
+        "Transaction Monitoring",
+        "Agentic AML Ops"
+      ],
+      "opener": "Orders like this usually come with an end-to-end program review on a deadline. How are you handling first-pass alert review while that's underway?",
+      "tier": "Just hit",
+      "score": 95,
+      "first_seen": "2026-12-03",
+      "new": true
+    },
     {
       "institution": "United Texas Bank, N.A. (Dallas, TX)",
       "regulator": "OCC",
@@ -213,6 +245,32 @@
       "score": 80,
       "first_seen": "2026-11-20",
       "new": false
+    },
+    {
+      "institution": "Paxful, Inc. and Paxful USA, Inc.",
+      "regulator": "FinCEN",
+      "action": "Consent order (civil money penalty)",
+      "date": "2025-12-09",
+      "summary": "FinCEN Bank Secrecy Act enforcement action, matter 2025-02.",
+      "themes": [
+        "BSA/AML"
+      ],
+      "url": "https://www.fincen.gov/system/files/2025-12/PaxfulConsentOrder.pdf",
+      "source": "FinCEN enforcement actions (automated)",
+      "segment": "Crypto",
+      "customer": false,
+      "icp": true,
+      "solutions": [
+        "Transaction Monitoring",
+        "Agentic AML Ops",
+        "Customer Risk Rating",
+        "Case Management"
+      ],
+      "opener": "Orders like this usually come with an end-to-end program review on a deadline. How are you handling first-pass alert review while that's underway?",
+      "tier": "Remediating",
+      "score": 80,
+      "first_seen": "2026-12-03",
+      "new": true
     },
     {
       "institution": "Wise",
@@ -651,6 +709,33 @@
       "new": false
     },
     {
+      "institution": "CBW Bank (Weir, KS)",
+      "regulator": "FDIC",
+      "action": "Civil money penalty",
+      "date": "2026-09-09",
+      "summary": "Tagged automatically from the FDIC order text.",
+      "docket": "FDIC-22-0171k",
+      "url": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001Xc7y8YAB?operationContext=S1",
+      "source": "FDIC orders site (automated)",
+      "themes": [
+        "BSA/AML"
+      ],
+      "segment": "Community bank",
+      "customer": false,
+      "icp": false,
+      "solutions": [
+        "Transaction Monitoring",
+        "Agentic AML Ops",
+        "Customer Risk Rating",
+        "Case Management"
+      ],
+      "opener": "Orders like this usually come with an end-to-end program review on a deadline. How are you handling first-pass alert review while that's underway?",
+      "tier": "Just hit",
+      "score": 60,
+      "first_seen": "2026-12-03",
+      "new": true
+    },
+    {
       "institution": "Bank of America, N.A. (Charlotte, NC)",
       "regulator": "OCC",
       "action": "Civil money penalty ($750M)",
@@ -676,6 +761,33 @@
       "score": 60,
       "first_seen": "2026-11-20",
       "new": false
+    },
+    {
+      "institution": "Chesterfield State Bank (Chesterfield, IL)",
+      "regulator": "FDIC",
+      "action": "Consent order",
+      "date": "2026-08-20",
+      "summary": "Tagged automatically from the FDIC order text.",
+      "docket": "FDIC-24-0001b",
+      "url": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001TxaSzYAJ?operationContext=S1",
+      "source": "FDIC orders site (automated)",
+      "themes": [
+        "BSA/AML"
+      ],
+      "segment": "Community bank",
+      "customer": false,
+      "icp": false,
+      "solutions": [
+        "Transaction Monitoring",
+        "Agentic AML Ops",
+        "Customer Risk Rating",
+        "Case Management"
+      ],
+      "opener": "Orders like this usually come with an end-to-end program review on a deadline. How are you handling first-pass alert review while that's underway?",
+      "tier": "Just hit",
+      "score": 55,
+      "first_seen": "2026-12-03",
+      "new": true
     },
     {
       "institution": "American Express Company, New York, New York; American Express Travel Related Services Company, Inc., New York, New York",
@@ -758,6 +870,99 @@
       "new": false
     },
     {
+      "institution": "Covington County Bank (Collins, MS)",
+      "regulator": "FDIC",
+      "action": "Consent order",
+      "date": "2026-03-26",
+      "summary": "Tagged automatically from the FDIC order text.",
+      "docket": "FDIC-26-0011b",
+      "url": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000019kAxyYAE?operationContext=S1",
+      "source": "FDIC orders site (automated)",
+      "themes": [
+        "BSA/AML"
+      ],
+      "segment": "Community bank",
+      "customer": false,
+      "icp": false,
+      "solutions": [
+        "Transaction Monitoring",
+        "Agentic AML Ops",
+        "Customer Risk Rating",
+        "Case Management"
+      ],
+      "opener": "Orders like this usually come with an end-to-end program review on a deadline. How are you handling first-pass alert review while that's underway?",
+      "tier": "Remediating",
+      "score": 45,
+      "first_seen": "2026-12-03",
+      "new": true
+    },
+    {
+      "institution": "Medallion Bank (Salt Lake City, UT)",
+      "regulator": "FDIC",
+      "action": "Written agreement",
+      "date": "2026-09-21",
+      "summary": "Tagged automatically from the FDIC order text.",
+      "docket": "FDIC-26-0089WA",
+      "url": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001YD5aaYAD?operationContext=S1",
+      "source": "FDIC orders site (automated)",
+      "themes": [
+        "Safety & soundness"
+      ],
+      "segment": "Community bank",
+      "customer": false,
+      "icp": false,
+      "solutions": [],
+      "opener": "",
+      "tier": "Just hit",
+      "score": 25,
+      "first_seen": "2026-12-03",
+      "new": true
+    },
+    {
+      "institution": "Bank of Ontario (Ontario, WI)",
+      "regulator": "FDIC",
+      "action": "Consent order",
+      "date": "2026-08-06",
+      "summary": "Tagged automatically from the FDIC order text.",
+      "docket": "FDIC-26-0019b",
+      "url": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001TxFjbYAF?operationContext=S1",
+      "source": "FDIC orders site (automated)",
+      "themes": [
+        "Safety & soundness"
+      ],
+      "segment": "Community bank",
+      "customer": false,
+      "icp": false,
+      "solutions": [],
+      "opener": "",
+      "tier": "Just hit",
+      "score": 20,
+      "first_seen": "2026-12-03",
+      "new": true
+    },
+    {
+      "institution": "First Guaranty Bank (Hammond, LA)",
+      "regulator": "FDIC",
+      "action": "Consent order",
+      "date": "2026-08-07",
+      "summary": "Tagged automatically from the FDIC order text.",
+      "docket": "FDIC-26-0005b",
+      "url": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001TyAA2YAN?operationContext=S1",
+      "source": "FDIC orders site (automated)",
+      "themes": [
+        "Safety & soundness"
+      ],
+      "segment": "Community bank",
+      "customer": false,
+      "icp": false,
+      "solutions": [],
+      "opener": "",
+      "tier": "Just hit",
+      "score": 20,
+      "first_seen": "2026-12-03",
+      "new": true
+    },
+    {
       "institution": "Ontario Bancorporation, Inc., Ontario, Wisconsin",
       "regulator": "Federal Reserve",
       "action": "Written Agreement",
@@ -821,6 +1026,94 @@
       "new": false
     },
     {
+      "institution": "MutualOne Bank (Framingham, MA)",
+      "regulator": "FDIC",
+      "action": "Consent order",
+      "date": "2026-01-13",
+      "summary": "Tagged automatically from the FDIC order text.",
+      "docket": "FDIC-26-0001b",
+      "url": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000013gUnXYAU?operationContext=S1",
+      "source": "FDIC orders site (automated)",
+      "themes": [
+        "Safety & soundness"
+      ],
+      "segment": "Community bank",
+      "customer": false,
+      "icp": false,
+      "solutions": [],
+      "opener": "",
+      "tier": "Remediating",
+      "score": 10,
+      "first_seen": "2026-12-03",
+      "new": true
+    },
+    {
+      "institution": "Union County Savings Bank (Elizabeth, NJ)",
+      "regulator": "FDIC",
+      "action": "Consent order",
+      "date": "2026-02-19",
+      "summary": "Tagged automatically from the FDIC order text.",
+      "docket": "FDIC-22-0042b",
+      "url": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000016cJFgYAM?operationContext=S1",
+      "source": "FDIC orders site (automated)",
+      "themes": [
+        "Safety & soundness"
+      ],
+      "segment": "Community bank",
+      "customer": false,
+      "icp": false,
+      "solutions": [],
+      "opener": "",
+      "tier": "Remediating",
+      "score": 10,
+      "first_seen": "2026-12-03",
+      "new": true
+    },
+    {
+      "institution": "Farmers and Mechanics Federal Savings Bank (Bloomfield, IN)",
+      "regulator": "FDIC",
+      "action": "Consent order",
+      "date": "2026-04-15",
+      "summary": "Tagged automatically from the FDIC order text.",
+      "docket": "FDIC-25-0142b",
+      "url": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001Nrwy4YAB?operationContext=S1",
+      "source": "FDIC orders site (automated)",
+      "themes": [
+        "Safety & soundness"
+      ],
+      "segment": "Community bank",
+      "customer": false,
+      "icp": false,
+      "solutions": [],
+      "opener": "",
+      "tier": "Remediating",
+      "score": 10,
+      "first_seen": "2026-12-03",
+      "new": true
+    },
+    {
+      "institution": "Oriental Bank (San Juan, PR)",
+      "regulator": "FDIC",
+      "action": "Civil money penalty",
+      "date": "2026-06-12",
+      "summary": "Tagged automatically from the FDIC order text.",
+      "docket": "FDIC-26-0026k",
+      "url": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001MJ46FYAT?operationContext=S1",
+      "source": "FDIC orders site (automated)",
+      "themes": [
+        "Unclassified"
+      ],
+      "segment": "Community bank",
+      "customer": false,
+      "icp": false,
+      "solutions": [],
+      "opener": "",
+      "tier": "Just hit",
+      "score": 10,
+      "first_seen": "2026-12-03",
+      "new": true
+    },
+    {
       "institution": "SouthPoint Bancshares, Inc., Birmingham, Alabama",
       "regulator": "Federal Reserve",
       "action": "Written Agreement",
@@ -840,6 +1133,28 @@
       "score": 10,
       "first_seen": "2026-11-20",
       "new": false
+    },
+    {
+      "institution": "Old Glory Bank (Elmore City, OK)",
+      "regulator": "FDIC",
+      "action": "Prompt corrective action directive",
+      "date": "2026-08-28",
+      "summary": "Tagged automatically from the FDIC order text.",
+      "docket": "FDIC-26-0037PCAS",
+      "url": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001TwbrAYAR?operationContext=S1",
+      "source": "FDIC orders site (automated)",
+      "themes": [
+        "Safety & soundness"
+      ],
+      "segment": "Community bank",
+      "customer": false,
+      "icp": false,
+      "solutions": [],
+      "opener": "",
+      "tier": "Just hit",
+      "score": 10,
+      "first_seen": "2026-12-03",
+      "new": true
     },
     {
       "institution": "The Federal Savings Bank (Chicago, Illinois)",
@@ -894,6 +1209,94 @@
       "score": 0,
       "first_seen": "2026-11-20",
       "new": false
+    },
+    {
+      "institution": "Main Street Bank Corp. (Wooster, OH)",
+      "regulator": "FDIC",
+      "action": "Civil money penalty",
+      "date": "2026-03-04",
+      "summary": "Tagged automatically from the FDIC order text.",
+      "docket": "FDIC-26-0006k",
+      "url": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000019jBYFYA2?operationContext=S1",
+      "source": "FDIC orders site (automated)",
+      "themes": [
+        "Unclassified"
+      ],
+      "segment": "Community bank",
+      "customer": false,
+      "icp": false,
+      "solutions": [],
+      "opener": "",
+      "tier": "Remediating",
+      "score": 0,
+      "first_seen": "2026-12-03",
+      "new": true
+    },
+    {
+      "institution": "Bank of Odessa (Odessa, MO)",
+      "regulator": "FDIC",
+      "action": "Civil money penalty",
+      "date": "2026-03-06",
+      "summary": "Tagged automatically from the FDIC order text.",
+      "docket": "FDIC-25-0133k",
+      "url": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000019jy7IYAQ?operationContext=S1",
+      "source": "FDIC orders site (automated)",
+      "themes": [
+        "Unclassified"
+      ],
+      "segment": "Community bank",
+      "customer": false,
+      "icp": false,
+      "solutions": [],
+      "opener": "",
+      "tier": "Remediating",
+      "score": 0,
+      "first_seen": "2026-12-03",
+      "new": true
+    },
+    {
+      "institution": "Alliance Community Bank (Petersburg, IL)",
+      "regulator": "FDIC",
+      "action": "Civil money penalty",
+      "date": "2026-05-11",
+      "summary": "Tagged automatically from the FDIC order text.",
+      "docket": "FDIC-26-0027k",
+      "url": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001GbKETYA3?operationContext=S1",
+      "source": "FDIC orders site (automated)",
+      "themes": [
+        "Unclassified"
+      ],
+      "segment": "Community bank",
+      "customer": false,
+      "icp": false,
+      "solutions": [],
+      "opener": "",
+      "tier": "Remediating",
+      "score": 0,
+      "first_seen": "2026-12-03",
+      "new": true
+    },
+    {
+      "institution": "Planters Bank & Trust Company (Indianola, MS)",
+      "regulator": "FDIC",
+      "action": "Civil money penalty",
+      "date": "2026-06-05",
+      "summary": "Tagged automatically from the FDIC order text.",
+      "docket": "FDIC-26-0035k",
+      "url": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001MJUlUYAX?operationContext=S1",
+      "source": "FDIC orders site (automated)",
+      "themes": [
+        "Unclassified"
+      ],
+      "segment": "Community bank",
+      "customer": false,
+      "icp": false,
+      "solutions": [],
+      "opener": "",
+      "tier": "Remediating",
+      "score": 0,
+      "first_seen": "2026-12-03",
+      "new": true
     }
   ]
 }

@@ -17,16 +17,21 @@ permissions:
 jobs:
   collect:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install PDF reader
-        run: pip install "pypdf>=5,<7"
+      - name: Install PDF reader and headless browser
+        timeout-minutes: 8
+        run: |
+          pip install "pypdf>=5,<7" "playwright==1.49.1"
+          python -m playwright install --with-deps chromium
       - name: Run tests
         run: python -m unittest discover -s tests -v
       - name: Collect enforcement actions
+        timeout-minutes: 15
         run: python src/collect.py
       - name: Scan job boards for remediation hiring
         run: python src/jobs.py || echo "Job scan failed; continuing."
@@ -34,7 +39,7 @@ jobs:
         run: |
           git config user.name "enforcement-signals bot"
           git config user.email "actions@users.noreply.github.com"
-          git add docs/data.json docs/jobs.json targets/ data/fed_cache.json data/occ_cache.json data/job_boards_cache.json
+          git add docs/data.json docs/jobs.json targets/ data/fed_cache.json data/occ_cache.json data/fdic_cache.json data/job_boards_cache.json
           if git diff --cached --quiet; then
             echo "No changes this run."
           else

@@ -1,0 +1,1677 @@
+{
+  "lists": {
+    "2025-12": {
+      "released": "2025-12-26",
+      "rows": [
+        {
+          "bank": "Bank of Louisiana",
+          "category": "Termination of Action",
+          "city": "NEW ORLEANS",
+          "docket": "FDIC-12-489b",
+          "issued": "11/7/2025",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00000ukawHYAQ?operationContext=S1"
+          ],
+          "respondent": "Bank of Louisiana",
+          "state": "LA",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "Citizens Bank & Trust Company of Vivian, Louisiana",
+          "category": "Termination of Action",
+          "city": "VIVIAN",
+          "docket": "FDIC-23-0034b",
+          "issued": "11/6/2025",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00000uk6P1YAI?operationContext=S1"
+          ],
+          "respondent": "Citizens Bank & Trust Company of Vivian, Louisiana",
+          "state": "LA",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "Community Valley Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "EL CENTRO",
+          "docket": "FDIC-25-0069p",
+          "issued": "12/9/2025",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00000zACpgYAG?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00000zACpgYAG?operationContext=S1",
+          "respondent": "Community Valley Bank",
+          "state": "CA",
+          "type": "Voluntary Termination of Deposit Insurance"
+        },
+        {
+          "bank": "SouthPoint Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "BIRMINGHAM",
+          "docket": "FDIC-25-0134b",
+          "issued": "11/4/2025",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00000w0Iy3YAE?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00000w0Iy3YAE?operationContext=S1",
+          "respondent": "SouthPoint Bank",
+          "state": "AL",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "Truist Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "CHARLOTTE",
+          "docket": "FDIC-23-0133e",
+          "issued": "11/5/2025",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00000ujxdQYAQ?operationContext=S1"
+          ],
+          "respondent": "Matthew Lewis Robinson",
+          "state": "NC",
+          "type": "Removal/Prohibition Order"
+        },
+        {
+          "bank": "Vermont State Bank",
+          "category": "Dismissal of Notice",
+          "city": "VERMONT",
+          "docket": "FDIC-23-0004b",
+          "issued": "10/17/2025",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00000uk3CbYAI?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00000uk3CbYAI?operationContext=S1",
+          "respondent": "Vermont State Bank",
+          "state": "IL",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "b1BANK",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "BATON ROUGE",
+          "docket": "FDIC-25-0116e",
+          "issued": "11/14/2025",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00000ujnvlYAA?operationContext=S1"
+          ],
+          "respondent": "Betty Arguelles",
+          "state": "LA",
+          "type": "Removal/Prohibition Order"
+        }
+      ],
+      "url": "https://orders.fdic.gov/s/press-release-orders?prYear=2025&prMonth=12&prDate=26"
+    },
+    "2026-01": {
+      "released": "2026-01-30",
+      "rows": [
+        {
+          "bank": "1st Bank Yuma",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "YUMA",
+          "docket": "FDIC-25-0028p",
+          "issued": "12/22/2025",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00000zR1oRYAS?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00000zR1oRYAS?operationContext=S1",
+          "respondent": "1st Bank Yuma",
+          "state": "AZ",
+          "type": "Voluntary Termination of Deposit Insurance"
+        },
+        {
+          "bank": "First Community Bank of Cullman",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "CULLMAN",
+          "docket": "FDIC-25-0131p",
+          "issued": "12/22/2025",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00000zQffrYAC?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00000zQffrYAC?operationContext=S1",
+          "respondent": "First Community Bank of Cullman",
+          "state": "AL",
+          "type": "Voluntary Termination of Deposit Insurance"
+        },
+        {
+          "bank": "Luana Savings Bank",
+          "category": "Termination of Action",
+          "city": "LUANA",
+          "docket": "FDIC-21-0022b",
+          "issued": "12/15/2025",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00000zRsytYAC?operationContext=S1"
+          ],
+          "respondent": "Luana Savings Bank",
+          "state": "IA",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "Thread Bank",
+          "category": "Termination of Action",
+          "city": "ROGERSVILLE",
+          "docket": "FDIC-24-0022b",
+          "issued": "12/22/2025",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00000zQbYsYAK?operationContext=S1"
+          ],
+          "respondent": "Thread Bank",
+          "state": "TN",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "Winter Park National Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "WINTER PARK",
+          "docket": "FDIC-25-0081p",
+          "issued": "12/22/2025",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00000zRoLpYAK?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00000zRoLpYAK?operationContext=S1",
+          "respondent": "Winter Park National Bank",
+          "state": "FL",
+          "type": "Voluntary Termination of Deposit Insurance"
+        }
+      ],
+      "url": "https://orders.fdic.gov/s/press-release-orders?prYear=2026&prMonth=1&prDate=30"
+    },
+    "2026-02": {
+      "released": "2026-02-27",
+      "rows": [
+        {
+          "bank": "Community Bank and Trust - West Georgia",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "LAGRANGE",
+          "docket": "FDIC-25-0127b",
+          "issued": "1/12/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000013EZOfYAO?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000013EZOfYAO?operationContext=S1",
+          "respondent": "Community Bank and Trust - West Georgia",
+          "state": "GA",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "Farmers State Bank of Alto Pass, Ill.",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "ALTO PASS",
+          "docket": "FDIC-25-0080k",
+          "issued": "1/23/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000013E6g7YAC?operationContext=S1"
+          ],
+          "respondent": "Brandon J. Zanotti",
+          "state": "IL",
+          "type": "Assessment of Civil Money Penalty"
+        },
+        {
+          "bank": "Hatch Bank",
+          "category": "Termination of Action",
+          "city": "SAN MARCOS",
+          "docket": "FDIC-24-0062b",
+          "issued": "1/21/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000013Do9wYAC?operationContext=S1"
+          ],
+          "respondent": "Hatch Bank",
+          "state": "CA",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "Independence Bank",
+          "category": "Termination of Action",
+          "city": "EAST GREENWICH",
+          "docket": "FDIC-24-0117b",
+          "issued": "1/30/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000013DtnuYAC?operationContext=S1"
+          ],
+          "respondent": "Independence Bank",
+          "state": "RI",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "MutualOne Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "FRAMINGHAM",
+          "docket": "FDIC-26-0001b",
+          "issued": "1/13/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000013gUnXYAU?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000013gUnXYAU?operationContext=S1",
+          "respondent": "MutualOne Bank",
+          "state": "MA",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "SouthernTrust Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "MARION",
+          "docket": "FDIC-25-0079k",
+          "issued": "1/23/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000013Dd34YAC?operationContext=S1"
+          ],
+          "respondent": "Steven W. Cook",
+          "state": "IL",
+          "type": "Assessment of Civil Money Penalty"
+        },
+        {
+          "bank": "The Fountain Trust Company",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "COVINGTON",
+          "docket": "FDIC-25-0052g",
+          "issued": "1/23/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000013DsLVYA0?operationContext=S1"
+          ],
+          "respondent": "Georgina Banuelos",
+          "state": "IN",
+          "type": "Removal/Prohibition Order"
+        },
+        {
+          "bank": "The Fountain Trust Company",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "COVINGTON",
+          "docket": "FDIC-25-0051g",
+          "issued": "1/23/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000013E1zqYAC?operationContext=S1"
+          ],
+          "respondent": "Ilenis Zapata",
+          "state": "IN",
+          "type": "Removal/Prohibition Order"
+        }
+      ],
+      "url": "https://orders.fdic.gov/s/press-release-orders?prYear=2026&prMonth=2&prDate=27"
+    },
+    "2026-03": {
+      "released": "2026-03-27",
+      "rows": [
+        {
+          "bank": "Truist Bank",
+          "category": "Notice of Charges & of Hearing",
+          "city": "CHARLOTTE",
+          "docket": "FDIC-23-0097e",
+          "issued": "2/6/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000016cjmdYAA?operationContext=S1"
+          ],
+          "respondent": "Stephanie M. Casto",
+          "state": "NC",
+          "type": "Removal/Prohibition Order"
+        },
+        {
+          "bank": "Truist Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "CHARLOTTE",
+          "docket": "FDIC-25-0088e",
+          "issued": "2/17/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000016cwDXYAY?operationContext=S1"
+          ],
+          "respondent": "Queen L. Lewis",
+          "state": "NC",
+          "type": "Removal/Prohibition Order"
+        },
+        {
+          "bank": "Union County Savings Bank",
+          "category": "Modification of Action",
+          "city": "ELIZABETH",
+          "docket": "FDIC-22-0042b",
+          "issued": "2/19/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000016cJFgYAM?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000016cJFgYAM?operationContext=S1",
+          "respondent": "Union County Savings Bank",
+          "state": "NJ",
+          "type": "Cease and Desist / Consent Orders"
+        }
+      ],
+      "url": "https://orders.fdic.gov/s/press-release-orders?prYear=2026&prMonth=3&prDate=27"
+    },
+    "2026-04": {
+      "released": "2026-04-24",
+      "rows": [
+        {
+          "bank": "American Bank of Oklahoma",
+          "category": "Termination of Action",
+          "city": "COLLINSVILLE",
+          "docket": "FDIC-22-0023b",
+          "issued": "3/17/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000018BbIgYAK?operationContext=S1"
+          ],
+          "respondent": "American Bank of Oklahoma",
+          "state": "OK",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "Bank of O'Fallon",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "O'FALLON",
+          "docket": "FDIC-25-0093e",
+          "issued": "3/9/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000019jd1HYAQ?operationContext=S1"
+          ],
+          "respondent": "Andrew Phillip Blassie",
+          "state": "IL",
+          "type": "Removal/Prohibition Order"
+        },
+        {
+          "bank": "Bank of Odessa",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "ODESSA",
+          "docket": "FDIC-25-0133k",
+          "issued": "3/6/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000019jy7IYAQ?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000019jy7IYAQ?operationContext=S1",
+          "respondent": "Bank of Odessa",
+          "state": "MO",
+          "type": "Assessment of Civil Money Penalty"
+        },
+        {
+          "bank": "CBW Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "WEIR",
+          "docket": "FDIC-24-0104g",
+          "issued": "3/5/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000019jclHYAQ?operationContext=S1"
+          ],
+          "respondent": "Gyanendra Asre aka Gyanendra Kumar",
+          "state": "KS",
+          "type": "Removal/Prohibition Order"
+        },
+        {
+          "bank": "California Business Bank",
+          "category": "Termination of Action",
+          "city": "IRVINE",
+          "docket": "FDIC-24-0018b",
+          "issued": "3/16/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000019pVp7YAE?operationContext=S1"
+          ],
+          "respondent": "California Business Bank",
+          "state": "CA",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "Carter Bank & Trust",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "MARTINSVILLE",
+          "docket": "FDIC-24-0061e",
+          "issued": "3/19/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000019kPXGYA2?operationContext=S1"
+          ],
+          "respondent": "Patricia Ann Stallard",
+          "state": "VA",
+          "type": "Removal/Prohibition Order"
+        },
+        {
+          "bank": "Cheyenne State Bank",
+          "category": "Termination of Action",
+          "city": "CHEYENNE",
+          "docket": "FDIC-25-0048b",
+          "issued": "3/13/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000019jGirYAE?operationContext=S1"
+          ],
+          "respondent": "Cheyenne State Bank",
+          "state": "WY",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "Covington County Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "COLLINS",
+          "docket": "FDIC-26-0011b",
+          "issued": "3/26/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000019kAxyYAE?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000019kAxyYAE?operationContext=S1",
+          "respondent": "Covington County Bank",
+          "state": "MS",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "First Citizens Bank of Butte",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "BUTTE",
+          "docket": "FDIC-25-0118p",
+          "issued": "3/25/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000019khvaYAA?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000019khvaYAA?operationContext=S1",
+          "respondent": "First Citizens Bank of Butte",
+          "state": "MT",
+          "type": "Voluntary Termination of Deposit Insurance"
+        },
+        {
+          "bank": "First Farmers & Commercial Bank",
+          "category": "Termination of Action",
+          "city": "PIKEVILLE",
+          "docket": "FDIC-23-0087b",
+          "issued": "3/18/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000018BbNdYAK?operationContext=S1"
+          ],
+          "respondent": "First Farmers & Commercial Bank",
+          "state": "TN",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "Generations Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "SENECA FALLS",
+          "docket": "FDIC-26-0004p",
+          "issued": "3/23/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000019kgcuYAA?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000019kgcuYAA?operationContext=S1",
+          "respondent": "Generations Bank",
+          "state": "NY",
+          "type": "Voluntary Termination of Deposit Insurance"
+        },
+        {
+          "bank": "Gogebic Range Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "IRONWOOD",
+          "docket": "FDIC-25-0061p",
+          "issued": "3/23/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000019pmeRYAQ?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000019pmeRYAQ?operationContext=S1",
+          "respondent": "Gogebic Range Bank",
+          "state": "MI",
+          "type": "Voluntary Termination of Deposit Insurance"
+        },
+        {
+          "bank": "Lewis & Clark Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "OREGON CITY",
+          "docket": "FDIC-25-0143p",
+          "issued": "3/25/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000019k86sYAA?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000019k86sYAA?operationContext=S1",
+          "respondent": "Lewis & Clark Bank",
+          "state": "OR",
+          "type": "Voluntary Termination of Deposit Insurance"
+        },
+        {
+          "bank": "Main Street Bank Corp.",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "WOOSTER",
+          "docket": "FDIC-26-0006k",
+          "issued": "3/4/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000019jBYFYA2?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000019jBYFYA2?operationContext=S1",
+          "respondent": "Main Street Bank Corp.",
+          "state": "OH",
+          "type": "Assessment of Civil Money Penalty"
+        },
+        {
+          "bank": "Morris Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "Dublin",
+          "docket": "FDIC-25-0053e",
+          "issued": "3/5/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000019k7YjYAI?operationContext=S1"
+          ],
+          "respondent": "Alan S. Childs",
+          "state": "GA",
+          "type": "Removal/Prohibition Order"
+        },
+        {
+          "bank": "Quaint Oak Bank",
+          "category": "Termination of Action",
+          "city": "SOUTHAMPTON",
+          "docket": "FDIC-24-0119b",
+          "issued": "3/30/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000019pcdRYAQ?operationContext=S1"
+          ],
+          "respondent": "Quaint Oak Bank",
+          "state": "PA",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "TNBANK",
+          "category": "Termination of Action",
+          "city": "OAK RIDGE",
+          "docket": "FDIC-24-0019b",
+          "issued": "3/10/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000019i2erYAA?operationContext=S1"
+          ],
+          "respondent": "TNBANK",
+          "state": "TN",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "The Lemont National Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "LEMONT",
+          "docket": "FDIC-25-0120p",
+          "issued": "3/24/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000019pmuhYAA?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000019pmuhYAA?operationContext=S1",
+          "respondent": "The Lemont National Bank",
+          "state": "IL",
+          "type": "Voluntary Termination of Deposit Insurance"
+        },
+        {
+          "bank": "The Peoples Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "CHESTERTOWN",
+          "docket": "FDIC-25-0091p",
+          "issued": "3/24/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000019pp4VYAQ?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000019pp4VYAQ?operationContext=S1",
+          "respondent": "The Peoples Bank",
+          "state": "MD",
+          "type": "Voluntary Termination of Deposit Insurance"
+        },
+        {
+          "bank": "Truist Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "CHARLOTTE",
+          "docket": "FDIC-23-0100e",
+          "issued": "3/12/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ000019kTxQYAU?operationContext=S1"
+          ],
+          "respondent": "Cheyenne Kirby Peacock",
+          "state": "NC",
+          "type": "Removal/Prohibition Order"
+        }
+      ],
+      "url": "https://orders.fdic.gov/s/press-release-orders?prYear=2026&prMonth=4&prDate=24"
+    },
+    "2026-05": {
+      "released": "2026-05-29",
+      "rows": [
+        {
+          "bank": "Dalhart Federal Savings & Loan Association, SSB",
+          "category": "Termination of Action",
+          "city": "DALHART",
+          "docket": "FDIC-24-0066b",
+          "issued": "4/20/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001DxPNgYAN?operationContext=S1"
+          ],
+          "respondent": "Dalhart Federal Savings & Loan Association, SSB",
+          "state": "TX",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "Farmers and Mechanics Federal Savings Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "BLOOMFIELD",
+          "docket": "FDIC-25-0142b",
+          "issued": "4/15/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001Nrwy4YAB?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001Nrwy4YAB?operationContext=S1",
+          "respondent": "Farmers and Mechanics Federal Savings Bank",
+          "state": "IN",
+          "type": "Cease and Desist / Consent Orders"
+        }
+      ],
+      "url": "https://orders.fdic.gov/s/press-release-orders?prYear=2026&prMonth=5&prDate=29"
+    },
+    "2026-06": {
+      "released": "2026-06-26",
+      "rows": [
+        {
+          "bank": "Alliance Community Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "PETERSBURG",
+          "docket": "FDIC-26-0027k",
+          "issued": "5/11/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001GbKETYA3?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001GbKETYA3?operationContext=S1",
+          "respondent": "Alliance Community Bank",
+          "state": "IL",
+          "type": "Assessment of Civil Money Penalty"
+        },
+        {
+          "bank": "Bank of Labor",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "OVERLAND PARK",
+          "docket": "FDIC-25-0145e",
+          "issued": "5/6/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001GbEotYAF?operationContext=S1"
+          ],
+          "respondent": "Kathy J. Stapp",
+          "state": "KS",
+          "type": "Removal/Prohibition Order"
+        },
+        {
+          "bank": "Brighton Bank",
+          "category": "Termination of Action",
+          "city": "BRIGHTON",
+          "docket": "FDIC-23-0069b",
+          "issued": "5/28/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001GatpLYAR?operationContext=S1"
+          ],
+          "respondent": "Brighton Bank",
+          "state": "TN",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "Brighton Bank",
+          "category": "Termination of Action",
+          "city": "BRIGHTON",
+          "docket": "FDIC-18-0168b",
+          "issued": "5/28/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001Gb8WRYAZ?operationContext=S1"
+          ],
+          "respondent": "Brighton Bank",
+          "state": "TN",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "Citizens Savings Bank and Trust Company",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "NASHVILLE",
+          "docket": "FDIC-25-0141e",
+          "issued": "5/6/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001GbFMmYAN?operationContext=S1"
+          ],
+          "respondent": "Jasmine Eubanks",
+          "state": "TN",
+          "type": "Removal/Prohibition Order"
+        },
+        {
+          "bank": "Connect Community Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "RAYMOND",
+          "docket": "FDIC-25-0148b",
+          "issued": "5/13/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001GluRdYAJ?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001GluRdYAJ?operationContext=S1",
+          "respondent": "Connect Community Bank",
+          "state": "WA",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "First State Bank of Brownsboro",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "BROWNSBORO",
+          "docket": "FDIC-25-0137e",
+          "issued": "5/11/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001GbWFSYA3?operationContext=S1"
+          ],
+          "respondent": "Cynthia M. Renfro",
+          "state": "TX",
+          "type": "Removal/Prohibition Order"
+        },
+        {
+          "bank": "Hancock Whitney Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "GULFPORT",
+          "docket": "FDIC-21-0054e",
+          "issued": "5/6/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001Gbe4tYAB?operationContext=S1"
+          ],
+          "respondent": "Feliciano Pineda",
+          "state": "MS",
+          "type": "Removal/Prohibition Order"
+        },
+        {
+          "bank": "Herring Bank",
+          "category": "Termination of Action",
+          "city": "AMARILLO",
+          "docket": "FDIC-22-0140b",
+          "issued": "5/1/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001GaqeXYAR?operationContext=S1"
+          ],
+          "respondent": "Herring Bank",
+          "state": "TX",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "Herring Bank",
+          "category": "Termination of Action",
+          "city": "AMARILLO",
+          "docket": "FDIC-21-0066b",
+          "issued": "5/1/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001Gans2YAB?operationContext=S1"
+          ],
+          "respondent": "Herring Bank",
+          "state": "TX",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "Herring Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "AMARILLO",
+          "docket": "FDIC-24-0059e",
+          "issued": "5/19/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001GbdLfYAJ?operationContext=S1"
+          ],
+          "respondent": "Hailee T. Ray",
+          "state": "TX",
+          "type": "Removal/Prohibition Order"
+        },
+        {
+          "bank": "Independence Bank",
+          "category": "Temporary or Emergency Order",
+          "city": "EAST GREENWICH",
+          "docket": "FDIC-26-0024a",
+          "issued": "5/6/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001GmIIvYAN?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001GmIIvYAN?operationContext=S1",
+          "respondent": "Independence Bank",
+          "state": "RI",
+          "type": "Voluntary Termination of Deposit Insurance"
+        },
+        {
+          "bank": "Independence Bank",
+          "category": "Adjudicated Decisions including Interlocutory or Summary Decisions",
+          "city": "EAST GREENWICH",
+          "docket": "FDIC-22-0143b",
+          "issued": "5/11/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001GbY7WYAV?operationContext=S1"
+          ],
+          "respondent": "John C. Ponte",
+          "state": "RI",
+          "type": "Order for Restitution"
+        },
+        {
+          "bank": "Liberty Bank, Inc.",
+          "category": "Termination of Action",
+          "city": "SALT LAKE CITY",
+          "docket": "FDIC-21-0067b",
+          "issued": "5/5/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001Gku5jYAB?operationContext=S1"
+          ],
+          "respondent": "Liberty Bank, Inc.",
+          "state": "UT",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "Palmetto State Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "HAMPTON",
+          "docket": "FDIC-25-0026e",
+          "issued": "5/5/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001GbPdjYAF?operationContext=S1"
+          ],
+          "respondent": "Russell Lucius Laffitte",
+          "state": "SC",
+          "type": "Removal/Prohibition Order"
+        },
+        {
+          "bank": "Spectra Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "FORT WORTH",
+          "docket": "FDIC-23-0037e",
+          "issued": "5/5/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001GbFL2YAN?operationContext=S1"
+          ],
+          "respondent": "Amar B. Ali",
+          "state": "TX",
+          "type": "Removal/Prohibition Order"
+        }
+      ],
+      "url": "https://orders.fdic.gov/s/press-release-orders?prYear=2026&prMonth=6&prDate=26"
+    },
+    "2026-07": {
+      "released": "2026-07-31",
+      "rows": [
+        {
+          "bank": "Bank of Frankewing",
+          "category": "Termination of Action",
+          "city": "FRANKEWING",
+          "docket": "FDIC-24-0043b",
+          "issued": "6/24/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001MJAq1YAH?operationContext=S1"
+          ],
+          "respondent": "Bank of Frankewing",
+          "state": "TN",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "Community Bank and Trust - West Georgia",
+          "category": "Termination of Action",
+          "city": "LAGRANGE",
+          "docket": "FDIC-25-0127b",
+          "issued": "6/17/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001Mb2yrYAB?operationContext=S1"
+          ],
+          "respondent": "Community Bank and Trust - West Georgia",
+          "state": "GA",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "FirstBank Puerto Rico",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "SANTURCE",
+          "docket": "FDIC-25-0112e",
+          "issued": "6/29/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001MIwF5YAL?operationContext=S1"
+          ],
+          "respondent": "Tatiana W. Vendrell Garcia",
+          "state": "PR",
+          "type": "Removal/Prohibition Order"
+        },
+        {
+          "bank": "Gold Coast Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "CHICAGO",
+          "docket": "FDIC-26-0020p",
+          "issued": "6/25/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001MJM4oYAH?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001MJM4oYAH?operationContext=S1",
+          "respondent": "Gold Coast Bank",
+          "state": "IL",
+          "type": "Voluntary Termination of Deposit Insurance"
+        },
+        {
+          "bank": "Heritage Bank of St Tammany",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "COVINGTON",
+          "docket": "FDIC-25-0146p",
+          "issued": "6/26/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001MK28ZYAT?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001MK28ZYAT?operationContext=S1",
+          "respondent": "Heritage Bank of St Tammany",
+          "state": "LA",
+          "type": "Voluntary Termination of Deposit Insurance"
+        },
+        {
+          "bank": "Lineage Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "FRANKLIN",
+          "docket": "FDIC-26-0028b",
+          "issued": "6/24/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001MIs3MYAT?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001MIs3MYAT?operationContext=S1",
+          "respondent": "Lineage Bank",
+          "state": "TN",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "Marine Bank & Trust Company",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "VERO BEACH",
+          "docket": "FDIC-26-0018p",
+          "issued": "6/25/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001MJpzVYAT?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001MJpzVYAT?operationContext=S1",
+          "respondent": "Marine Bank & Trust Company",
+          "state": "FL",
+          "type": "Voluntary Termination of Deposit Insurance"
+        },
+        {
+          "bank": "Meadows Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "LAS VEGAS",
+          "docket": "FDIC-26-0008p",
+          "issued": "6/25/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001MJRkKYAX?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001MJRkKYAX?operationContext=S1",
+          "respondent": "Meadows Bank",
+          "state": "NV",
+          "type": "Voluntary Termination of Deposit Insurance"
+        },
+        {
+          "bank": "Oriental Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "SAN JUAN",
+          "docket": "FDIC-26-0026k",
+          "issued": "6/12/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001MJ46FYAT?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001MJ46FYAT?operationContext=S1",
+          "respondent": "Oriental Bank",
+          "state": "PR",
+          "type": "Assessment of Civil Money Penalty"
+        },
+        {
+          "bank": "Planters Bank & Trust Company",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "INDIANOLA",
+          "docket": "FDIC-26-0035k",
+          "issued": "6/5/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001MJUlUYAX?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001MJUlUYAX?operationContext=S1",
+          "respondent": "Planters Bank & Trust Company",
+          "state": "MS",
+          "type": "Assessment of Civil Money Penalty"
+        },
+        {
+          "bank": "Prime Meridian Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "TALLAHASSEE",
+          "docket": "FDIC-26-0016p",
+          "issued": "6/26/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001MJwb6YAD?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001MJwb6YAD?operationContext=S1",
+          "respondent": "Prime Meridian Bank",
+          "state": "FL",
+          "type": "Voluntary Termination of Deposit Insurance"
+        },
+        {
+          "bank": "The State Exchange Bank",
+          "category": "Termination of Action",
+          "city": "LAMONT",
+          "docket": "FDIC-24-0035b",
+          "issued": "6/29/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001MIeBsYAL?operationContext=S1"
+          ],
+          "respondent": "The State Exchange Bank",
+          "state": "OK",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "Truist Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "CHARLOTTE",
+          "docket": "FDIC-25-0106e",
+          "issued": "6/11/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001MJWFFYA5?operationContext=S1"
+          ],
+          "respondent": "Dethra Thomas",
+          "state": "NC",
+          "type": "Removal/Prohibition Order"
+        },
+        {
+          "bank": "Unity Bank of Mississippi",
+          "category": "Termination of Action",
+          "city": "HOLLY SPRINGS",
+          "docket": "FDIC-25-0072b",
+          "issued": "6/9/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001MJYScYAP?operationContext=S1"
+          ],
+          "respondent": "Unity Bank of Mississippi",
+          "state": "MS",
+          "type": "Cease and Desist / Consent Orders"
+        }
+      ],
+      "url": "https://orders.fdic.gov/s/press-release-orders?prYear=2026&prMonth=7&prDate=31"
+    },
+    "2026-08": {
+      "released": "2026-08-28",
+      "rows": [
+        {
+          "bank": "Bank of the Valley",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "BELLWOOD",
+          "docket": "FDIC-22-0090e",
+          "issued": "7/23/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001PxvMsYAJ?operationContext=S1"
+          ],
+          "respondent": "Aaron T. Luneke",
+          "state": "NE",
+          "type": "Removal/Prohibition Order"
+        },
+        {
+          "bank": "Independent Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "MCKINNEY",
+          "docket": "FDIC-25-0047e",
+          "issued": "7/31/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001Py3fSYAR?operationContext=S1"
+          ],
+          "respondent": "Courtney Mayfield Sitkowski",
+          "state": "TX",
+          "type": "Removal/Prohibition Order"
+        },
+        {
+          "bank": "Northwest Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "WARREN",
+          "docket": "FDIC-26-0002e",
+          "issued": "7/15/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001PxkpbYAB?operationContext=S1"
+          ],
+          "respondent": "Kerry Trevell Hancock",
+          "state": "PA",
+          "type": "Removal/Prohibition Order"
+        },
+        {
+          "bank": "Spring Valley Bank",
+          "category": "Termination of Action",
+          "city": "WYOMING",
+          "docket": "FDIC-23-0135b",
+          "issued": "7/15/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001PyXgjYAF?operationContext=S1"
+          ],
+          "respondent": "Spring Valley Bank",
+          "state": "OH",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "Truist Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "CHARLOTTE",
+          "docket": "FDIC-26-0036e",
+          "issued": "7/13/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001PyEMCYA3?operationContext=S1"
+          ],
+          "respondent": "Brianna Pelosi",
+          "state": "NC",
+          "type": "Removal/Prohibition Order"
+        }
+      ],
+      "url": "https://orders.fdic.gov/s/press-release-orders?prYear=2026&prMonth=8&prDate=28"
+    },
+    "2026-09": {
+      "released": "2026-09-25",
+      "rows": [
+        {
+          "bank": "Bank of Ontario",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "ONTARIO",
+          "docket": "FDIC-26-0019b",
+          "issued": "8/6/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001TxFjbYAF?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001TxFjbYAF?operationContext=S1",
+          "respondent": "Bank of Ontario",
+          "state": "WI",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "Chesterfield State Bank",
+          "category": "Modification of Action",
+          "city": "CHESTERFIELD",
+          "docket": "FDIC-24-0001b",
+          "issued": "8/20/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001TxaSzYAJ?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001TxaSzYAJ?operationContext=S1",
+          "respondent": "Chesterfield State Bank",
+          "state": "IL",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "Citizens Savings Bank and Trust Company",
+          "category": "Termination of Action",
+          "city": "NASHVILLE",
+          "docket": "FDIC-22-0097b",
+          "issued": "8/13/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001TwQHNYA3?operationContext=S1"
+          ],
+          "respondent": "Citizens Savings Bank and Trust Company",
+          "state": "TN",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "First Bank Midwest",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "FRANKFORT",
+          "docket": "FDIC-26-0031e",
+          "issued": "8/20/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001TwmceYAB?operationContext=S1"
+          ],
+          "respondent": "Shannon Marie Moores",
+          "state": "IN",
+          "type": "Removal/Prohibition Order"
+        },
+        {
+          "bank": "First Community Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "BATESVILLE",
+          "docket": "FDIC-26-0050e",
+          "issued": "8/10/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001TwcBuYAJ?operationContext=S1"
+          ],
+          "respondent": "Kou Sheng Xiong",
+          "state": "AR",
+          "type": "Removal/Prohibition Order"
+        },
+        {
+          "bank": "First Guaranty Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "HAMMOND",
+          "docket": "FDIC-26-0005b",
+          "issued": "8/7/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001TyAA2YAN?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001TyAA2YAN?operationContext=S1",
+          "respondent": "First Guaranty Bank",
+          "state": "LA",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "Old Glory Bank",
+          "category": "Temporary or Emergency Order",
+          "city": "ELMORE CITY",
+          "docket": "FDIC-26-0037PCAS",
+          "issued": "8/28/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001TwbrAYAR?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001TwbrAYAR?operationContext=S1",
+          "respondent": "Old Glory Bank",
+          "state": "OK",
+          "type": "Prompt Corrective Action"
+        },
+        {
+          "bank": "Royal Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "ELROY",
+          "docket": "FDIC-25-0147e",
+          "issued": "8/24/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001TyL6vYAF?operationContext=S1"
+          ],
+          "respondent": "Sandra K. Campfield",
+          "state": "WI",
+          "type": "Removal/Prohibition Order"
+        },
+        {
+          "bank": "Truist Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "CHARLOTTE",
+          "docket": "FDIC-25-0074e",
+          "issued": "8/31/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001TyOsmYAF?operationContext=S1"
+          ],
+          "respondent": "Mariarlene Brown",
+          "state": "NC",
+          "type": "Removal/Prohibition Order"
+        }
+      ],
+      "url": "https://orders.fdic.gov/s/press-release-orders?prYear=2026&prMonth=9&prDate=25"
+    },
+    "2026-10": {
+      "released": "2026-10-30",
+      "rows": [
+        {
+          "bank": "American Eagle Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "SOUTH ELGIN",
+          "docket": "FDIC-26-0022p",
+          "issued": "9/23/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001Xd6YRYAZ?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001Xd6YRYAZ?operationContext=S1",
+          "respondent": "American Eagle Bank",
+          "state": "IL",
+          "type": "Voluntary Termination of Deposit Insurance"
+        },
+        {
+          "bank": "Bank of Labor",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "OVERLAND PARK",
+          "docket": "FDIC-26-0025e",
+          "issued": "9/9/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001XO6SEYA1?operationContext=S1"
+          ],
+          "respondent": "T. Warren Fairley",
+          "state": "KS",
+          "type": "Removal/Prohibition Order"
+        },
+        {
+          "bank": "CBW Bank",
+          "category": "Termination of Action",
+          "city": "WEIR",
+          "docket": "FDIC-20-0122b",
+          "issued": "9/2/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001Xd60SYAR?operationContext=S1"
+          ],
+          "respondent": "CBW Bank",
+          "state": "KS",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "CBW Bank",
+          "category": "Dismissal of Notice;Stipulated Orders and Written Agreements",
+          "city": "WEIR",
+          "docket": "FDIC-22-0171k",
+          "issued": "9/9/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001Xc7y8YAB?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001Xc7y8YAB?operationContext=S1",
+          "respondent": "CBW Bank",
+          "state": "KS",
+          "type": "Assessment of Civil Money Penalty"
+        },
+        {
+          "bank": "First Neighborhood Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "SPENCER",
+          "docket": "FDIC-26-0071p",
+          "issued": "9/23/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001XdNxNYAV?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001XdNxNYAV?operationContext=S1",
+          "respondent": "First Neighborhood Bank",
+          "state": "WV",
+          "type": "Voluntary Termination of Deposit Insurance"
+        },
+        {
+          "bank": "First-Citizens Bank & Trust Company",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "RALEIGH",
+          "docket": "FDIC-25-0119e",
+          "issued": "9/2/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001XO90FYAT?operationContext=S1"
+          ],
+          "respondent": "Sarah Wilson aka Sarah Cannoy",
+          "state": "NC",
+          "type": "Removal/Prohibition Order"
+        },
+        {
+          "bank": "Medallion Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "SALT LAKE CITY",
+          "docket": "FDIC-26-0089WA",
+          "issued": "9/21/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001YD5aaYAD?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001YD5aaYAD?operationContext=S1",
+          "respondent": "Medallion Bank",
+          "state": "UT",
+          "type": "Written Agreement"
+        },
+        {
+          "bank": "Old Glory Bank",
+          "category": "Modification of Action",
+          "city": "ELMORE CITY",
+          "docket": "FDIC-26-0083PCAS",
+          "issued": "10/27/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001ZoCxfYAF?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001ZoCxfYAF?operationContext=S1",
+          "respondent": "Old Glory Bank",
+          "state": "OK",
+          "type": "Prompt Corrective Action"
+        },
+        {
+          "bank": "Summit Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "OAKLAND",
+          "docket": "FDIC-25-0149p",
+          "issued": "9/23/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001XcRojYAF?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001XcRojYAF?operationContext=S1",
+          "respondent": "Summit Bank",
+          "state": "CA",
+          "type": "Voluntary Termination of Deposit Insurance"
+        },
+        {
+          "bank": "Truist Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "CHARLOTTE",
+          "docket": "FDIC-25-0121e",
+          "issued": "9/2/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001XOgygYAD?operationContext=S1"
+          ],
+          "respondent": "Jennifer Lamanna",
+          "state": "NC",
+          "type": "Removal/Prohibition Order"
+        },
+        {
+          "bank": "TrustTexas Bank, SSB",
+          "category": "Termination of Action",
+          "city": "CUERO",
+          "docket": "FDIC-23-0068b",
+          "issued": "9/8/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001Xd26XYAR?operationContext=S1"
+          ],
+          "respondent": "TrustTexas Bank, SSB",
+          "state": "TX",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "Williamsville State Bank & Trust",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "WILLIAMSVILLE",
+          "docket": "FDIC-26-0021p",
+          "issued": "9/23/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001XdGuHYAV?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001XdGuHYAV?operationContext=S1",
+          "respondent": "Williamsville State Bank & Trust",
+          "state": "IL",
+          "type": "Voluntary Termination of Deposit Insurance"
+        }
+      ],
+      "url": "https://orders.fdic.gov/s/press-release-orders?prYear=2026&prMonth=10&prDate=30"
+    },
+    "2026-11": {
+      "released": "2026-11-27",
+      "rows": [
+        {
+          "bank": "Barclays Bank Delaware",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "WILMINGTON",
+          "docket": "FDIC-26-0045e",
+          "issued": "10/15/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001dbkjKYAQ?operationContext=S1"
+          ],
+          "respondent": "Simon A. Adagwuni",
+          "state": "DE",
+          "type": "Removal/Prohibition Order"
+        },
+        {
+          "bank": "Connect Community Bank",
+          "category": "Termination of Action",
+          "city": "RAYMOND",
+          "docket": "FDIC-25-0148b",
+          "issued": "10/22/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001dniFYYAY?operationContext=S1"
+          ],
+          "respondent": "Connect Community Bank",
+          "state": "WA",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "Cross River Bank",
+          "category": "Termination of Action",
+          "city": "FORT LEE",
+          "docket": "FDIC-22-0040b",
+          "issued": "10/30/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001dbiMXYAY?operationContext=S1"
+          ],
+          "respondent": "Cross River Bank",
+          "state": "NJ",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "Regent Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "TULSA",
+          "docket": "FDIC-26-0072b",
+          "issued": "10/27/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001dbJUgYAM?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001dbJUgYAM?operationContext=S1",
+          "respondent": "Regent Bank",
+          "state": "OK",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "Security State Bank",
+          "category": "Termination of Action",
+          "city": "ALEXANDRIA",
+          "docket": "FDIC-25-0070b",
+          "issued": "10/22/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001dbUoKYAU?operationContext=S1"
+          ],
+          "respondent": "Security State Bank",
+          "state": "SD",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "Security State Bank",
+          "category": "Stipulated Orders and Written Agreements",
+          "city": "ALEXANDRIA",
+          "docket": "FDIC-26-0078b",
+          "issued": "10/22/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001db2vDYAQ?operationContext=S1"
+          ],
+          "pdf": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001db2vDYAQ?operationContext=S1",
+          "respondent": "Security State Bank",
+          "state": "SD",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "Tioga-Franklin Savings Bank",
+          "category": "Termination of Action",
+          "city": "PHILADELPHIA",
+          "docket": "FDIC-23-0124b",
+          "issued": "10/8/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001dbzjvYAA?operationContext=S1"
+          ],
+          "respondent": "Tioga-Franklin Savings Bank",
+          "state": "PA",
+          "type": "Cease and Desist / Consent Orders"
+        },
+        {
+          "bank": "WEX Bank",
+          "category": "Termination of Action",
+          "city": "SANDY",
+          "docket": "FDIC-23-0044b",
+          "issued": "10/15/2026",
+          "links": [
+            "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001dbKQpYAM?operationContext=S1"
+          ],
+          "respondent": "WEX Bank",
+          "state": "UT",
+          "type": "Cease and Desist / Consent Orders"
+        }
+      ],
+      "url": "https://orders.fdic.gov/s/press-release-orders?prYear=2026&prMonth=11&prDate=27"
+    }
+  },
+  "themes": {
+    "FDIC-22-0042b": {
+      "fintech": false,
+      "themes": [
+        "Safety & soundness"
+      ]
+    },
+    "FDIC-22-0171k": {
+      "fintech": false,
+      "themes": [
+        "BSA/AML"
+      ]
+    },
+    "FDIC-23-0004b": {
+      "fintech": false,
+      "themes": [
+        "Unclassified"
+      ]
+    },
+    "FDIC-24-0001b": {
+      "fintech": false,
+      "themes": [
+        "BSA/AML"
+      ]
+    },
+    "FDIC-25-0127b": {
+      "fintech": false,
+      "themes": [
+        "Safety & soundness"
+      ]
+    },
+    "FDIC-25-0133k": {
+      "fintech": false,
+      "themes": [
+        "Unclassified"
+      ]
+    },
+    "FDIC-25-0134b": {
+      "fintech": false,
+      "themes": [
+        "Safety & soundness"
+      ]
+    },
+    "FDIC-25-0142b": {
+      "fintech": false,
+      "themes": [
+        "Safety & soundness"
+      ]
+    },
+    "FDIC-25-0148b": {
+      "fintech": false,
+      "themes": [
+        "Safety & soundness"
+      ]
+    },
+    "FDIC-26-0001b": {
+      "fintech": false,
+      "themes": [
+        "Safety & soundness"
+      ]
+    },
+    "FDIC-26-0005b": {
+      "fintech": false,
+      "themes": [
+        "Safety & soundness"
+      ]
+    },
+    "FDIC-26-0006k": {
+      "fintech": false,
+      "themes": [
+        "Unclassified"
+      ]
+    },
+    "FDIC-26-0011b": {
+      "fintech": false,
+      "themes": [
+        "BSA/AML"
+      ]
+    },
+    "FDIC-26-0019b": {
+      "fintech": false,
+      "themes": [
+        "Safety & soundness"
+      ]
+    },
+    "FDIC-26-0026k": {
+      "fintech": false,
+      "themes": [
+        "Unclassified"
+      ]
+    },
+    "FDIC-26-0027k": {
+      "fintech": false,
+      "themes": [
+        "Unclassified"
+      ]
+    },
+    "FDIC-26-0028b": {
+      "fintech": false,
+      "themes": [
+        "Safety & soundness"
+      ]
+    },
+    "FDIC-26-0035k": {
+      "fintech": false,
+      "themes": [
+        "Unclassified"
+      ]
+    },
+    "FDIC-26-0037PCAS": {
+      "fintech": false,
+      "themes": [
+        "Safety & soundness"
+      ]
+    },
+    "FDIC-26-0072b": {
+      "fintech": false,
+      "themes": [
+        "BSA/AML",
+        "Third-party / fintech"
+      ]
+    },
+    "FDIC-26-0078b": {
+      "fintech": false,
+      "themes": [
+        "Safety & soundness"
+      ]
+    },
+    "FDIC-26-0083PCAS": {
+      "fintech": false,
+      "themes": [
+        "Safety & soundness"
+      ]
+    },
+    "FDIC-26-0089WA": {
+      "fintech": false,
+      "themes": [
+        "Safety & soundness"
+      ]
+    }
+  }
+}

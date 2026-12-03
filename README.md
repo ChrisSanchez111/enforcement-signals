@@ -23,7 +23,7 @@ The strongest leads are where signals overlap: for example, a fintech whose spon
 
 | Time (ET) | What happens | Where |
 |---|---|---|
-| Sun ~7:41 PM (backup ~12:41 AM Mon) | Pull Fed and OCC enforcement actions, merge curated FDIC/FinCEN/state actions and sponsor-bank partners, classify and score them. Then scan job boards for remediation hiring. Commit the results. | GitHub Action (`.github/workflows/weekly.yml`) |
+| Sun ~7:41 PM (backup ~12:41 AM Mon) | Pull Fed, OCC, FDIC and FinCEN enforcement actions, merge curated sponsor-bank partners and older orders still in force, classify and score them. Then scan job boards for remediation hiring. Commit the results. | GitHub Action (`.github/workflows/weekly.yml`) |
 | 7:52 AM | Read the fresh data, search Clay for champion moves, check each new employer for enforcement, scan the week's news, pick a product to study, and send **one** email. | Claude scheduled task |
 
 ### What the weekly email contains, in order
@@ -51,7 +51,7 @@ The strongest leads are where signals overlap: for example, a fintech whose spon
 
 **How it works:**
 
-1. **Collect.** Every Monday morning, a GitHub Action runs `src/collect.py`. It pulls the Federal Reserve's enforcement CSV, reads the OCC's monthly enforcement releases (the last 12 months), and merges in curated actions from `data/manual_actions.json` (FDIC, FinCEN, state regulators, and the fintech partners of sponsor banks). Curated entries win when the same action appears twice.
+1. **Collect.** Every Monday morning, a GitHub Action runs `src/collect.py`. It pulls the Federal Reserve's enforcement CSV, reads the OCC's monthly enforcement releases (the last 12 months), opens the FDIC's monthly enforcement lists on orders.fdic.gov in a headless browser (the site only renders in one), and reads FinCEN's enforcement actions table. FDIC orders are tagged by reading each order's PDF; FinCEN actions are always BSA/AML. When the FDIC lifts an order, the matching action drops off the list. It then merges in `data/manual_actions.json`: each sponsor bank's fintech partners and older orders still in force. Curated entries win when the same action appears twice.
 2. **Fan out.** Each curated sponsor bank lists its publicly documented fintech partners, with a source link for every one. Each partner becomes its own target row, carrying the bank's order as its trigger. Partners reported only in older or third-party sources are marked "confirm before outreach" and scored lower.
 3. **Classify.** Each action is tagged with themes (BSA/AML, sanctions, third-party/fintech, fraud/consumer, safety and soundness). For Federal Reserve actions, the script opens the press release and the attached order PDF and tags it from the order text; results are cached in `data/fed_cache.json` so each order is read once.
 4. **Score.** Theme, action severity, penalty, recency and segment fit combine into a 0–100 score. Actions from the last 180 days are "Just hit"; older ones are "Remediating."
@@ -85,7 +85,7 @@ Risk, fraud and compliance leaders who leave a publicly named Sardine customer f
 - **Enforcement check on each new employer:**
   1. Is it, or a bank it runs on, in this tracker?
   2. If it's a fintech, which bank holds its accounts ("banking services provided by…"), and is that bank under an order?
-  3. A targeted search of the regulators the tracker doesn't automate (FDIC, FinCEN, CFPB, NYDFS and other states, plus the CFTC and SEC for non-banks), covering 3 years and noting open vs terminated.
+  3. A targeted search of the regulators the tracker doesn't automate (CFPB, NYDFS and other states, plus the CFTC and SEC for non-banks), covering 3 years and noting open vs terminated.
   4. Any open action on the company or its sponsor bank makes it a top match.
 - **Limit:** Clay shows that someone *worked at* a Sardine customer, not that they *used* Sardine. Treat them as people who know the category, not confirmed champions.
 
@@ -112,10 +112,11 @@ Results go to `docs/jobs.json`. The board each company uses is found by trying n
 
 | Path | What it is |
 |---|---|
-| `src/collect.py` | Signals 1–2: pulls the Fed CSV and OCC releases, merges curated actions, fans out partners, classifies, scores, writes the dashboard data and monthly list |
+| `src/collect.py` | Signals 1–2: pulls the Fed, OCC, FDIC and FinCEN sources, merges curated actions, fans out partners, classifies, scores, writes the dashboard data and monthly list |
 | `src/occ.py` | Reads the OCC's numbered monthly enforcement releases |
 | `src/jobs.py` | Signal 4: job-board scanner |
-| `data/manual_actions.json` | Hand-curated FDIC, FinCEN and state actions, plus each sponsor bank's fintech partners (every link sourced) |
+| `src/fdic.py`, `src/fincen.py` | FDIC monthly lists (headless browser) and FinCEN's actions table |
+| `data/manual_actions.json` | Each sponsor bank's fintech partners (every link sourced), plus older orders still in force |
 | `data/known_customers.json` | Publicly named Sardine customers (used to avoid prospecting them) |
 | `data/champion_watch.json` | Signal 3 settings: customer domains, titles, lookback, scoring rules |
 | `data/job_watch.json` | Extra companies for the job scan, with optional board hints |
@@ -128,7 +129,8 @@ Results go to `docs/jobs.json`. The board each company uses is found by trying n
 ## What it can't do yet
 
 - **Fintech partners are researched by hand.** Every link has a source, but new partners aren't discovered automatically. A new sponsor-bank order shows up on its own; its fintechs have to be added to `data/manual_actions.json`.
-- **Only two regulators are automated.** The Federal Reserve (CSV feed) and the OCC (monthly releases). FDIC, FinCEN and state actions are curated by hand, and checked by search for champion employers.
+- **Four federal regulators are automated; states are not.** The Fed (CSV feed), OCC (monthly releases), FDIC (monthly lists) and FinCEN (actions table). State regulators such as NYDFS are only checked by search for champion employers.
+- **The FDIC source depends on a browser.** orders.fdic.gov is a Salesforce app; if its layout changes, the FDIC step falls back to its cache and the source status says so.
 - **The OCC is a trickle.** Many months have no bank actions, and most are capital or management problems at community banks.
 - **Federal Reserve tagging is keyword-based.** It needs two keyword hits per theme, so it can mis-tag an order, and some orders can't be read.
 - **Scores are judgment calls, not a trained model.** The weights encode one view of who buys and when.
@@ -246,7 +248,7 @@ Standard library plus `pypdf` (for reading the Fed's attached orders): `pip inst
 
 ## Roadmap
 
-- Automated FDIC, FinCEN and NYDFS collection
+- Automated NYDFS and other state collection
 - Automated partner discovery (card-issuer disclosures, "banking services provided by" footers)
 - Fintech-direct sources: state money-transmitter actions, FinCEN MSB penalties
 - Job boards beyond Greenhouse, Lever and Ashby (Workday, iCIMS)
