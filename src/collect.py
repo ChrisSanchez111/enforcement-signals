@@ -1,9 +1,12 @@
 """Collect public bank enforcement actions and turn them into a weekly-refreshed target list.
 
-Sources
-- Federal Reserve enforcement actions CSV (automated).
-- data/manual_actions.json: hand-curated actions from the OCC, FDIC, FinCEN and
-  others, which don't publish a clean machine-readable feed.
+Sources (automated)
+- Federal Reserve enforcement actions CSV.
+- OCC monthly enforcement releases (src/occ.py).
+- FDIC monthly enforcement lists on orders.fdic.gov, read with a headless browser (src/fdic.py).
+- FinCEN enforcement actions table (src/fincen.py).
+Plus data/manual_actions.json: older orders still in force and each sponsor bank's
+fintech partners, which no regulator publishes.
 
 Output
 - docs/data.json            all actions, classified and scored (feeds the dashboard)
@@ -24,6 +27,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import occ  # noqa: E402
+import fdic  # noqa: E402
+import fincen  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 MANUAL = ROOT / "data" / "manual_actions.json"
@@ -215,6 +220,50 @@ def tag_fed(items: list[dict]) -> str:
         it["summary"] = it.get("summary") or cache[url]["summary"]
     CACHE.write_text(json.dumps(cache, indent=2, sort_keys=True) + "\n")
     return f"read {read} new orders, {failed} unreadable, {len(cache)} cached"
+
+
+def tag_fdic(items: list[dict], cache: dict) -> str:
+    """Read each FDIC order's PDF once (cached by docket) to tag its theme."""
+    read = failed = 0
+    for it in items:
+        dk, url = it.get("docket"), it.get("url", "")
+        if not dk:
+            continue
+        if dk not in cache and "download" in url:
+            try:
+                text = pdf_text(url)
+                themes = [t for t in classify_text(text, MIN_HITS_ORDER) if t != "Safety & soundness"]
+                if not themes and classify_text(text, MIN_HITS_ORDER):
+                    themes = ["Safety & soundness"]
+                cache[dk] = {"themes": themes or ["Unclassified"], "fintech": bool(re.search(
+                    r"fintech|third-party program|banking-as-a-service|baas|program manager", text, re.I))}
+                read += 1
+            except Exception:
+                failed += 1
+        if dk in cache:
+            it["themes"] = cache[dk]["themes"]
+            it["summary"] = "Tagged automatically from the FDIC order text."
+            if cache[dk].get("fintech"):
+                it["summary"] += " The order covers the bank's fintech partnerships."
+                it["themes"] = list(dict.fromkeys(it["themes"] + ["Third-party / fintech"]))
+    return f"read {read} new orders, {failed} unreadable, {len(cache)} cached"
+
+
+def apply_terminations(items: list[dict], ended: list[dict]) -> int:
+    """Mark orders the regulator has since lifted, so they leave the list."""
+    n = 0
+    for it in items:
+        for e in ended:
+            if (norm_name(e["institution"]) == norm_name(it["institution"]) and e["regulator"] == it["regulator"]
+                    and fdic_date(e["date"]) >= date.fromisoformat(it["date"])):
+                it["terminated"] = e["date"]
+                n += 1
+                break
+    return n
+
+
+def fdic_date(s: str) -> date:
+    return datetime.strptime(s, "%m/%d/%Y").date() if "/" in s else date.fromisoformat(s)
 
 
 # ---- Fit with the target buyer -------------------------------------------
@@ -411,17 +460,52 @@ def main() -> int:
     occ_cache_path.write_text(json.dumps(occ_cache, indent=2, sort_keys=True) + "\n")
     occ_items = [dict(a) for a in occ_items]
     manual = load_manual()
+
+    # FDIC and FinCEN. The FDIC's order site needs a real browser; FinCEN usually doesn't.
+    fdic_cache_path = ROOT / "data" / "fdic_cache.json"
+    fdic_cache = json.loads(fdic_cache_path.read_text()) if fdic_cache_path.exists() else {}
+    lists, pdf_tags = fdic_cache.setdefault("lists", {}), fdic_cache.setdefault("themes", {})
+    pw = browser = None
+    try:
+        pw, browser = fdic.open_browser()
+    except Exception as exc:
+        print(f"  (no headless browser: {exc.__class__.__name__}; FDIC uses its cache)")
+    def render(url: str) -> str:
+        page = browser.new_page()
+        try:
+            page.goto(url, wait_until="domcontentloaded", timeout=60000)
+            page.wait_for_timeout(3000)
+            return page.content()
+        finally:
+            page.close()
+    try:
+        try:
+            fdic_items, fdic_ended, fdic_status = fdic.load_fdic(lists, today, browser)
+        except Exception as exc:
+            fdic_items, fdic_ended, fdic_status = [], [], f"failed this run ({exc.__class__.__name__}: {exc})"[:200]
+        fincen_items, fincen_status = fincen.load_fincen(fetch, render if browser else None)
+    finally:
+        if browser:
+            browser.close()
+            pw.stop()
+    fdic_items = [dict(a) for a in fdic_items]
+    tag_status = tag_fdic(fdic_items, pdf_tags)
+    fdic_cache_path.write_text(json.dumps(fdic_cache, indent=2, sort_keys=True) + "\n")
     statuses = {"Federal Reserve CSV": f"{fed_status}, {len(fed)} open institution actions",
                 "OCC monthly releases": occ_status,
-                "Curated (OCC, FDIC, FinCEN, other)": f"{len(manual)} actions"}
+                "FDIC monthly lists": fdic_status,
+                "FDIC order tagging": tag_status,
+                "FinCEN enforcement actions": fincen_status,
+                "Curated (sponsor-bank partners, older orders)": f"{len(manual)} actions"}
     cutoff = today - timedelta(days=LOOKBACK_DAYS)
     fed = [i for i in fed if date.fromisoformat(i["date"]) >= cutoff]
     statuses["Fed order tagging"] = tag_fed(fed)
     live = lambda i: not i.get("terminated") and (i.get("active_order") or date.fromisoformat(i["date"]) >= cutoff)
+    statuses["Orders lifted (FDIC terminations)"] = f"{apply_terminations(manual + fdic_items, fdic_ended)} removed"
     manual = [i for i in manual if live(i)]
     partners = fan_out(manual)
     statuses["Partners of banks under order"] = f"{len(partners)} fintech/crypto targets"
-    items = [i for i in dedupe(manual + partners + occ_items + fed) if live(i)]
+    items = [i for i in dedupe(manual + partners + occ_items + fdic_items + fincen_items + fed) if live(i)]
     items = sorted((enrich(i, today) for i in items), key=lambda i: (-i["score"], i["date"]))
     mark_new(items, today)
     month = today.strftime("%Y-%m")
