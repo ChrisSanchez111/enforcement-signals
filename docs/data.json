@@ -3,9 +3,9 @@
   "month": "2026-12",
   "sources": {
     "Federal Reserve CSV": "ok (https://www.federalreserve.gov/supervisionreg/files/enforcementactions.csv), 334 open institution actions",
-    "OCC monthly releases": "ok, 23 monthly enforcement releases known (4 new pages checked, 0 errors), 16 bank actions",
-    "FDIC monthly lists": "ok (browser), 12 monthly lists known (12 new, 12 pages checked), 23 bank orders, 31 terminations",
-    "FDIC order tagging": "read 0 new orders, 23 unreadable, 0 cached",
+    "OCC monthly releases": "ok, 23 monthly enforcement releases known (0 new pages checked, 0 errors), 16 bank actions",
+    "FDIC monthly lists": "ok (browser), 12 monthly lists known (0 new, 0 pages checked), 23 bank orders, 31 terminations",
+    "FDIC order tagging": "read 0 new orders, 23 unreadable, 0 cached (first error: Error: APIRequestContext.get: unable to verify the first certificate\nCall log:\n  - \u2192 GET https://orders.f",
     "FinCEN enforcement actions": "ok via browser, 56 bank and money-services actions",
     "Curated (sponsor-bank partners, older orders)": "10 actions",
     "Fed order tagging": "read 0 new orders, 2 unreadable, 3 cached",
@@ -983,28 +983,6 @@
       "new": true
     },
     {
-      "institution": "Old Glory Bank (Elmore City, OK)",
-      "regulator": "FDIC",
-      "action": "Prompt corrective action directive",
-      "date": "2026-10-27",
-      "summary": "",
-      "docket": "FDIC-26-0083PCAS",
-      "url": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001ZoCxfYAF?operationContext=S1",
-      "source": "FDIC orders site (automated)",
-      "themes": [
-        "Unclassified"
-      ],
-      "segment": "Community bank",
-      "customer": false,
-      "icp": false,
-      "solutions": [],
-      "opener": "",
-      "tier": "Just hit",
-      "score": 15,
-      "first_seen": "2026-12-03",
-      "new": true
-    },
-    {
       "institution": "Oriental Bank (San Juan, PR)",
       "regulator": "FDIC",
       "action": "Civil money penalty",
@@ -1155,6 +1133,28 @@
       "score": 5,
       "first_seen": "2026-11-20",
       "new": false
+    },
+    {
+      "institution": "Old Glory Bank (Elmore City, OK)",
+      "regulator": "FDIC",
+      "action": "Prompt corrective action directive",
+      "date": "2026-08-28",
+      "summary": "",
+      "docket": "FDIC-26-0037PCAS",
+      "url": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001TwbrAYAR?operationContext=S1",
+      "source": "FDIC orders site (automated)",
+      "themes": [
+        "Unclassified"
+      ],
+      "segment": "Community bank",
+      "customer": false,
+      "icp": false,
+      "solutions": [],
+      "opener": "",
+      "tier": "Just hit",
+      "score": 5,
+      "first_seen": "2026-12-03",
+      "new": true
     },
     {
       "institution": "Airwallex",
