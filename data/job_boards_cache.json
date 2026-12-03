@@ -79,6 +79,11 @@
     "slug": "polymarket",
     "checked": "2026-11-30"
   },
+  "regent bank": {
+    "ats": "ashby",
+    "slug": "regent",
+    "checked": "2026-12-03"
+  },
   "stellar development foundation": {
     "ats": "ashby",
     "slug": "stellar",

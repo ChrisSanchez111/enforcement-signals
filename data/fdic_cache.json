@@ -1533,5 +1533,145 @@
       "url": "https://orders.fdic.gov/s/press-release-orders?prYear=2026&prMonth=11&prDate=27"
     }
   },
-  "themes": {}
+  "themes": {
+    "FDIC-22-0042b": {
+      "fintech": false,
+      "themes": [
+        "Safety & soundness"
+      ]
+    },
+    "FDIC-22-0171k": {
+      "fintech": false,
+      "themes": [
+        "BSA/AML"
+      ]
+    },
+    "FDIC-23-0004b": {
+      "fintech": false,
+      "themes": [
+        "Unclassified"
+      ]
+    },
+    "FDIC-24-0001b": {
+      "fintech": false,
+      "themes": [
+        "BSA/AML"
+      ]
+    },
+    "FDIC-25-0127b": {
+      "fintech": false,
+      "themes": [
+        "Safety & soundness"
+      ]
+    },
+    "FDIC-25-0133k": {
+      "fintech": false,
+      "themes": [
+        "Unclassified"
+      ]
+    },
+    "FDIC-25-0134b": {
+      "fintech": false,
+      "themes": [
+        "Safety & soundness"
+      ]
+    },
+    "FDIC-25-0142b": {
+      "fintech": false,
+      "themes": [
+        "Safety & soundness"
+      ]
+    },
+    "FDIC-25-0148b": {
+      "fintech": false,
+      "themes": [
+        "Safety & soundness"
+      ]
+    },
+    "FDIC-26-0001b": {
+      "fintech": false,
+      "themes": [
+        "Safety & soundness"
+      ]
+    },
+    "FDIC-26-0005b": {
+      "fintech": false,
+      "themes": [
+        "Safety & soundness"
+      ]
+    },
+    "FDIC-26-0006k": {
+      "fintech": false,
+      "themes": [
+        "Unclassified"
+      ]
+    },
+    "FDIC-26-0011b": {
+      "fintech": false,
+      "themes": [
+        "BSA/AML"
+      ]
+    },
+    "FDIC-26-0019b": {
+      "fintech": false,
+      "themes": [
+        "Safety & soundness"
+      ]
+    },
+    "FDIC-26-0026k": {
+      "fintech": false,
+      "themes": [
+        "Unclassified"
+      ]
+    },
+    "FDIC-26-0027k": {
+      "fintech": false,
+      "themes": [
+        "Unclassified"
+      ]
+    },
+    "FDIC-26-0028b": {
+      "fintech": false,
+      "themes": [
+        "Safety & soundness"
+      ]
+    },
+    "FDIC-26-0035k": {
+      "fintech": false,
+      "themes": [
+        "Unclassified"
+      ]
+    },
+    "FDIC-26-0037PCAS": {
+      "fintech": false,
+      "themes": [
+        "Safety & soundness"
+      ]
+    },
+    "FDIC-26-0072b": {
+      "fintech": false,
+      "themes": [
+        "BSA/AML",
+        "Third-party / fintech"
+      ]
+    },
+    "FDIC-26-0078b": {
+      "fintech": false,
+      "themes": [
+        "Safety & soundness"
+      ]
+    },
+    "FDIC-26-0083PCAS": {
+      "fintech": false,
+      "themes": [
+        "Safety & soundness"
+      ]
+    },
+    "FDIC-26-0089WA": {
+      "fintech": false,
+      "themes": [
+        "Safety & soundness"
+      ]
+    }
+  }
 }
