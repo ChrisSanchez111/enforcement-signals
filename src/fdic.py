@@ -167,6 +167,33 @@ def find_pdf(browser, links: list[str]) -> str:
     return ""
 
 
+class PdfReader:
+    """Downloads order PDFs through the browser: orders.fdic.gov refuses plain HTTP clients."""
+    def __init__(self, browser):
+        self.ctx = browser.new_context()
+        page = self.ctx.new_page()
+        try:
+            page.goto("https://orders.fdic.gov/s/", wait_until="domcontentloaded", timeout=60000)
+            page.wait_for_timeout(3000)
+        finally:
+            page.close()
+
+    def text(self, url: str, max_pages: int = 40) -> str:
+        import io
+        from pypdf import PdfReader as Reader  # noqa: PLC0415
+        resp = self.ctx.request.get(url, timeout=60000)
+        if not resp.ok:
+            raise OSError(f"HTTP {resp.status}")
+        body = resp.body()
+        if not body.startswith(b"%PDF"):
+            raise OSError("not a PDF")
+        reader = Reader(io.BytesIO(body))
+        return " ".join((pg.extract_text() or "") for pg in reader.pages[:max_pages])
+
+    def close(self):
+        self.ctx.close()
+
+
 def load_fdic(cache: dict, today: date, browser=None) -> tuple[list[dict], list[dict], str]:
     """cache: {"YYYY-MM": {"url": ..., "rows": [...]}} for release months already found.
     Returns (actions, terminations, status)."""

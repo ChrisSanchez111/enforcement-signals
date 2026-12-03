@@ -222,31 +222,33 @@ def tag_fed(items: list[dict]) -> str:
     return f"read {read} new orders, {failed} unreadable, {len(cache)} cached"
 
 
-def tag_fdic(items: list[dict], cache: dict) -> str:
+def tag_fdic(items: list[dict], cache: dict, get_text=None) -> str:
     """Read each FDIC order's PDF once (cached by docket) to tag its theme."""
     read = failed = 0
+    err = ""
     for it in items:
         dk, url = it.get("docket"), it.get("url", "")
         if not dk:
             continue
-        if dk not in cache and "download" in url:
+        if dk not in cache and "download" in url and get_text:
             try:
-                text = pdf_text(url)
+                text = get_text(url)
                 themes = [t for t in classify_text(text, MIN_HITS_ORDER) if t != "Safety & soundness"]
                 if not themes and classify_text(text, MIN_HITS_ORDER):
                     themes = ["Safety & soundness"]
                 cache[dk] = {"themes": themes or ["Unclassified"], "fintech": bool(re.search(
                     r"fintech|third-party program|banking-as-a-service|baas|program manager", text, re.I))}
                 read += 1
-            except Exception:
+            except Exception as exc:
                 failed += 1
+                err = err or f" (first error: {exc.__class__.__name__}: {exc})"[:120]
         if dk in cache:
             it["themes"] = cache[dk]["themes"]
             it["summary"] = "Tagged automatically from the FDIC order text."
             if cache[dk].get("fintech"):
                 it["summary"] += " The order covers the bank's fintech partnerships."
                 it["themes"] = list(dict.fromkeys(it["themes"] + ["Third-party / fintech"]))
-    return f"read {read} new orders, {failed} unreadable, {len(cache)} cached"
+    return f"read {read} new orders, {failed} unreadable, {len(cache)} cached{err}"
 
 
 def apply_terminations(items: list[dict], ended: list[dict]) -> int:
@@ -484,12 +486,20 @@ def main() -> int:
         except Exception as exc:
             fdic_items, fdic_ended, fdic_status = [], [], f"failed this run ({exc.__class__.__name__}: {exc})"[:200]
         fincen_items, fincen_status = fincen.load_fincen(fetch, render if browser else None)
+        fdic_items = [dict(a) for a in fdic_items]
+        reader = None
+        if browser:
+            try:
+                reader = fdic.PdfReader(browser)
+            except Exception as exc:
+                print(f"  (FDIC PDF reader unavailable: {exc.__class__.__name__})")
+        tag_status = tag_fdic(fdic_items, pdf_tags, reader.text if reader else None)
+        if reader:
+            reader.close()
     finally:
         if browser:
             browser.close()
             pw.stop()
-    fdic_items = [dict(a) for a in fdic_items]
-    tag_status = tag_fdic(fdic_items, pdf_tags)
     fdic_cache_path.write_text(json.dumps(fdic_cache, indent=2, sort_keys=True) + "\n")
     statuses = {"Federal Reserve CSV": f"{fed_status}, {len(fed)} open institution actions",
                 "OCC monthly releases": occ_status,
