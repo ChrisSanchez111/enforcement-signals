@@ -39,13 +39,14 @@ class NydfsTests(unittest.TestCase):
         self.assertTrue(self.by["Block, Inc."]["active_order"])
         self.assertEqual(self.by["Rhinebeck Bank"]["terminated"], "2026-04-22")
         self.assertNotIn("active_order", self.by["Old Bank"])   # too old to assume it's still open
+        self.assertTrue(self.by["Paxos Trust Company, LLC"]["active_order"])
 
     def test_absolute_url(self):
         self.assertEqual(self.by["Block, Inc."]["url"],
                          "https://www.dfs.ny.gov/industry-guidance/enforcement-discipline/ea20250410-block")
 
     def test_tagging_reads_order_page(self):
-        page = "<p>Block failed to maintain an effective BSA/AML program and anti-money laundering controls.</p>"
+        page = "<p>Block failed to maintain an effective BSA/AML program and anti-money laundering controls.</p>" * 3
         items = [dict(self.by["Block, Inc."])]
         nydfs.tag(items, {}, lambda u: page)
         self.assertEqual(items[0]["themes"], ["BSA/AML"])
@@ -55,7 +56,7 @@ class NydfsTests(unittest.TestCase):
 
     def test_tagging_follows_order_pdf(self):
         page = '<p>Consent order.</p><a href="/system/files/documents/2025/04/ea20250410-block.pdf">Order</a>'
-        order = "The Bank Secrecy Act and anti-money laundering program had gaps in suspicious activity monitoring."
+        order = "The Bank Secrecy Act and anti-money laundering program had gaps in suspicious activity monitoring. " * 3
         seen = []
         items = [dict(self.by["Block, Inc."])]
         nydfs.tag(items, {}, lambda u: page, get_pdf=lambda u: seen.append(u) or order)
@@ -64,8 +65,14 @@ class NydfsTests(unittest.TestCase):
 
     def test_link_that_is_itself_a_pdf(self):
         items = [dict(self.by["Paxos Trust Company, LLC"])]
-        nydfs.tag(items, {}, lambda u: "%PDF-1.7 binary", get_pdf=lambda u: "anti-money laundering and BSA failures")
+        nydfs.tag(items, {}, lambda u: "%PDF-1.7 binary", get_pdf=lambda u: "anti-money laundering and BSA failures. " * 3)
         self.assertEqual(items[0]["themes"], ["BSA/AML"])
+
+    def test_cyber_order_is_not_an_aml_signal(self):
+        items = [dict(self.by["Order Express, Inc."])]
+        text = "ransomware incident; cybersecurity program; 23 NYCRR Part 500; third-party service provider. " * 4
+        nydfs.tag(items, {}, lambda u: text)
+        self.assertEqual(items[0]["themes"], ["Cybersecurity"])
 
     def test_browser_fallback(self):
         def blocked(url):

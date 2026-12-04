@@ -35,7 +35,10 @@ FINTECH = re.compile(r"money transmitter|block, inc|paypal|wise|sigue|remitly|we
                      r"cash app|stripe|payoneer|order express|intermex|ria financial", re.I)
 FOREIGN = re.compile(r"\b(AB|Abp|AG|ASA|S\.A\.|SpA|plc|Limited)\b|Banken|Swedbank|Nordea|Bank of Pakistan|"
                      r"Habib|Deutsche|Credit Suisse|Societe|Mashreq|Danske", re.I)
-OPEN_YEARS = 3      # NYDFS publishes satisfaction dates, so orders newer than this with none are treated as open
+OPEN_YEARS = 2      # NYDFS publishes satisfaction dates, so orders newer than this with none are treated as open
+MIN_HITS = 5        # NYDFS orders run thousands of words; a theme needs repeated mentions, not a passing one
+CYBER = re.compile(r"cybersecurity|23 NYCRR\s*(?:part\s*)?500|ransomware|multi-factor", re.I)
+AML = re.compile(r"\b(?:bsa|aml|anti-money laundering|money laundering|bank secrecy|suspicious activity|ofac|sanctions?)\b", re.I)
 
 
 def text_of(s: str) -> str:
@@ -139,9 +142,10 @@ def tag(items: list[dict], cache: dict, get, get_pdf=None) -> str:
                         text += " " + (get_pdf or collect.pdf_text)(link)
                     except Exception:
                         continue
-                themes = [t for t in collect.classify_text(text, collect.MIN_HITS_ORDER) if t != "Safety & soundness"]
-                if not themes and re.search(r"cybersecurity|23 NYCRR\s*(part\s*)?500", text, re.I):
-                    themes = ["Fraud / consumer"]
+                if len(CYBER.findall(text)) > 2 * len(AML.findall(text)):
+                    themes = ["Cybersecurity"]     # a cyber order isn't a fraud/AML buying signal; scores no theme points
+                else:
+                    themes = [t for t in collect.classify_text(text, MIN_HITS) if t != "Safety & soundness"]
                 cache[url] = {"themes": themes or ["Unclassified"], "pdf_checked": True, "pdfs": len(pdfs)}
                 read += 1
             except Exception:
