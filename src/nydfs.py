@@ -128,8 +128,12 @@ def tag(items: list[dict], cache: dict, get, get_pdf=None) -> str:
         if (url not in cache or stale) and get and not it.get("terminated"):
             try:
                 page = get(url)
+                if page.lstrip().startswith("%PDF"):
+                    # Many NYDFS order links go straight to the order PDF; read it as a PDF.
+                    page, pdfs = "", [url]
+                else:
+                    pdfs = [p for p in collect.pdf_links(page, url) if "/system/files/" in p][:2]
                 text = text_of(page)
-                pdfs = [p for p in collect.pdf_links(page, url) if "/system/files/" in p][:2]
                 for link in pdfs:
                     try:
                         text += " " + (get_pdf or collect.pdf_text)(link)
@@ -138,8 +142,7 @@ def tag(items: list[dict], cache: dict, get, get_pdf=None) -> str:
                 themes = [t for t in collect.classify_text(text, collect.MIN_HITS_ORDER) if t != "Safety & soundness"]
                 if not themes and re.search(r"cybersecurity|23 NYCRR\s*(part\s*)?500", text, re.I):
                     themes = ["Fraud / consumer"]
-                cache[url] = {"themes": themes or ["Unclassified"], "pdf_checked": True, "pdfs": len(pdfs),
-                              "chars": len(text), "head": text[:160]}
+                cache[url] = {"themes": themes or ["Unclassified"], "pdf_checked": True, "pdfs": len(pdfs)}
                 read += 1
             except Exception:
                 failed += 1

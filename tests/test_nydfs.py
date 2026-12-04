@@ -62,6 +62,11 @@ class NydfsTests(unittest.TestCase):
         self.assertEqual(seen, ["https://www.dfs.ny.gov/system/files/documents/2025/04/ea20250410-block.pdf"])
         self.assertEqual(items[0]["themes"], ["BSA/AML"])
 
+    def test_link_that_is_itself_a_pdf(self):
+        items = [dict(self.by["Paxos Trust Company, LLC"])]
+        nydfs.tag(items, {}, lambda u: "%PDF-1.7 binary", get_pdf=lambda u: "anti-money laundering and BSA failures")
+        self.assertEqual(items[0]["themes"], ["BSA/AML"])
+
     def test_browser_fallback(self):
         def blocked(url):
             raise OSError("403")
