@@ -795,31 +795,6 @@
       "source": "watch"
     },
     {
-      "company": "Gemini Trust Company",
-      "ats": "greenhouse",
-      "board": "https://boards-api.greenhouse.io/v1/boards/gemini/jobs",
-      "match": "guessed",
-      "open_roles": 9,
-      "fincrime_roles": 2,
-      "remediation_roles": 0,
-      "level": "hiring",
-      "jobs": [
-        {
-          "title": "Senior Associate, Fraud Operations",
-          "url": "https://boards.greenhouse.io/embed/job_app?for=gemini&token=8328881&gh_jid=8328881",
-          "location": "New York, New York; Miami, Florida; Remote (USA)",
-          "signals": []
-        },
-        {
-          "title": "Senior Fraud Data Scientist (Credit Card)",
-          "url": "https://boards.greenhouse.io/embed/job_app?for=gemini&token=7905301&gh_jid=7905301",
-          "location": "New York, New York; Miami, Florida; Remote (USA)",
-          "signals": []
-        }
-      ],
-      "source": "tracker"
-    },
-    {
       "company": "Kraken",
       "ats": "ashby",
       "board": "https://api.ashbyhq.com/posting-api/job-board/kraken.com",
@@ -953,31 +928,6 @@
       "source": "tracker"
     },
     {
-      "company": "Order Express",
-      "ats": "smartrecruiters",
-      "board": "https://api.smartrecruiters.com/v1/companies/order/postings",
-      "match": "guessed",
-      "open_roles": 1,
-      "fincrime_roles": 0,
-      "remediation_roles": 0,
-      "level": "none",
-      "jobs": [],
-      "suspect_match": true,
-      "source": "tracker"
-    },
-    {
-      "company": "Genesis Global Trading",
-      "ats": "ashby",
-      "board": "https://api.ashbyhq.com/posting-api/job-board/genesis",
-      "match": "guessed",
-      "open_roles": 69,
-      "fincrime_roles": 0,
-      "remediation_roles": 0,
-      "level": "none",
-      "jobs": [],
-      "source": "tracker"
-    },
-    {
       "company": "Evolve Bank & Trust",
       "ats": "greenhouse",
       "board": "https://boards-api.greenhouse.io/v1/boards/evolve/jobs",
@@ -1016,6 +966,19 @@
       "jobs": [],
       "source": "tracker",
       "via": "United Texas Bank, N.A. (Dallas, TX)"
+    },
+    {
+      "company": "Order Express",
+      "ats": "smartrecruiters",
+      "board": "https://api.smartrecruiters.com/v1/companies/order/postings",
+      "match": "guessed",
+      "open_roles": 1,
+      "fincrime_roles": 0,
+      "remediation_roles": 0,
+      "level": "none",
+      "jobs": [],
+      "suspect_match": true,
+      "source": "tracker"
     },
     {
       "company": "Unit",
