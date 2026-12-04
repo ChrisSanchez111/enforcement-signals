@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03",
+  "generated": "2026-12-04",
   "note": "Public job-board APIs (Greenhouse, Lever, Ashby, SmartRecruiters, Workable; Workday when pinned). 'match: guessed' boards were found by company name; 'suspect_match' ones may be the wrong company. iCIMS and companies' own career sites aren't covered.",
   "companies": [
     {
@@ -101,6 +101,196 @@
       ],
       "source": "tracker",
       "via": "Community Federal Savings Bank (Woodhaven, NY)"
+    },
+    {
+      "company": "Block",
+      "ats": "greenhouse",
+      "board": "https://boards-api.greenhouse.io/v1/boards/block/jobs",
+      "match": "guessed",
+      "open_roles": 180,
+      "fincrime_roles": 11,
+      "remediation_roles": 5,
+      "level": "remediation",
+      "jobs": [
+        {
+          "title": "Deputy Chief Compliance Officer / Deputy BSA Officer, Builders Bank & Trust",
+          "url": "http://block.xyz/careers/jobs/5366911008?gh_jid=5366911008",
+          "location": "Bay Area, CA, United States of America",
+          "signals": [
+            "consent order",
+            "remediation",
+            "MRA"
+          ]
+        },
+        {
+          "title": "Chief Compliance Officer, Cash App Investing",
+          "url": "http://block.xyz/careers/jobs/5431065008?gh_jid=5431065008",
+          "location": "Bay Area, CA, United States of America",
+          "signals": [
+            "remediation",
+            "regulator-facing"
+          ]
+        },
+        {
+          "title": "Director, Global Tax Operations, Reporting & Compliance ",
+          "url": "http://block.xyz/careers/jobs/5465891008?gh_jid=5465891008",
+          "location": "Bay Area, CA, United States of America",
+          "signals": [
+            "remediation",
+            "regulator-facing"
+          ]
+        },
+        {
+          "title": "Manager, KYC Due Diligence Policy & Strategy",
+          "url": "http://block.xyz/careers/jobs/5355727008?gh_jid=5355727008",
+          "location": "Denver, CO, United States of America",
+          "signals": [
+            "remediation",
+            "regulator-facing"
+          ]
+        },
+        {
+          "title": "Compliance Technology Program Lead",
+          "url": "http://block.xyz/careers/jobs/5440263008?gh_jid=5440263008",
+          "location": "Bay Area, CA, United States of America",
+          "signals": [
+            "consent order"
+          ]
+        },
+        {
+          "title": "Deputy Chief Compliance Officer, Financial Services, Afterpay",
+          "url": "http://block.xyz/careers/jobs/5043053008?gh_jid=5043053008",
+          "location": "Sydney, Australia",
+          "signals": [
+            "remediation"
+          ]
+        },
+        {
+          "title": "Fraud & Risk Operations Strategic Advisor ",
+          "url": "http://block.xyz/careers/jobs/5489271008?gh_jid=5489271008",
+          "location": "London, United Kingdom",
+          "signals": [
+            "remediation"
+          ]
+        },
+        {
+          "title": "AML Investigations Analyst",
+          "url": "http://block.xyz/careers/jobs/5492042008?gh_jid=5492042008",
+          "location": "Bay Area, CA, United States of America",
+          "signals": []
+        },
+        {
+          "title": "ANZ Dispute Resolution Specialist",
+          "url": "http://block.xyz/careers/jobs/5495676008?gh_jid=5495676008",
+          "location": "Melbourne, Australia",
+          "signals": []
+        },
+        {
+          "title": "Compliance QA Program Manager",
+          "url": "http://block.xyz/careers/jobs/5440719008?gh_jid=5440719008",
+          "location": "Bay Area, CA, United States of America",
+          "signals": []
+        }
+      ],
+      "source": "tracker"
+    },
+    {
+      "company": "Wise US",
+      "ats": "smartrecruiters",
+      "board": "https://api.smartrecruiters.com/v1/companies/wise/postings",
+      "match": "guessed",
+      "open_roles": 395,
+      "fincrime_roles": 98,
+      "remediation_roles": 3,
+      "level": "remediation",
+      "jobs": [
+        {
+          "title": "Product Compliance Lead - Remediation",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000164029939",
+          "location": "London, gb",
+          "signals": [
+            "consent order",
+            "remediation",
+            "lookback",
+            "regulator-facing"
+          ]
+        },
+        {
+          "title": "Principal Product Manager \u2013\u00a0Financial Crime",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000160875939",
+          "location": "London, gb",
+          "signals": [
+            "remediation",
+            "regulatory findings"
+          ]
+        },
+        {
+          "title": "Senior Product Compliance Manager - FinCrime Risk Assessment ",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000164551195",
+          "location": "London, gb",
+          "signals": [
+            "remediation",
+            "regulator-facing"
+          ]
+        },
+        {
+          "title": "Compliance Lead - Canada",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000164348550",
+          "location": "Ottawa, ca",
+          "signals": [
+            "remediation"
+          ]
+        },
+        {
+          "title": "FinCrime Operations Senior Lead - AML Investigations",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000164486798",
+          "location": "Kuala Lumpur, my",
+          "signals": [
+            "remediation"
+          ]
+        },
+        {
+          "title": "Global Compliance Monitoring & Testing Manager",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000164571035",
+          "location": "Hyderabad, in",
+          "signals": [
+            "remediation"
+          ]
+        },
+        {
+          "title": "Head of Compliance - Turkey",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000164546309",
+          "location": "Levent, tr",
+          "signals": [
+            "regulator-facing"
+          ]
+        },
+        {
+          "title": "Product Compliance & Risk Lead - KYC",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000164748432",
+          "location": "London, gb",
+          "signals": [
+            "remediation"
+          ]
+        },
+        {
+          "title": "Product Compliance Manager - APAC Wise Platform",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000162654724",
+          "location": "Singapore, sg",
+          "signals": [
+            "remediation"
+          ]
+        },
+        {
+          "title": "Senior Compliance Manager",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000164816164",
+          "location": "Tallinn, ee",
+          "signals": [
+            "regulator-facing"
+          ]
+        }
+      ],
+      "source": "tracker"
     },
     {
       "company": "Wise",
@@ -206,7 +396,7 @@
       "ats": "greenhouse",
       "board": "https://boards-api.greenhouse.io/v1/boards/affirm/jobs",
       "match": "guessed",
-      "open_roles": 219,
+      "open_roles": 217,
       "fincrime_roles": 13,
       "remediation_roles": 3,
       "level": "remediation",
@@ -242,14 +432,14 @@
         },
         {
           "title": "Manager, Fraud Operations",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/7821078003",
-          "location": "Remote Canada",
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/7821076003",
+          "location": "Remote US",
           "signals": []
         },
         {
           "title": "Manager, Fraud Operations",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/7821076003",
-          "location": "Remote US",
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/7821078003",
+          "location": "Remote Canada",
           "signals": []
         },
         {
@@ -272,19 +462,68 @@
         },
         {
           "title": "Senior Software Engineer, Backend (Trust & Safety)",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/8197334003",
-          "location": "Remote US",
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/8197336003",
+          "location": "Remote Canada",
           "signals": []
         },
         {
           "title": "Senior Software Engineer, Backend (Trust & Safety)",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/8197336003",
-          "location": "Remote Canada",
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/8197334003",
+          "location": "Remote US",
           "signals": []
         }
       ],
       "source": "tracker",
       "via": "Evolve Bank & Trust (West Memphis, AR)"
+    },
+    {
+      "company": "Paxos Trust Company",
+      "ats": "ashby",
+      "board": "https://api.ashbyhq.com/posting-api/job-board/paxos",
+      "match": "guessed",
+      "open_roles": 26,
+      "fincrime_roles": 5,
+      "remediation_roles": 2,
+      "level": "remediation",
+      "jobs": [
+        {
+          "title": "Product Compliance Manager",
+          "url": "https://jobs.ashbyhq.com/paxos/c042ef9c-efb9-45d3-a0e3-b55ddf491f15",
+          "location": "Remote - United States",
+          "signals": [
+            "remediation",
+            "regulator-facing"
+          ]
+        },
+        {
+          "title": "Senior Compliance Associate, KYC",
+          "url": "https://jobs.ashbyhq.com/paxos/12285dd7-2993-4da2-946f-ddd6f768e0bd",
+          "location": "Remote - United States",
+          "signals": [
+            "remediation",
+            "regulator-facing"
+          ]
+        },
+        {
+          "title": "Compliance Associate",
+          "url": "https://jobs.ashbyhq.com/paxos/6e56727a-f0f3-4e10-9834-e7f99b089702",
+          "location": "Remote - United States",
+          "signals": []
+        },
+        {
+          "title": "Compliance Investigations Manager",
+          "url": "https://jobs.ashbyhq.com/paxos/870d0c76-5755-422a-834b-b8fe22278c75",
+          "location": "Remote - United States",
+          "signals": []
+        },
+        {
+          "title": "Senior Product Manager, Compliance & Platform Experience",
+          "url": "https://jobs.ashbyhq.com/paxos/bb9e53d1-341f-41a8-ab47-04d1c89425bf",
+          "location": "Remote - United States (East Coast)",
+          "signals": []
+        }
+      ],
+      "source": "tracker"
     },
     {
       "company": "Mercury",
@@ -729,6 +968,19 @@
       "via": "United Texas Bank, N.A. (Dallas, TX)"
     },
     {
+      "company": "Order Express",
+      "ats": "smartrecruiters",
+      "board": "https://api.smartrecruiters.com/v1/companies/order/postings",
+      "match": "guessed",
+      "open_roles": 1,
+      "fincrime_roles": 0,
+      "remediation_roles": 0,
+      "level": "none",
+      "jobs": [],
+      "suspect_match": true,
+      "source": "tracker"
+    },
+    {
       "company": "Unit",
       "ats": "ashby",
       "board": "https://api.ashbyhq.com/posting-api/job-board/unit",
@@ -773,6 +1025,7 @@
     "Community Federal Savings Bank",
     "Melio",
     "Paxful, Inc. and Paxful USA",
+    "Sigue",
     "Step",
     "Sutton Bank",
     "Thredd",

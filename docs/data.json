@@ -1,12 +1,14 @@
 {
-  "generated": "2026-12-03",
+  "generated": "2026-12-04",
   "month": "2026-12",
   "sources": {
     "Federal Reserve CSV": "ok (https://www.federalreserve.gov/supervisionreg/files/enforcementactions.csv), 334 open institution actions",
     "OCC monthly releases": "ok, 23 monthly enforcement releases known (0 new pages checked, 0 errors), 16 bank actions",
     "FDIC monthly lists": "ok (browser), 12 monthly lists known (0 new, 0 pages checked), 23 bank orders, 31 terminations",
-    "FDIC order tagging": "read 23 new orders, 0 unreadable, 23 cached",
+    "FDIC order tagging": "read 0 new orders, 0 unreadable, 23 cached",
     "FinCEN enforcement actions": "ok via browser, 56 bank and money-services actions",
+    "NYDFS enforcement actions": "ok via fetch, 94 bank, money-transmitter and crypto actions (90 not yet satisfied)",
+    "NYDFS order tagging": "read 89 new orders, 0 unreadable, 89 cached",
     "Curated (sponsor-bank partners, older orders)": "10 actions",
     "Fed order tagging": "read 0 new orders, 2 unreadable, 3 cached",
     "Orders lifted (FDIC terminations)": "4 removed",
@@ -82,6 +84,38 @@
       "score": 85,
       "first_seen": "2026-11-20",
       "new": false
+    },
+    {
+      "institution": "Skandinaviska Enskilda Banken AB",
+      "regulator": "NYDFS",
+      "action": "Consent order",
+      "date": "2026-10-15",
+      "summary": "NYDFS banks and trusts action; tagged automatically from the order.",
+      "category": "Banks and Trusts",
+      "url": "https://www.dfs.ny.gov/industry-guidance/enforcement-discipline/ea20261015-order-skandinaviska-enskilda-banken-ab",
+      "source": "NYDFS enforcement actions (automated)",
+      "active_order": true,
+      "segment": "Foreign bank (NY branch)",
+      "themes": [
+        "BSA/AML",
+        "Fraud / consumer"
+      ],
+      "customer": false,
+      "icp": false,
+      "solutions": [
+        "Transaction Monitoring",
+        "Agentic AML Ops",
+        "Customer Risk Rating",
+        "Case Management",
+        "Payment Fraud",
+        "Account Takeovers",
+        "Device & Behavior"
+      ],
+      "opener": "Orders like this usually come with an end-to-end program review on a deadline. How are you handling first-pass alert review while that's underway?",
+      "tier": "Just hit",
+      "score": 85,
+      "first_seen": "2026-12-04",
+      "new": true
     },
     {
       "institution": "Cash App (Block)",
@@ -245,6 +279,96 @@
       "score": 80,
       "first_seen": "2026-11-20",
       "new": false
+    },
+    {
+      "institution": "Block, Inc.",
+      "regulator": "NYDFS",
+      "action": "Consent order",
+      "date": "2025-04-10",
+      "summary": "NYDFS banks and trusts action; tagged automatically from the order.",
+      "category": "Banks and Trusts",
+      "url": "https://www.dfs.ny.gov/industry-guidance/enforcement-discipline/ea20250410-block",
+      "source": "NYDFS enforcement actions (automated)",
+      "active_order": true,
+      "segment": "Fintech / payments",
+      "themes": [
+        "BSA/AML",
+        "Sanctions",
+        "Fraud / consumer"
+      ],
+      "customer": false,
+      "icp": true,
+      "solutions": [
+        "Transaction Monitoring",
+        "Agentic AML Ops",
+        "Customer Risk Rating",
+        "Case Management",
+        "Sanctions Screening",
+        "Payment Fraud",
+        "Account Takeovers",
+        "Device & Behavior"
+      ],
+      "opener": "Orders like this usually come with an end-to-end program review on a deadline. How are you handling first-pass alert review while that's underway?",
+      "tier": "Remediating",
+      "score": 80,
+      "first_seen": "2026-12-04",
+      "new": true
+    },
+    {
+      "institution": "Wise US Inc.",
+      "regulator": "NYDFS",
+      "action": "Consent order",
+      "date": "2025-07-09",
+      "summary": "NYDFS money transmitters action; tagged automatically from the order.",
+      "category": "Money Transmitters",
+      "url": "https://www.dfs.ny.gov/industry-guidance/enforcement-discipline/ea20250709-co-mse-wise-us-inc",
+      "source": "NYDFS enforcement actions (automated)",
+      "active_order": true,
+      "segment": "Fintech / payments",
+      "themes": [
+        "BSA/AML"
+      ],
+      "customer": false,
+      "icp": true,
+      "solutions": [
+        "Transaction Monitoring",
+        "Agentic AML Ops",
+        "Customer Risk Rating",
+        "Case Management"
+      ],
+      "opener": "Orders like this usually come with an end-to-end program review on a deadline. How are you handling first-pass alert review while that's underway?",
+      "tier": "Remediating",
+      "score": 80,
+      "first_seen": "2026-12-04",
+      "new": true
+    },
+    {
+      "institution": "Paxos Trust Company, LLC",
+      "regulator": "NYDFS",
+      "action": "Consent order",
+      "date": "2025-08-07",
+      "summary": "NYDFS banks and trusts action; tagged automatically from the order.",
+      "category": "Banks and Trusts",
+      "url": "https://www.dfs.ny.gov/industry-guidance/enforcement-discipline/ea20250807-co-paxos-trust-company",
+      "source": "NYDFS enforcement actions (automated)",
+      "active_order": true,
+      "segment": "Crypto",
+      "themes": [
+        "BSA/AML"
+      ],
+      "customer": false,
+      "icp": true,
+      "solutions": [
+        "Transaction Monitoring",
+        "Agentic AML Ops",
+        "Customer Risk Rating",
+        "Case Management"
+      ],
+      "opener": "Orders like this usually come with an end-to-end program review on a deadline. How are you handling first-pass alert review while that's underway?",
+      "tier": "Remediating",
+      "score": 80,
+      "first_seen": "2026-12-04",
+      "new": true
     },
     {
       "institution": "Paxful, Inc. and Paxful USA, Inc.",
@@ -763,6 +887,33 @@
       "new": false
     },
     {
+      "institution": "Swedbank",
+      "regulator": "NYDFS",
+      "action": "Consent order",
+      "date": "2026-07-16",
+      "summary": "NYDFS banks and trusts action; tagged automatically from the order.",
+      "category": "Banks and Trusts",
+      "url": "https://www.dfs.ny.gov/industry-guidance/enforcement-discipline/ea20260716-swedbank",
+      "source": "NYDFS enforcement actions (automated)",
+      "active_order": true,
+      "segment": "Foreign bank (NY branch)",
+      "themes": [
+        "Fraud / consumer"
+      ],
+      "customer": false,
+      "icp": false,
+      "solutions": [
+        "Payment Fraud",
+        "Account Takeovers",
+        "Device & Behavior"
+      ],
+      "opener": "Findings like this tend to put fraud losses and customer friction on the board agenda at the same time. Which one is getting more pressure right now?",
+      "tier": "Just hit",
+      "score": 55,
+      "first_seen": "2026-12-04",
+      "new": true
+    },
+    {
       "institution": "Chesterfield State Bank (Chesterfield, IL)",
       "regulator": "FDIC",
       "action": "Consent order",
@@ -870,6 +1021,29 @@
       "new": false
     },
     {
+      "institution": "Order Express, Inc.",
+      "regulator": "NYDFS",
+      "action": "Consent order",
+      "date": "2026-08-03",
+      "summary": "NYDFS money transmitters action; tagged automatically from the order.",
+      "category": "Money Transmitters",
+      "url": "https://www.dfs.ny.gov/industry-guidance/enforcement-discipline/ea20260803-order-express-inc",
+      "source": "NYDFS enforcement actions (automated)",
+      "active_order": true,
+      "segment": "Fintech / payments",
+      "themes": [
+        "Cybersecurity"
+      ],
+      "customer": false,
+      "icp": true,
+      "solutions": [],
+      "opener": "",
+      "tier": "Just hit",
+      "score": 50,
+      "first_seen": "2026-12-04",
+      "new": true
+    },
+    {
       "institution": "Covington County Bank (Collins, MS)",
       "regulator": "FDIC",
       "action": "Consent order",
@@ -894,6 +1068,56 @@
       "tier": "Remediating",
       "score": 45,
       "first_seen": "2026-12-03",
+      "new": true
+    },
+    {
+      "institution": "Sigue",
+      "regulator": "NYDFS",
+      "action": "Consent order",
+      "date": "2025-03-20",
+      "summary": "NYDFS banks and trusts action; tagged automatically from the order.",
+      "category": "Banks and Trusts",
+      "url": "https://www.dfs.ny.gov/industry-guidance/enforcement-discipline/ea20250320-sigue",
+      "source": "NYDFS enforcement actions (automated)",
+      "active_order": true,
+      "segment": "Fintech / payments",
+      "themes": [
+        "Unclassified"
+      ],
+      "customer": false,
+      "icp": true,
+      "solutions": [],
+      "opener": "",
+      "tier": "Remediating",
+      "score": 40,
+      "first_seen": "2026-12-04",
+      "new": true
+    },
+    {
+      "institution": "Santander Consumer USA Inc.",
+      "regulator": "NYDFS",
+      "action": "Consent order",
+      "date": "2026-06-03",
+      "summary": "NYDFS banking and financial services action; tagged automatically from the order.",
+      "category": "Banking and Financial Services",
+      "url": "https://www.dfs.ny.gov/industry-guidance/enforcement-discipline/ea20250603-santander",
+      "source": "NYDFS enforcement actions (automated)",
+      "active_order": true,
+      "themes": [
+        "Fraud / consumer"
+      ],
+      "segment": "Community bank",
+      "customer": false,
+      "icp": false,
+      "solutions": [
+        "Payment Fraud",
+        "Account Takeovers",
+        "Device & Behavior"
+      ],
+      "opener": "Findings like this tend to put fraud losses and customer friction on the board agenda at the same time. Which one is getting more pressure right now?",
+      "tier": "Remediating",
+      "score": 25,
+      "first_seen": "2026-12-04",
       "new": true
     },
     {
