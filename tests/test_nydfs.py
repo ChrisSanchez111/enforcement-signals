@@ -53,6 +53,15 @@ class NydfsTests(unittest.TestCase):
         self.assertTrue(scored["icp"])
         self.assertIn("Transaction Monitoring", scored["solutions"])
 
+    def test_tagging_follows_order_pdf(self):
+        page = '<p>Consent order.</p><a href="/system/files/documents/2025/04/ea20250410-block.pdf">Order</a>'
+        order = "The Bank Secrecy Act and anti-money laundering program had gaps in suspicious activity monitoring."
+        seen = []
+        items = [dict(self.by["Block, Inc."])]
+        nydfs.tag(items, {}, lambda u: page, get_pdf=lambda u: seen.append(u) or order)
+        self.assertEqual(seen, ["https://www.dfs.ny.gov/system/files/documents/2025/04/ea20250410-block.pdf"])
+        self.assertEqual(items[0]["themes"], ["BSA/AML"])
+
     def test_browser_fallback(self):
         def blocked(url):
             raise OSError("403")

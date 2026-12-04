@@ -118,23 +118,31 @@ def load_nydfs(fetch, render=None, today: date | None = None) -> tuple[list[dict
     return [], "unavailable this run (" + "; ".join(errors[-3:]) + ")"
 
 
-def tag(items: list[dict], cache: dict, get) -> str:
-    """Read each order's page once (cached by URL) and tag its theme from the text."""
+def tag(items: list[dict], cache: dict, get, get_pdf=None) -> str:
+    """Read each order's page, and the order PDF it links to, once (cached by URL) to tag its theme."""
     import collect  # noqa: PLC0415  (avoids a circular import at module load)
     read = failed = 0
     for it in items:
         url = it["url"]
-        if url not in cache and get and not it.get("terminated"):
+        stale = url in cache and not cache[url].get("pdf_checked")
+        if (url not in cache or stale) and get and not it.get("terminated"):
             try:
-                text = text_of(get(url))
+                page = get(url)
+                text = text_of(page)
+                pdfs = [p for p in collect.pdf_links(page, url) if "/system/files/" in p][:2]
+                for link in pdfs:
+                    try:
+                        text += " " + (get_pdf or collect.pdf_text)(link)
+                    except Exception:
+                        continue
                 themes = [t for t in collect.classify_text(text, collect.MIN_HITS_ORDER) if t != "Safety & soundness"]
-                if re.search(r"cybersecurity|23 NYCRR\s*500|part 500", text, re.I) and not themes:
+                if not themes and re.search(r"cybersecurity|23 NYCRR\s*(part\s*)?500", text, re.I):
                     themes = ["Fraud / consumer"]
-                cache[url] = {"themes": themes or ["Unclassified"]}
+                cache[url] = {"themes": themes or ["Unclassified"], "pdf_checked": True, "pdfs": len(pdfs)}
                 read += 1
             except Exception:
                 failed += 1
         if url in cache:
             it["themes"] = cache[url]["themes"]
-            it["summary"] = f"NYDFS {it['category'].lower()} action; tagged automatically from the order page."
-    return f"read {read} new order pages, {failed} unreadable, {len(cache)} cached"
+            it["summary"] = f"NYDFS {it['category'].lower()} action; tagged automatically from the order."
+    return f"read {read} new orders, {failed} unreadable, {len(cache)} cached"
