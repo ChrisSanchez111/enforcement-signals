@@ -138,7 +138,8 @@ def tag(items: list[dict], cache: dict, get, get_pdf=None) -> str:
                 themes = [t for t in collect.classify_text(text, collect.MIN_HITS_ORDER) if t != "Safety & soundness"]
                 if not themes and re.search(r"cybersecurity|23 NYCRR\s*(part\s*)?500", text, re.I):
                     themes = ["Fraud / consumer"]
-                cache[url] = {"themes": themes or ["Unclassified"], "pdf_checked": True, "pdfs": len(pdfs)}
+                cache[url] = {"themes": themes or ["Unclassified"], "pdf_checked": True, "pdfs": len(pdfs),
+                              "chars": len(text), "head": text[:160]}
                 read += 1
             except Exception:
                 failed += 1
