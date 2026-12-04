@@ -5,6 +5,7 @@ Sources (automated)
 - OCC monthly enforcement releases (src/occ.py).
 - FDIC monthly enforcement lists on orders.fdic.gov, read with a headless browser (src/fdic.py).
 - FinCEN enforcement actions table (src/fincen.py).
+- New York DFS actions against banks, money transmitters and crypto firms (src/nydfs.py).
 Plus data/manual_actions.json: older orders still in force and each sponsor bank's
 fintech partners, which no regulator publishes.
 
@@ -29,6 +30,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import occ  # noqa: E402
 import fdic  # noqa: E402
 import fincen  # noqa: E402
+import nydfs  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 MANUAL = ROOT / "data" / "manual_actions.json"
@@ -486,6 +488,19 @@ def main() -> int:
         except Exception as exc:
             fdic_items, fdic_ended, fdic_status = [], [], f"failed this run ({exc.__class__.__name__}: {exc})"[:200]
         fincen_items, fincen_status = fincen.load_fincen(fetch, render if browser else None)
+        nydfs_items, nydfs_status = nydfs.load_nydfs(fetch, render if browser else None, today)
+        nydfs_items = [dict(a) for a in nydfs_items]
+        nydfs_cache_path = ROOT / "data" / "nydfs_cache.json"
+        nydfs_cache = json.loads(nydfs_cache_path.read_text()) if nydfs_cache_path.exists() else {}
+        def get_page(url: str) -> str:
+            try:
+                return fetch(url)
+            except Exception:
+                if not browser:
+                    raise
+                return render(url)
+        nydfs_tag_status = nydfs.tag(nydfs_items, nydfs_cache, get_page)
+        nydfs_cache_path.write_text(json.dumps(nydfs_cache, indent=2, sort_keys=True) + "\n")
         fdic_items = [dict(a) for a in fdic_items]
         reader = None
         if browser:
@@ -506,6 +521,8 @@ def main() -> int:
                 "FDIC monthly lists": fdic_status,
                 "FDIC order tagging": tag_status,
                 "FinCEN enforcement actions": fincen_status,
+                "NYDFS enforcement actions": nydfs_status,
+                "NYDFS order tagging": nydfs_tag_status,
                 "Curated (sponsor-bank partners, older orders)": f"{len(manual)} actions"}
     cutoff = today - timedelta(days=LOOKBACK_DAYS)
     fed = [i for i in fed if date.fromisoformat(i["date"]) >= cutoff]
@@ -515,7 +532,7 @@ def main() -> int:
     manual = [i for i in manual if live(i)]
     partners = fan_out(manual)
     statuses["Partners of banks under order"] = f"{len(partners)} fintech/crypto targets"
-    items = [i for i in dedupe(manual + partners + occ_items + fdic_items + fincen_items + fed) if live(i)]
+    items = [i for i in dedupe(manual + partners + occ_items + fdic_items + fincen_items + nydfs_items + fed) if live(i)]
     items = sorted((enrich(i, today) for i in items), key=lambda i: (-i["score"], i["date"]))
     mark_new(items, today)
     month = today.strftime("%Y-%m")
