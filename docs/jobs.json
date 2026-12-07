@@ -107,7 +107,7 @@
       "ats": "greenhouse",
       "board": "https://boards-api.greenhouse.io/v1/boards/block/jobs",
       "match": "guessed",
-      "open_roles": 178,
+      "open_roles": 180,
       "fincrime_roles": 11,
       "remediation_roles": 5,
       "level": "remediation",
@@ -193,203 +193,6 @@
         }
       ],
       "source": "tracker"
-    },
-    {
-      "company": "Wise US",
-      "ats": "smartrecruiters",
-      "board": "https://api.smartrecruiters.com/v1/companies/wise/postings",
-      "match": "guessed",
-      "open_roles": 396,
-      "fincrime_roles": 99,
-      "remediation_roles": 3,
-      "level": "remediation",
-      "jobs": [
-        {
-          "title": "Product Compliance Lead - Remediation",
-          "url": "https://jobs.smartrecruiters.com/Wise/744000164029939",
-          "location": "London, gb",
-          "signals": [
-            "consent order",
-            "remediation",
-            "lookback",
-            "regulator-facing"
-          ]
-        },
-        {
-          "title": "Principal Product Manager \u2013\u00a0Financial Crime",
-          "url": "https://jobs.smartrecruiters.com/Wise/744000160875939",
-          "location": "London, gb",
-          "signals": [
-            "remediation",
-            "regulatory findings"
-          ]
-        },
-        {
-          "title": "Senior Product Compliance Manager - FinCrime Risk Assessment ",
-          "url": "https://jobs.smartrecruiters.com/Wise/744000164551195",
-          "location": "London, gb",
-          "signals": [
-            "remediation",
-            "regulator-facing"
-          ]
-        },
-        {
-          "title": "Compliance Lead - Canada",
-          "url": "https://jobs.smartrecruiters.com/Wise/744000164348550",
-          "location": "Ottawa, ca",
-          "signals": [
-            "remediation"
-          ]
-        },
-        {
-          "title": "Global Compliance Monitoring & Testing Manager",
-          "url": "https://jobs.smartrecruiters.com/Wise/744000164571035",
-          "location": "Hyderabad, in",
-          "signals": [
-            "remediation"
-          ]
-        },
-        {
-          "title": "Head of Compliance - Turkey",
-          "url": "https://jobs.smartrecruiters.com/Wise/744000164546309",
-          "location": "Levent, tr",
-          "signals": [
-            "regulator-facing"
-          ]
-        },
-        {
-          "title": "Product Compliance & Risk Lead - KYC",
-          "url": "https://jobs.smartrecruiters.com/Wise/744000164748432",
-          "location": "London, gb",
-          "signals": [
-            "remediation"
-          ]
-        },
-        {
-          "title": "Product Compliance Manager - APAC Wise Platform",
-          "url": "https://jobs.smartrecruiters.com/Wise/744000162654724",
-          "location": "Singapore, sg",
-          "signals": [
-            "remediation"
-          ]
-        },
-        {
-          "title": "Senior Compliance Manager",
-          "url": "https://jobs.smartrecruiters.com/Wise/744000164816164",
-          "location": "Tallinn, ee",
-          "signals": [
-            "regulator-facing"
-          ]
-        },
-        {
-          "title": "Senior Product Analyst - AUP (Fraud Squad)",
-          "url": "https://jobs.smartrecruiters.com/Wise/744000161039918",
-          "location": "Tallinn, ee",
-          "signals": [
-            "remediation"
-          ]
-        }
-      ],
-      "source": "tracker"
-    },
-    {
-      "company": "Wise",
-      "ats": "smartrecruiters",
-      "board": "https://api.smartrecruiters.com/v1/companies/Wise/postings",
-      "match": "pinned",
-      "open_roles": 396,
-      "fincrime_roles": 99,
-      "remediation_roles": 3,
-      "level": "remediation",
-      "jobs": [
-        {
-          "title": "Product Compliance Lead - Remediation",
-          "url": "https://jobs.smartrecruiters.com/Wise/744000164029939",
-          "location": "London, gb",
-          "signals": [
-            "consent order",
-            "remediation",
-            "lookback",
-            "regulator-facing"
-          ]
-        },
-        {
-          "title": "Principal Product Manager \u2013\u00a0Financial Crime",
-          "url": "https://jobs.smartrecruiters.com/Wise/744000160875939",
-          "location": "London, gb",
-          "signals": [
-            "remediation",
-            "regulatory findings"
-          ]
-        },
-        {
-          "title": "Senior Product Compliance Manager - FinCrime Risk Assessment ",
-          "url": "https://jobs.smartrecruiters.com/Wise/744000164551195",
-          "location": "London, gb",
-          "signals": [
-            "remediation",
-            "regulator-facing"
-          ]
-        },
-        {
-          "title": "Compliance Lead - Canada",
-          "url": "https://jobs.smartrecruiters.com/Wise/744000164348550",
-          "location": "Ottawa, ca",
-          "signals": [
-            "remediation"
-          ]
-        },
-        {
-          "title": "Global Compliance Monitoring & Testing Manager",
-          "url": "https://jobs.smartrecruiters.com/Wise/744000164571035",
-          "location": "Hyderabad, in",
-          "signals": [
-            "remediation"
-          ]
-        },
-        {
-          "title": "Head of Compliance - Turkey",
-          "url": "https://jobs.smartrecruiters.com/Wise/744000164546309",
-          "location": "Levent, tr",
-          "signals": [
-            "regulator-facing"
-          ]
-        },
-        {
-          "title": "Product Compliance & Risk Lead - KYC",
-          "url": "https://jobs.smartrecruiters.com/Wise/744000164748432",
-          "location": "London, gb",
-          "signals": [
-            "remediation"
-          ]
-        },
-        {
-          "title": "Product Compliance Manager - APAC Wise Platform",
-          "url": "https://jobs.smartrecruiters.com/Wise/744000162654724",
-          "location": "Singapore, sg",
-          "signals": [
-            "remediation"
-          ]
-        },
-        {
-          "title": "Senior Compliance Manager",
-          "url": "https://jobs.smartrecruiters.com/Wise/744000164816164",
-          "location": "Tallinn, ee",
-          "signals": [
-            "regulator-facing"
-          ]
-        },
-        {
-          "title": "Senior Product Analyst - AUP (Fraud Squad)",
-          "url": "https://jobs.smartrecruiters.com/Wise/744000161039918",
-          "location": "Tallinn, ee",
-          "signals": [
-            "remediation"
-          ]
-        }
-      ],
-      "source": "tracker",
-      "via": "Community Federal Savings Bank (Woodhaven, NY)"
     },
     {
       "company": "Affirm",
@@ -479,6 +282,201 @@
       "via": "Evolve Bank & Trust (West Memphis, AR)"
     },
     {
+      "company": "Wise US",
+      "ats": "smartrecruiters",
+      "board": "https://api.smartrecruiters.com/v1/companies/wise/postings",
+      "match": "guessed",
+      "open_roles": 385,
+      "fincrime_roles": 97,
+      "remediation_roles": 2,
+      "level": "remediation",
+      "jobs": [
+        {
+          "title": "Product Compliance Lead - Remediation",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000164029939",
+          "location": "London, gb",
+          "signals": [
+            "consent order",
+            "remediation",
+            "lookback",
+            "regulator-facing"
+          ]
+        },
+        {
+          "title": "Principal Product Manager \u2013\u00a0Financial Crime",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000160875939",
+          "location": "London, gb",
+          "signals": [
+            "remediation",
+            "regulatory findings"
+          ]
+        },
+        {
+          "title": "Compliance Lead - Canada",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000164348550",
+          "location": "Ottawa, ca",
+          "signals": [
+            "remediation"
+          ]
+        },
+        {
+          "title": "Head of Compliance - Turkey",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000164546309",
+          "location": "Levent, tr",
+          "signals": [
+            "regulator-facing"
+          ]
+        },
+        {
+          "title": "Product Compliance & Risk Lead - KYC",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000164748432",
+          "location": "London, gb",
+          "signals": [
+            "remediation"
+          ]
+        },
+        {
+          "title": "Product Compliance Manager - APAC Wise Platform",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000162654724",
+          "location": "Singapore, sg",
+          "signals": [
+            "remediation"
+          ]
+        },
+        {
+          "title": "Senior Compliance Manager",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000164816164",
+          "location": "Tallinn, ee",
+          "signals": [
+            "regulator-facing"
+          ]
+        },
+        {
+          "title": "Senior Compliance Specialist - AML/Fraud Controls",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000159688349",
+          "location": "Austin, us",
+          "signals": [
+            "remediation"
+          ]
+        },
+        {
+          "title": "Senior Product Analyst - AUP (Fraud Squad)",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000161039918",
+          "location": "Tallinn, ee",
+          "signals": [
+            "remediation"
+          ]
+        },
+        {
+          "title": "Senior Product Compliance & Risk Manager - Financial Crime",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000164552009",
+          "location": "Brussels, be",
+          "signals": [
+            "remediation"
+          ]
+        }
+      ],
+      "source": "tracker"
+    },
+    {
+      "company": "Wise",
+      "ats": "smartrecruiters",
+      "board": "https://api.smartrecruiters.com/v1/companies/Wise/postings",
+      "match": "pinned",
+      "open_roles": 385,
+      "fincrime_roles": 97,
+      "remediation_roles": 2,
+      "level": "remediation",
+      "jobs": [
+        {
+          "title": "Product Compliance Lead - Remediation",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000164029939",
+          "location": "London, gb",
+          "signals": [
+            "consent order",
+            "remediation",
+            "lookback",
+            "regulator-facing"
+          ]
+        },
+        {
+          "title": "Principal Product Manager \u2013\u00a0Financial Crime",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000160875939",
+          "location": "London, gb",
+          "signals": [
+            "remediation",
+            "regulatory findings"
+          ]
+        },
+        {
+          "title": "Compliance Lead - Canada",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000164348550",
+          "location": "Ottawa, ca",
+          "signals": [
+            "remediation"
+          ]
+        },
+        {
+          "title": "Head of Compliance - Turkey",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000164546309",
+          "location": "Levent, tr",
+          "signals": [
+            "regulator-facing"
+          ]
+        },
+        {
+          "title": "Product Compliance & Risk Lead - KYC",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000164748432",
+          "location": "London, gb",
+          "signals": [
+            "remediation"
+          ]
+        },
+        {
+          "title": "Product Compliance Manager - APAC Wise Platform",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000162654724",
+          "location": "Singapore, sg",
+          "signals": [
+            "remediation"
+          ]
+        },
+        {
+          "title": "Senior Compliance Manager",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000164816164",
+          "location": "Tallinn, ee",
+          "signals": [
+            "regulator-facing"
+          ]
+        },
+        {
+          "title": "Senior Compliance Specialist - AML/Fraud Controls",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000159688349",
+          "location": "Austin, us",
+          "signals": [
+            "remediation"
+          ]
+        },
+        {
+          "title": "Senior Product Analyst - AUP (Fraud Squad)",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000161039918",
+          "location": "Tallinn, ee",
+          "signals": [
+            "remediation"
+          ]
+        },
+        {
+          "title": "Senior Product Compliance & Risk Manager - Financial Crime",
+          "url": "https://jobs.smartrecruiters.com/Wise/744000164552009",
+          "location": "Brussels, be",
+          "signals": [
+            "remediation"
+          ]
+        }
+      ],
+      "source": "tracker",
+      "via": "Community Federal Savings Bank (Woodhaven, NY)"
+    },
+    {
       "company": "Paxos Trust Company",
       "ats": "ashby",
       "board": "https://api.ashbyhq.com/posting-api/job-board/paxos",
@@ -564,7 +562,7 @@
       "ats": "greenhouse",
       "board": "https://boards-api.greenhouse.io/v1/boards/mercury/jobs",
       "match": "guessed",
-      "open_roles": 67,
+      "open_roles": 66,
       "fincrime_roles": 3,
       "remediation_roles": 1,
       "level": "remediation",
@@ -599,18 +597,10 @@
       "board": "https://api.ashbyhq.com/posting-api/job-board/ramp",
       "match": "pinned",
       "open_roles": 185,
-      "fincrime_roles": 8,
+      "fincrime_roles": 7,
       "remediation_roles": 0,
       "level": "build-out",
       "jobs": [
-        {
-          "title": "Compliance Strategist",
-          "url": "https://jobs.ashbyhq.com/ramp/8be15a12-b918-4653-a631-834db164a146",
-          "location": "London, UK",
-          "signals": [
-            "remediation"
-          ]
-        },
         {
           "title": "Chief Compliance Officer, Ramp Advisory LLC",
           "url": "https://jobs.ashbyhq.com/ramp/abd1360f-bd9d-4649-ac02-9af2a437ff98",
@@ -716,7 +706,7 @@
       "ats": "ashby",
       "board": "https://api.ashbyhq.com/posting-api/job-board/polymarket",
       "match": "pinned",
-      "open_roles": 29,
+      "open_roles": 28,
       "fincrime_roles": 4,
       "remediation_roles": 0,
       "level": "build-out",
@@ -755,7 +745,7 @@
       "ats": "ashby",
       "board": "https://api.ashbyhq.com/posting-api/job-board/kraken.com",
       "match": "pinned",
-      "open_roles": 46,
+      "open_roles": 47,
       "fincrime_roles": 3,
       "remediation_roles": 0,
       "level": "build-out",
@@ -790,7 +780,7 @@
       "ats": "greenhouse",
       "board": "https://boards-api.greenhouse.io/v1/boards/crossriverbank/jobs",
       "match": "pinned",
-      "open_roles": 37,
+      "open_roles": 38,
       "fincrime_roles": 3,
       "remediation_roles": 0,
       "level": "build-out",
@@ -855,7 +845,7 @@
       "ats": "greenhouse",
       "board": "https://boards-api.greenhouse.io/v1/boards/branch/jobs",
       "match": "guessed",
-      "open_roles": 9,
+      "open_roles": 10,
       "fincrime_roles": 1,
       "remediation_roles": 0,
       "level": "hiring",
@@ -945,7 +935,7 @@
       "ats": "ashby",
       "board": "https://api.ashbyhq.com/posting-api/job-board/circle",
       "match": "guessed",
-      "open_roles": 3,
+      "open_roles": 2,
       "fincrime_roles": 0,
       "remediation_roles": 0,
       "level": "none",
@@ -994,19 +984,6 @@
       "source": "watch"
     },
     {
-      "company": "Synctera",
-      "ats": "ashby",
-      "board": "https://api.ashbyhq.com/posting-api/job-board/synctera",
-      "match": "guessed",
-      "open_roles": 1,
-      "fincrime_roles": 0,
-      "remediation_roles": 0,
-      "level": "none",
-      "jobs": [],
-      "suspect_match": true,
-      "source": "watch"
-    },
-    {
       "company": "Treasury Prime",
       "ats": "greenhouse",
       "board": "https://boards-api.greenhouse.io/v1/boards/treasuryprime/jobs",
@@ -1028,6 +1005,7 @@
     "Sigue",
     "Step",
     "Sutton Bank",
+    "Synctera",
     "Thredd",
     "United Texas Bank"
   ],
