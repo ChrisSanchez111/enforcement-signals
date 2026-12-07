@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-07",
   "month": "2026-12",
   "sources": {
     "Federal Reserve CSV": "ok (https://www.federalreserve.gov/supervisionreg/files/enforcementactions.csv), 334 open institution actions",
-    "OCC monthly releases": "ok, 23 monthly enforcement releases known (0 new pages checked, 0 errors), 16 bank actions",
+    "OCC monthly releases": "ok, 23 monthly enforcement releases known (1 new pages checked, 0 errors), 16 bank actions",
     "FDIC monthly lists": "ok (browser), 12 monthly lists known (0 new, 0 pages checked), 23 bank orders, 31 terminations",
     "FDIC order tagging": "read 0 new orders, 0 unreadable, 23 cached",
     "FinCEN enforcement actions": "ok via browser, 56 bank and money-services actions",
-    "NYDFS enforcement actions": "ok via fetch, 94 bank, money-transmitter and crypto actions (90 not yet satisfied)",
-    "NYDFS order tagging": "read 89 new orders, 0 unreadable, 89 cached",
+    "NYDFS enforcement actions": "ok via fetch, 95 bank, money-transmitter and crypto actions (91 not yet satisfied)",
+    "NYDFS order tagging": "read 1 new orders, 0 unreadable, 90 cached",
     "Curated (sponsor-bank partners, older orders)": "10 actions",
     "Fed order tagging": "read 0 new orders, 2 unreadable, 3 cached",
     "Orders lifted (FDIC terminations)": "4 removed",
@@ -1143,6 +1143,29 @@
       "new": true
     },
     {
+      "institution": "Duvera Billing Services, LLC, d/b/a EasyPay Finance",
+      "regulator": "NYDFS",
+      "action": "Consent order",
+      "date": "2026-12-04",
+      "summary": "NYDFS banking and financial services action; tagged automatically from the order.",
+      "category": "Banking and Financial Services",
+      "url": "https://www.dfs.ny.gov/industry-guidance/enforcement-discipline/ea20261204-consent-order-Duvera-Billing-EasyPay",
+      "source": "NYDFS enforcement actions (automated)",
+      "active_order": true,
+      "themes": [
+        "Unclassified"
+      ],
+      "segment": "Community bank",
+      "customer": false,
+      "icp": false,
+      "solutions": [],
+      "opener": "",
+      "tier": "Just hit",
+      "score": 25,
+      "first_seen": "2026-12-07",
+      "new": true
+    },
+    {
       "institution": "Bank of Ontario (Ontario, WI)",
       "regulator": "FDIC",
       "action": "Consent order",
@@ -1226,7 +1249,7 @@
       "tier": "Just hit",
       "score": 20,
       "first_seen": "2026-11-30",
-      "new": true
+      "new": false
     },
     {
       "institution": "TS Banking Group, Inc., Treynor, Iowa and TS Contrarian Bancshares, Inc., Treynor, Iowa",

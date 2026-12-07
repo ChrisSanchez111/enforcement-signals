@@ -2,17 +2,17 @@
   "affirm": {
     "ats": "greenhouse",
     "slug": "affirm",
-    "checked": "2026-12-04"
+    "checked": "2026-12-07"
   },
   "block": {
     "ats": "greenhouse",
     "slug": "block",
-    "checked": "2026-12-04"
+    "checked": "2026-12-07"
   },
   "branch": {
     "ats": "greenhouse",
     "slug": "branch",
-    "checked": "2026-12-04"
+    "checked": "2026-12-07"
   },
   "cash app": {
     "ats": null,
@@ -22,12 +22,12 @@
   "circle": {
     "ats": "ashby",
     "slug": "circle",
-    "checked": "2026-12-04"
+    "checked": "2026-12-07"
   },
   "column": {
     "ats": "ashby",
     "slug": "column",
-    "checked": "2026-12-04"
+    "checked": "2026-12-07"
   },
   "community federal savings bank": {
     "ats": null,
@@ -37,17 +37,17 @@
   "crypto.com": {
     "ats": "lever",
     "slug": "crypto",
-    "checked": "2026-12-04"
+    "checked": "2026-12-07"
   },
   "earnin": {
     "ats": "greenhouse",
     "slug": "earnin",
-    "checked": "2026-12-04"
+    "checked": "2026-12-07"
   },
   "evolve bank & trust": {
     "ats": "greenhouse",
     "slug": "evolve",
-    "checked": "2026-12-04"
+    "checked": "2026-12-07"
   },
   "gemini trust company": {
     "ats": "greenhouse",
@@ -62,7 +62,7 @@
   "lead bank": {
     "ats": "ashby",
     "slug": "leadbank",
-    "checked": "2026-12-04"
+    "checked": "2026-12-07"
   },
   "melio": {
     "ats": null,
@@ -72,12 +72,12 @@
   "mercury": {
     "ats": "greenhouse",
     "slug": "mercury",
-    "checked": "2026-12-04"
+    "checked": "2026-12-07"
   },
   "order express": {
     "ats": "smartrecruiters",
     "slug": "order",
-    "checked": "2026-12-04"
+    "checked": "2026-12-07"
   },
   "paxful, inc. and paxful usa": {
     "ats": null,
@@ -87,17 +87,17 @@
   "paxos trust company": {
     "ats": "ashby",
     "slug": "paxos",
-    "checked": "2026-12-04"
+    "checked": "2026-12-07"
   },
   "piermont bank": {
     "ats": "greenhouse",
     "slug": "piermontbank",
-    "checked": "2026-12-04"
+    "checked": "2026-12-07"
   },
   "plaid": {
     "ats": "ashby",
     "slug": "plaid",
-    "checked": "2026-12-04"
+    "checked": "2026-12-07"
   },
   "polymarket": {
     "ats": "ashby",
@@ -107,7 +107,7 @@
   "regent bank": {
     "ats": "ashby",
     "slug": "regent",
-    "checked": "2026-12-04"
+    "checked": "2026-12-07"
   },
   "sigue": {
     "ats": null,
@@ -117,7 +117,7 @@
   "stellar development foundation": {
     "ats": "ashby",
     "slug": "stellar",
-    "checked": "2026-12-04"
+    "checked": "2026-12-07"
   },
   "step": {
     "ats": null,
@@ -132,7 +132,7 @@
   "synctera": {
     "ats": "ashby",
     "slug": "synctera",
-    "checked": "2026-12-04"
+    "checked": "2026-12-07"
   },
   "thredd": {
     "ats": null,
@@ -142,12 +142,12 @@
   "treasury prime": {
     "ats": "greenhouse",
     "slug": "treasuryprime",
-    "checked": "2026-12-04"
+    "checked": "2026-12-07"
   },
   "unit": {
     "ats": "ashby",
     "slug": "unit",
-    "checked": "2026-12-04"
+    "checked": "2026-12-07"
   },
   "united texas bank": {
     "ats": null,
@@ -157,6 +157,6 @@
   "wise us": {
     "ats": "smartrecruiters",
     "slug": "wise",
-    "checked": "2026-12-04"
+    "checked": "2026-12-07"
   }
 }
