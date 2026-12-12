@@ -24,16 +24,30 @@ The strongest leads are where signals overlap: for example, a fintech whose spon
 | Time (ET) | What happens | Where |
 |---|---|---|
 | Sun ~7:41 PM (backup ~12:41 AM Mon) | Pull Fed, OCC, FDIC, FinCEN and NYDFS enforcement actions, merge curated sponsor-bank partners and older orders still in force, classify and score them. Then scan job boards for remediation hiring. Commit the results. | GitHub Action (`.github/workflows/weekly.yml`) |
-| 7:52 AM | Read the fresh data, search Clay for champion moves, check each new employer for enforcement, scan the week's news, pick a product to study, and send **one** email. | Claude scheduled task |
+| 7:52 AM | Read the fresh data, search Clay for champion moves and their recent LinkedIn activity, check each new employer for enforcement, scan the week's news, pick a product to study, draft up to 3 practice LinkedIn DMs, and send **one** email. | Claude scheduled task |
 
 ### What the weekly email contains, in order
 
 1. **Top matches:** companies where two signals meet (a champion move, an open enforcement action on the company or its sponsor bank, or remediation hiring).
 2. **Champion moves:** new moves in full (name, new role and employer, the Sardine customer they came from, confirmed or unverified, any enforcement flag, LinkedIn). Everyone already reported collapses into one "Still tracking" line.
-3. **5 articles to watch:** ranked by how directly each one opens a buying window, each with one line on why it matters.
-4. **Study this** (a matching Sardine product page, with what to learn from it) or **Monday Catch** (the week's must-know story when no product fits).
-5. **Hiring signals:** up to 5 companies flagged "remediation" or "build-out."
-6. **Everything else:** counts plus links to the dashboard and full lists.
+3. **LinkedIn DMs to practice:** up to 3 drafts built from the week's signals (see below). Practice only: nothing is sent.
+4. **5 articles to watch:** ranked by how directly each one opens a buying window, each with one line on why it matters.
+5. **Study this** (a matching Sardine product page, with what to learn from it) or **Monday Catch** (the week's must-know story when no product fits).
+6. **Hiring signals:** up to 5 companies flagged "remediation" or "build-out."
+7. **Practice with Flint:** links to rehearse a LinkedIn DM, or the warm call that follows once a prospect replies.
+8. **Everything else:** counts plus links to the dashboard and full lists.
+
+### How a signal becomes outreach
+
+The signal decides who to reach out to and when. It's never the first line: nobody answers a message that opens with their consent order. Each practice DM follows the same method:
+
+- **One line first:** why this person, why this company, why now. If it can't be written from real data, the target is skipped.
+- **Open on their world:** a recent post of theirs or a specific piece of company news, not the enforcement action.
+- **Short and honest:** under 60 words, no pitch, no stats, ending on one question they'd want to answer.
+- **No meeting ask in the first message.** The call comes after a real back-and-forth, so it starts warm.
+- **Follow up a week later at the earliest, with something new. Two follow-ups, then stop.** Around conferences and the holidays, wait until people are back.
+
+The dashboard's suggested lines are discovery questions for that later conversation, not DM openers.
 
 **Repeats:** before searching, the task reads earlier "Weekly signals" emails in Gmail and collects everyone already reported. A person gets full detail again only if they change jobs again or a new enforcement flag appears. Nothing new has to be stored for this.
 
@@ -43,7 +57,7 @@ The strongest leads are where signals overlap: for example, a fintech whose spon
 
 - **Public (this repo):** enforcement records, sponsor-bank partner links with sources, scoring, company names on job boards, the list of publicly named Sardine customers, and the champion-search settings (`data/champion_watch.json`).
 - **Private (the weekly email only):** the names of people in champion moves. **No individual's name is stored in this repo.**
-- **No outreach.** The tool finds and ranks accounts. It doesn't write or send messages to prospects.
+- **No outreach is sent.** The tool finds and ranks accounts. The practice DM drafts live only in the private weekly email and are never sent.
 
 ## Signals 1–2: enforcement actions and sponsor-bank fan-out
 
@@ -60,7 +74,7 @@ The strongest leads are where signals overlap: for example, a fintech whose spon
 
 ### How it scores, and why
 
-Each target gets a 0–100 score by adding up five parts. The point is ranking: who to call first, and why now.
+Each target gets a 0–100 score by adding up five parts. The point is ranking: who to reach out to first, and why now.
 
 | Part | Points | Why |
 |---|---|---|
@@ -72,7 +86,7 @@ Each target gets a 0–100 score by adding up five parts. The point is ranking: 
 
 Two adjustments: partner links reported only in older or third-party sources lose 15 points ("confirm before outreach"), and existing Sardine customers are scored 0 and listed as references.
 
-**Fintech partners** of a bank under an order inherit the bank's themes, plus "Third-party/fintech." They lead with transaction monitoring and KYB (what their bank will ask for) and with device-and-behavior and payment-fraud tools, because tighter controls usually mean more good customers declined. Each fintech gets two openers: one on compliance pressure, one on approval rates. **Sponsor banks** lead with sanctions screening, where AI automation has the clearest public proof.
+**Fintech partners** of a bank under an order inherit the bank's themes, plus "Third-party/fintech." They lead with transaction monitoring and KYB (what their bank will ask for) and with device-and-behavior and payment-fraud tools, because tighter controls usually mean more good customers declined. Each fintech gets two discovery questions: one on compliance pressure, one on approval rates. **Sponsor banks** lead with sanctions screening, where AI automation has the clearest public proof.
 
 ## Signal 3: champion moves
 

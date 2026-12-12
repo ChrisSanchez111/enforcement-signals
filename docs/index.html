@@ -69,6 +69,7 @@ function render(){
   <div class="meta">${a.via?`Runs on ${esc(a.via)}, under ${esc(a.regulator)} order (${esc(a.date)})`:`${esc(a.regulator)} · ${esc(a.action)} · ${esc(a.date)}`}</div>
   <div class="tags">${a.themes.map(t=>`<span class="tag">${esc(t)}</span>`).join("")}${a.solutions.slice(0,4).map(s=>`<span class="tag t">${esc(s)}</span>`).join("")}</div>
   ${a.summary?`<p class="sum">${esc(a.summary)}</p>`:""}
+  ${(a.opener||a.alt_opener)?`<div style="font-size:12px;color:var(--mute);margin-top:10px;text-transform:uppercase;letter-spacing:.04em">Discovery question (for the conversation, not the first DM)</div>`:""}
   ${a.opener?`<div class="op">${esc(a.opener)}</div>`:""}
   ${a.alt_opener?`<div class="op" style="border-color:var(--teal);margin-top:6px">${esc(a.alt_opener)}</div>`:""}
  </div></article>`).join(""):'<p class="meta">Nothing in this view yet.</p>';
