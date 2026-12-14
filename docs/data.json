@@ -3,7 +3,7 @@
   "month": "2026-12",
   "sources": {
     "Federal Reserve CSV": "ok (https://www.federalreserve.gov/supervisionreg/files/enforcementactions.csv), 334 open institution actions",
-    "OCC monthly releases": "ok, 23 monthly enforcement releases known (2 new pages checked, 1 errors), 16 bank actions",
+    "OCC monthly releases": "ok, 23 monthly enforcement releases known (0 new pages checked, 0 errors), 16 bank actions",
     "FDIC monthly lists": "ok (browser), 12 monthly lists known (0 new, 0 pages checked), 23 bank orders, 31 terminations",
     "FDIC order tagging": "read 0 new orders, 0 unreadable, 23 cached",
     "FinCEN enforcement actions": "ok via browser, 56 bank and money-services actions",
