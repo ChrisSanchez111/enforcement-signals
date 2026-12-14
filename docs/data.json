@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-14",
   "month": "2026-12",
   "sources": {
     "Federal Reserve CSV": "ok (https://www.federalreserve.gov/supervisionreg/files/enforcementactions.csv), 334 open institution actions",
-    "OCC monthly releases": "ok, 23 monthly enforcement releases known (0 new pages checked, 0 errors), 16 bank actions",
+    "OCC monthly releases": "ok, 23 monthly enforcement releases known (2 new pages checked, 1 errors), 16 bank actions",
     "FDIC monthly lists": "ok (browser), 12 monthly lists known (0 new, 0 pages checked), 23 bank orders, 31 terminations",
     "FDIC order tagging": "read 0 new orders, 0 unreadable, 23 cached",
     "FinCEN enforcement actions": "ok via browser, 56 bank and money-services actions",
@@ -41,48 +41,6 @@
       "tier": "Just hit",
       "score": 95,
       "first_seen": "2026-12-03",
-      "new": true
-    },
-    {
-      "institution": "United Texas Bank, N.A. (Dallas, TX)",
-      "regulator": "OCC",
-      "action": "Cease and desist order",
-      "date": "2026-06-12",
-      "segment": "Sponsor bank",
-      "summary": "BSA/AML compliance program deficiencies; order entered as a condition of converting to a national charter, carrying forward the corrective actions from a 2024 Federal Reserve order. A crypto-focused bank that reports more than $120B a year in crypto transaction volume. Released July 16, 2026. Hiring signal (checked by hand Nov 20, 2026): two financial-crime hires since Aug 2025, an AML/BSA compliance analyst and a senior OFAC and fraud controls role; no compliance roles open on its careers page now.",
-      "themes": [
-        "BSA/AML",
-        "Third-party / fintech"
-      ],
-      "url": "https://www.occ.gov/static/enforcement-actions/eaAA-ENF-2026-29.pdf",
-      "partners": [
-        {
-          "name": "Circle (USDC)",
-          "segment": "Crypto",
-          "note": "Reported in 2024 as a past United Texas Bank relationship; confirm it is current before outreach.",
-          "source": "https://www.theblock.co/post/314770/united-texas-bank-faces-cease-and-desist-order-from-federal-reserve-crypto-customers-and-risk-management"
-        },
-        {
-          "name": "Stellar Development Foundation",
-          "segment": "Crypto",
-          "note": "Reported in 2024 as a past United Texas Bank relationship; confirm it is current before outreach.",
-          "source": "https://www.theblock.co/post/314770/united-texas-bank-faces-cease-and-desist-order-from-federal-reserve-crypto-customers-and-risk-management"
-        }
-      ],
-      "hiring_checked": "2026-11-20",
-      "source": "Curated",
-      "customer": false,
-      "icp": true,
-      "solutions": [
-        "Sanctions Screening",
-        "Sponsor Banking",
-        "Transaction Monitoring",
-        "Agentic AML Ops"
-      ],
-      "opener": "Orders like this usually come with an end-to-end program review on a deadline. How are you handling first-pass alert review while that's underway?",
-      "tier": "Just hit",
-      "score": 85,
-      "first_seen": "2026-11-20",
       "new": false
     },
     {
@@ -115,7 +73,7 @@
       "tier": "Just hit",
       "score": 85,
       "first_seen": "2026-12-04",
-      "new": true
+      "new": false
     },
     {
       "institution": "Cash App (Block)",
@@ -312,7 +270,7 @@
       "tier": "Remediating",
       "score": 80,
       "first_seen": "2026-12-04",
-      "new": true
+      "new": false
     },
     {
       "institution": "Wise US Inc.",
@@ -340,7 +298,7 @@
       "tier": "Remediating",
       "score": 80,
       "first_seen": "2026-12-04",
-      "new": true
+      "new": false
     },
     {
       "institution": "Paxos Trust Company, LLC",
@@ -368,33 +326,7 @@
       "tier": "Remediating",
       "score": 80,
       "first_seen": "2026-12-04",
-      "new": true
-    },
-    {
-      "institution": "Paxful, Inc. and Paxful USA, Inc.",
-      "regulator": "FinCEN",
-      "action": "Consent order (civil money penalty)",
-      "date": "2025-12-09",
-      "summary": "FinCEN Bank Secrecy Act enforcement action, matter 2025-02.",
-      "themes": [
-        "BSA/AML"
-      ],
-      "url": "https://www.fincen.gov/system/files/2025-12/PaxfulConsentOrder.pdf",
-      "source": "FinCEN enforcement actions (automated)",
-      "segment": "Crypto",
-      "customer": false,
-      "icp": true,
-      "solutions": [
-        "Transaction Monitoring",
-        "Agentic AML Ops",
-        "Customer Risk Rating",
-        "Case Management"
-      ],
-      "opener": "Orders like this usually come with an end-to-end program review on a deadline. How are you handling first-pass alert review while that's underway?",
-      "tier": "Remediating",
-      "score": 80,
-      "first_seen": "2026-12-03",
-      "new": true
+      "new": false
     },
     {
       "institution": "Wise",
@@ -640,65 +572,43 @@
       "new": false
     },
     {
-      "institution": "Circle (USDC)",
+      "institution": "United Texas Bank, N.A. (Dallas, TX)",
       "regulator": "OCC",
-      "action": "Partner of United Texas Bank, N.A. (Dallas, TX) (Cease and desist order)",
+      "action": "Cease and desist order",
       "date": "2026-06-12",
-      "summary": "Runs on United Texas Bank, N.A. (Dallas, TX), which is under this order. Reported in 2024 as a past United Texas Bank relationship; confirm it is current before outreach.",
+      "segment": "Sponsor bank",
+      "summary": "BSA/AML compliance program deficiencies; order entered as a condition of converting to a national charter, carrying forward the corrective actions from a 2024 Federal Reserve order. A crypto-focused bank that reports more than $120B a year in crypto transaction volume. Released July 16, 2026. Hiring signal (checked by hand Nov 20, 2026): two financial-crime hires since Aug 2025, an AML/BSA compliance analyst and a senior OFAC and fraud controls role; no compliance roles open on its careers page now.",
       "themes": [
         "BSA/AML",
         "Third-party / fintech"
       ],
-      "segment": "Crypto",
-      "tier": "Partner of a bank under order",
-      "via": "United Texas Bank, N.A. (Dallas, TX)",
-      "url": "https://www.theblock.co/post/314770/united-texas-bank-faces-cease-and-desist-order-from-federal-reserve-crypto-customers-and-risk-management",
-      "opener": "United Texas Bank, N.A. is under a OCC cease and desist order. Sponsor banks under orders push their partners for stronger monitoring and KYC evidence. Is Circle (USDC) getting more compliance questions from United Texas Bank, N.A. yet?",
-      "alt_opener": "When a sponsor bank tightens up, fintechs often answer by declining more good customers at onboarding. How is Circle (USDC) keeping approval rates up while United Texas Bank, N.A. asks for more evidence?",
-      "active_order": false,
-      "verify": true,
-      "source": "Partner of curated action",
+      "url": "https://www.occ.gov/static/enforcement-actions/eaAA-ENF-2026-29.pdf",
+      "partners": [
+        {
+          "name": "Circle (USDC)",
+          "segment": "Crypto",
+          "note": "Reported in 2024 as a past United Texas Bank relationship; confirm it is current before outreach.",
+          "source": "https://www.theblock.co/post/314770/united-texas-bank-faces-cease-and-desist-order-from-federal-reserve-crypto-customers-and-risk-management"
+        },
+        {
+          "name": "Stellar Development Foundation",
+          "segment": "Crypto",
+          "note": "Reported in 2024 as a past United Texas Bank relationship; confirm it is current before outreach.",
+          "source": "https://www.theblock.co/post/314770/united-texas-bank-faces-cease-and-desist-order-from-federal-reserve-crypto-customers-and-risk-management"
+        }
+      ],
+      "hiring_checked": "2026-11-20",
+      "source": "Curated",
       "customer": false,
       "icp": true,
       "solutions": [
+        "Sanctions Screening",
+        "Sponsor Banking",
         "Transaction Monitoring",
-        "Global KYB",
-        "Device & Behavior",
-        "Payment Fraud",
-        "Global KYC"
+        "Agentic AML Ops"
       ],
-      "score": 75,
-      "first_seen": "2026-11-20",
-      "new": false
-    },
-    {
-      "institution": "Stellar Development Foundation",
-      "regulator": "OCC",
-      "action": "Partner of United Texas Bank, N.A. (Dallas, TX) (Cease and desist order)",
-      "date": "2026-06-12",
-      "summary": "Runs on United Texas Bank, N.A. (Dallas, TX), which is under this order. Reported in 2024 as a past United Texas Bank relationship; confirm it is current before outreach.",
-      "themes": [
-        "BSA/AML",
-        "Third-party / fintech"
-      ],
-      "segment": "Crypto",
-      "tier": "Partner of a bank under order",
-      "via": "United Texas Bank, N.A. (Dallas, TX)",
-      "url": "https://www.theblock.co/post/314770/united-texas-bank-faces-cease-and-desist-order-from-federal-reserve-crypto-customers-and-risk-management",
-      "opener": "United Texas Bank, N.A. is under a OCC cease and desist order. Sponsor banks under orders push their partners for stronger monitoring and KYC evidence. Is Stellar Development Foundation getting more compliance questions from United Texas Bank, N.A. yet?",
-      "alt_opener": "When a sponsor bank tightens up, fintechs often answer by declining more good customers at onboarding. How is Stellar Development Foundation keeping approval rates up while United Texas Bank, N.A. asks for more evidence?",
-      "active_order": false,
-      "verify": true,
-      "source": "Partner of curated action",
-      "customer": false,
-      "icp": true,
-      "solutions": [
-        "Transaction Monitoring",
-        "Global KYB",
-        "Device & Behavior",
-        "Payment Fraud",
-        "Global KYC"
-      ],
+      "opener": "Orders like this usually come with an end-to-end program review on a deadline. How are you handling first-pass alert review while that's underway?",
+      "tier": "Remediating",
       "score": 75,
       "first_seen": "2026-11-20",
       "new": false
@@ -754,6 +664,70 @@
       "opener": "Evolve Bank & Trust is under a Federal Reserve cease and desist order. Sponsor banks under orders push their partners for stronger monitoring and KYC evidence. Is Step getting more compliance questions from Evolve Bank & Trust yet?",
       "alt_opener": "When a sponsor bank tightens up, fintechs often answer by declining more good customers at onboarding. How is Step keeping approval rates up while Evolve Bank & Trust asks for more evidence?",
       "active_order": true,
+      "verify": true,
+      "source": "Partner of curated action",
+      "customer": false,
+      "icp": true,
+      "solutions": [
+        "Transaction Monitoring",
+        "Global KYB",
+        "Device & Behavior",
+        "Payment Fraud",
+        "Global KYC"
+      ],
+      "score": 65,
+      "first_seen": "2026-11-20",
+      "new": false
+    },
+    {
+      "institution": "Circle (USDC)",
+      "regulator": "OCC",
+      "action": "Partner of United Texas Bank, N.A. (Dallas, TX) (Cease and desist order)",
+      "date": "2026-06-12",
+      "summary": "Runs on United Texas Bank, N.A. (Dallas, TX), which is under this order. Reported in 2024 as a past United Texas Bank relationship; confirm it is current before outreach.",
+      "themes": [
+        "BSA/AML",
+        "Third-party / fintech"
+      ],
+      "segment": "Crypto",
+      "tier": "Partner of a bank under order",
+      "via": "United Texas Bank, N.A. (Dallas, TX)",
+      "url": "https://www.theblock.co/post/314770/united-texas-bank-faces-cease-and-desist-order-from-federal-reserve-crypto-customers-and-risk-management",
+      "opener": "United Texas Bank, N.A. is under a OCC cease and desist order. Sponsor banks under orders push their partners for stronger monitoring and KYC evidence. Is Circle (USDC) getting more compliance questions from United Texas Bank, N.A. yet?",
+      "alt_opener": "When a sponsor bank tightens up, fintechs often answer by declining more good customers at onboarding. How is Circle (USDC) keeping approval rates up while United Texas Bank, N.A. asks for more evidence?",
+      "active_order": false,
+      "verify": true,
+      "source": "Partner of curated action",
+      "customer": false,
+      "icp": true,
+      "solutions": [
+        "Transaction Monitoring",
+        "Global KYB",
+        "Device & Behavior",
+        "Payment Fraud",
+        "Global KYC"
+      ],
+      "score": 65,
+      "first_seen": "2026-11-20",
+      "new": false
+    },
+    {
+      "institution": "Stellar Development Foundation",
+      "regulator": "OCC",
+      "action": "Partner of United Texas Bank, N.A. (Dallas, TX) (Cease and desist order)",
+      "date": "2026-06-12",
+      "summary": "Runs on United Texas Bank, N.A. (Dallas, TX), which is under this order. Reported in 2024 as a past United Texas Bank relationship; confirm it is current before outreach.",
+      "themes": [
+        "BSA/AML",
+        "Third-party / fintech"
+      ],
+      "segment": "Crypto",
+      "tier": "Partner of a bank under order",
+      "via": "United Texas Bank, N.A. (Dallas, TX)",
+      "url": "https://www.theblock.co/post/314770/united-texas-bank-faces-cease-and-desist-order-from-federal-reserve-crypto-customers-and-risk-management",
+      "opener": "United Texas Bank, N.A. is under a OCC cease and desist order. Sponsor banks under orders push their partners for stronger monitoring and KYC evidence. Is Stellar Development Foundation getting more compliance questions from United Texas Bank, N.A. yet?",
+      "alt_opener": "When a sponsor bank tightens up, fintechs often answer by declining more good customers at onboarding. How is Stellar Development Foundation keeping approval rates up while United Texas Bank, N.A. asks for more evidence?",
+      "active_order": false,
       "verify": true,
       "source": "Partner of curated action",
       "customer": false,
@@ -833,33 +807,6 @@
       "new": false
     },
     {
-      "institution": "CBW Bank (Weir, KS)",
-      "regulator": "FDIC",
-      "action": "Civil money penalty",
-      "date": "2026-09-09",
-      "summary": "Tagged automatically from the FDIC order text.",
-      "docket": "FDIC-22-0171k",
-      "url": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001Xc7y8YAB?operationContext=S1",
-      "source": "FDIC orders site (automated)",
-      "themes": [
-        "BSA/AML"
-      ],
-      "segment": "Community bank",
-      "customer": false,
-      "icp": false,
-      "solutions": [
-        "Transaction Monitoring",
-        "Agentic AML Ops",
-        "Customer Risk Rating",
-        "Case Management"
-      ],
-      "opener": "Orders like this usually come with an end-to-end program review on a deadline. How are you handling first-pass alert review while that's underway?",
-      "tier": "Just hit",
-      "score": 60,
-      "first_seen": "2026-12-03",
-      "new": true
-    },
-    {
       "institution": "Bank of America, N.A. (Charlotte, NC)",
       "regulator": "OCC",
       "action": "Civil money penalty ($750M)",
@@ -911,7 +858,7 @@
       "tier": "Just hit",
       "score": 55,
       "first_seen": "2026-12-04",
-      "new": true
+      "new": false
     },
     {
       "institution": "Chesterfield State Bank (Chesterfield, IL)",
@@ -938,7 +885,7 @@
       "tier": "Just hit",
       "score": 55,
       "first_seen": "2026-12-03",
-      "new": true
+      "new": false
     },
     {
       "institution": "American Express Company, New York, New York; American Express Travel Related Services Company, Inc., New York, New York",
@@ -1041,7 +988,34 @@
       "tier": "Just hit",
       "score": 50,
       "first_seen": "2026-12-04",
-      "new": true
+      "new": false
+    },
+    {
+      "institution": "CBW Bank (Weir, KS)",
+      "regulator": "FDIC",
+      "action": "Civil money penalty",
+      "date": "2026-09-09",
+      "summary": "Tagged automatically from the FDIC order text.",
+      "docket": "FDIC-22-0171k",
+      "url": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001Xc7y8YAB?operationContext=S1",
+      "source": "FDIC orders site (automated)",
+      "themes": [
+        "BSA/AML"
+      ],
+      "segment": "Community bank",
+      "customer": false,
+      "icp": false,
+      "solutions": [
+        "Transaction Monitoring",
+        "Agentic AML Ops",
+        "Customer Risk Rating",
+        "Case Management"
+      ],
+      "opener": "Orders like this usually come with an end-to-end program review on a deadline. How are you handling first-pass alert review while that's underway?",
+      "tier": "Just hit",
+      "score": 50,
+      "first_seen": "2026-12-03",
+      "new": false
     },
     {
       "institution": "Covington County Bank (Collins, MS)",
@@ -1068,7 +1042,7 @@
       "tier": "Remediating",
       "score": 45,
       "first_seen": "2026-12-03",
-      "new": true
+      "new": false
     },
     {
       "institution": "Sigue",
@@ -1091,7 +1065,7 @@
       "tier": "Remediating",
       "score": 40,
       "first_seen": "2026-12-04",
-      "new": true
+      "new": false
     },
     {
       "institution": "Santander Consumer USA Inc.",
@@ -1118,7 +1092,7 @@
       "tier": "Remediating",
       "score": 25,
       "first_seen": "2026-12-04",
-      "new": true
+      "new": false
     },
     {
       "institution": "Medallion Bank (Salt Lake City, UT)",
@@ -1140,7 +1114,7 @@
       "tier": "Just hit",
       "score": 25,
       "first_seen": "2026-12-03",
-      "new": true
+      "new": false
     },
     {
       "institution": "Duvera Billing Services, LLC, d/b/a EasyPay Finance",
@@ -1163,7 +1137,7 @@
       "tier": "Just hit",
       "score": 25,
       "first_seen": "2026-12-07",
-      "new": true
+      "new": false
     },
     {
       "institution": "Bank of Ontario (Ontario, WI)",
@@ -1185,7 +1159,7 @@
       "tier": "Just hit",
       "score": 20,
       "first_seen": "2026-12-03",
-      "new": true
+      "new": false
     },
     {
       "institution": "First Guaranty Bank (Hammond, LA)",
@@ -1207,7 +1181,7 @@
       "tier": "Just hit",
       "score": 20,
       "first_seen": "2026-12-03",
-      "new": true
+      "new": false
     },
     {
       "institution": "Ontario Bancorporation, Inc., Ontario, Wisconsin",
@@ -1292,7 +1266,7 @@
       "tier": "Remediating",
       "score": 10,
       "first_seen": "2026-12-03",
-      "new": true
+      "new": false
     },
     {
       "institution": "Union County Savings Bank (Elizabeth, NJ)",
@@ -1314,7 +1288,7 @@
       "tier": "Remediating",
       "score": 10,
       "first_seen": "2026-12-03",
-      "new": true
+      "new": false
     },
     {
       "institution": "Farmers and Mechanics Federal Savings Bank (Bloomfield, IN)",
@@ -1336,29 +1310,7 @@
       "tier": "Remediating",
       "score": 10,
       "first_seen": "2026-12-03",
-      "new": true
-    },
-    {
-      "institution": "Oriental Bank (San Juan, PR)",
-      "regulator": "FDIC",
-      "action": "Civil money penalty",
-      "date": "2026-06-12",
-      "summary": "Tagged automatically from the FDIC order text.",
-      "docket": "FDIC-26-0026k",
-      "url": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001MJ46FYAT?operationContext=S1",
-      "source": "FDIC orders site (automated)",
-      "themes": [
-        "Unclassified"
-      ],
-      "segment": "Community bank",
-      "customer": false,
-      "icp": false,
-      "solutions": [],
-      "opener": "",
-      "tier": "Just hit",
-      "score": 10,
-      "first_seen": "2026-12-03",
-      "new": true
+      "new": false
     },
     {
       "institution": "SouthPoint Bancshares, Inc., Birmingham, Alabama",
@@ -1401,7 +1353,7 @@
       "tier": "Just hit",
       "score": 10,
       "first_seen": "2026-12-03",
-      "new": true
+      "new": false
     },
     {
       "institution": "The Federal Savings Bank (Chicago, Illinois)",
@@ -1477,7 +1429,7 @@
       "tier": "Remediating",
       "score": 0,
       "first_seen": "2026-12-03",
-      "new": true
+      "new": false
     },
     {
       "institution": "Bank of Odessa (Odessa, MO)",
@@ -1499,7 +1451,7 @@
       "tier": "Remediating",
       "score": 0,
       "first_seen": "2026-12-03",
-      "new": true
+      "new": false
     },
     {
       "institution": "Alliance Community Bank (Petersburg, IL)",
@@ -1521,7 +1473,7 @@
       "tier": "Remediating",
       "score": 0,
       "first_seen": "2026-12-03",
-      "new": true
+      "new": false
     },
     {
       "institution": "Planters Bank & Trust Company (Indianola, MS)",
@@ -1543,7 +1495,29 @@
       "tier": "Remediating",
       "score": 0,
       "first_seen": "2026-12-03",
-      "new": true
+      "new": false
+    },
+    {
+      "institution": "Oriental Bank (San Juan, PR)",
+      "regulator": "FDIC",
+      "action": "Civil money penalty",
+      "date": "2026-06-12",
+      "summary": "Tagged automatically from the FDIC order text.",
+      "docket": "FDIC-26-0026k",
+      "url": "https://orders.fdic.gov/sfc/servlet.shepherd/document/download/069SJ00001MJ46FYAT?operationContext=S1",
+      "source": "FDIC orders site (automated)",
+      "themes": [
+        "Unclassified"
+      ],
+      "segment": "Community bank",
+      "customer": false,
+      "icp": false,
+      "solutions": [],
+      "opener": "",
+      "tier": "Remediating",
+      "score": 0,
+      "first_seen": "2026-12-03",
+      "new": false
     }
   ]
 }
